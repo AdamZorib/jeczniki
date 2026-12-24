@@ -18,7 +18,7 @@ Zgodę na pierwszy dokument dał wielki mistrz Luther z Brunszwiku. [1](https:/
 
 ### Dziewięć łanów za dużo
 
-Potem wieś zmierzono. Wyszło, że ma o dziewięć łanów i dziesięć mórg więcej, niż płaci. Nadwyżkę sprzedano spadkobiercom Wynanda i mieszkańcom. Sołtys nie mógł jednak wziąć z niej co dziesiątego łanu. Dostał w zamian jezioro „koło Małych Jęcznik” i prawo łowienia dużymi i małymi sieciami. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Przed 1350 rokiem wieś zmierzono. Wyszło, że ma o dziewięć łanów i dziesięć mórg więcej, niż płaci. Nadwyżkę sprzedano spadkobiercom Wynanda i mieszkańcom. Sołtys nie mógł jednak wziąć z niej co dziesiątego łanu. Dostał w zamian jezioro „koło Małych Jęcznik” i prawo łowienia dużymi i małymi sieciami. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Był jeden warunek. Nie wolno było naruszyć praw, które na jezioro miał na piśmie Henryk z Jęcznik. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentów sądził, że to pan Małych Jęcznik, sąsiad z drugiego brzegu. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
