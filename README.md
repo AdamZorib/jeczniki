@@ -23,5 +23,5 @@ Skrypty korzystają ze standardowej biblioteki Pythona 3.
 
 ## Źródła i prawa do materiałów
 
-- Okładka: gospoda Alberta Rudnicka w Jęcznikach na pocztówce z początku XX wieku, autor nieznany, domena publiczna.
+- Okładka: gospoda Alberta Rudnicka w Jęcznikach na pocztówce z początku XX wieku (Photo-Kunst, Zoppot; zbiór Zeno.org), domena publiczna.
 - Pochodzenie pozostałych materiałów podano w podpisach i wykazie źródeł. Przy dalszym wykorzystaniu zachowaj podpisy i sprawdź warunki właściwe dla danego materiału. Licencje krojów pisma znajdują się w katalogu `assets`.

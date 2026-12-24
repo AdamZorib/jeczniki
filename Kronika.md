@@ -216,7 +216,7 @@ Miesiąc potem Jęczniki wygrały z [Mosinami](https://adamzorib.github.io/mosin
 
 9 lutego 1989 roku obok bramy Zakładu Rolnego zawisł napis „strajk” i biało-czerwone flagi. Część załogi założyła czerwone opaski. Siedmioosobowy komitet chciał 60 tysięcy złotych miesięcznie i samodzielności zakładu. Zwierzęta karmiono normalnie. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
-Ludzie wypominali też ogrzewanie. W mieszkaniach chcieli je zrobić sami, a dostał je tylko biurowiec. Pogotowie strajkowe ogłosiły zakłady w Kiełpinie, Nieżywięciu, Wierzchowie i Człuchowie. Porozumienie podpisano jeszcze tego samego dnia. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
+Ludzie wypominali też ogrzewanie. W mieszkaniach chcieli je zrobić sami, a dostał je tylko biurowiec. Pogotowie strajkowe ogłosiły zakłady w [Kiełpinie](https://adamzorib.github.io/kielpin/), Nieżywięciu, Wierzchowie i Człuchowie. Porozumienie podpisano jeszcze tego samego dnia. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
 ### Interrol i Zryw
 
@@ -437,7 +437,7 @@ W 1598 roku mełło zboże w tym samym młynie. [4](https://polona.pl/preview
 
 Od 1920 roku granica z Polską. W 1934 roku przejechali ją strażacy z Jęcznik. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [49](https://archive.org/details/kpbc.umk.pl.publikacja34111_189454)
 
-**Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Polnica](https://adamzorib.github.io/polnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer z brzegu na brzeg
 
