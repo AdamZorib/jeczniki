@@ -74,7 +74,7 @@ W 1773 roku w Jęcznikach Wielkich mieszkało 138 osób, mniej więcej po po
 
 25 września 1816 roku urodził się tu August Semrau, syn sołtysa. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122) [12](https://www.digitale-sammlungen.de/de/view/bsb11832542?page=76) Chodził do gimnazjum w Chełmnie, studiował w Berlinie i Wrocławiu. W 1845 roku wydał w Chojnicach 43 strony wierszy w Plattdeutsch, mowie tutejszych niemieckich wsi. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
 
-W czasie rewolucji 1848 roku redagował w Berlinie demokratyczną gazetę „Reform”. Potem spędził trzy lata w twierdzy w Kłodzku. Potem przez trzydzieści jeden lat był redaktorem we Wrocławiu. Wiersze wznawiano dwa razy, ostatnio dwa lata przed jego śmiercią. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
+W czasie rewolucji 1848 roku redagował w Berlinie demokratyczną gazetę „Reform”. Potem spędził trzy lata w twierdzy w Kłodzku. Potem przez trzydzieści jeden lat był redaktorem we Wrocławiu. Wiersze wznawiano dwa razy, ostatni raz dwa lata przed jego śmiercią. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
 
 ![Poeta z Jęcznik](assets/semrau1896.webp)
 
@@ -156,11 +156,11 @@ Dwór w Małych Jęcznikach należał do Boninów. Otto Bonin umarł w 1909 r
 
 Na listach strat z pierwszej wojny jest około 70 osób z obu wsi. Przy 21 stoi słowo „tot”, czyli „nie żyje”. [42](https://doi.org/10.5281/zenodo.18330751) Albert Schmidt jest na czterech listach. Kwiecień 1915: ranny. Wrzesień 1916: ranny. Grudzień 1917: zaginiony. Kwiecień 1918: nie żyje. [42](https://doi.org/10.5281/zenodo.18330751) Czy to jeden człowiek? Wskazują na to tylko nazwisko i wieś.
 
-## 1918–1945 · Granica dwa i pół kilometra dalej
-
 ### Kosz w Berlinie
 
 W 1915 roku w Chojnicach sądzono berlińczyka, który okradał kościoły. Na liście były też Jęczniki. Część łupu leżała w koszu w jego mieszkaniu. Przeczytali o tym nawet Niemcy w Ameryce, bo sprawę opisała gazeta ze Scranton w Pensylwanii. [43](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
+
+## 1918–1945 · Granica dwa i pół kilometra dalej
 
 ### Jedno zdanie w gazecie
 
@@ -200,7 +200,7 @@ W kwietniu 1967 roku gazeta opisała kłopoty rolnika z Jęcznik Wielkich. Mi
 
 ### Upomnienie za szklanki
 
-Miesiąc później gazeta policzyła wino. Sklep w Jęcznikach sprzedawał od 500 do 750 butelek miesięcznie. Sklepowa dostała upomnienie, ale nie za wino. Za to, że pożyczała klientom szklanki. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66608)
+W maju 1967 roku gazeta policzyła wino. Sklep w Jęcznikach sprzedawał od 500 do 750 butelek miesięcznie. Sklepowa dostała upomnienie, ale nie za wino. Za to, że pożyczała klientom szklanki. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66608)
 
 ### Osiemnaste urodziny
 
