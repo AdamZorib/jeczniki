@@ -140,7 +140,7 @@ Wyjaśnienie landrata w druku sejmowym. [24](https://www.digitale-sammlungen.de
 
 ### Odpis zamiast umowy
 
-W 1864 roku karczmarz wziął w dzierżawę na dwanaście lat około 42 mórg pola. Potem gospodarstwo sprzedano na licytacji i nowy właściciel zażądał ziemi z powrotem. Karczmarz pokazał umowę. Przysiąc na podpis nie chciał, bo w aktach leżał odpis, a nie oryginał. [20](https://www.digitale-sammlungen.de/de/view/bsb11183236?page=78)
+W 1864 roku karczmarz wziął w dzierżawę na dwanaście lat około 42 mórg pola. Potem gospodarstwo sprzedano na licytacji i nowy właściciel zażądał ziemi z powrotem. Karczmarz pokazał umowę. Miał przysiąc, że podpis na niej jest prawdziwy. Odpowiedział, że nie może, bo w aktach leży odpis, a nie oryginał. [20](https://www.digitale-sammlungen.de/de/view/bsb11183236?page=78)
 
 Sąd w Kwidzynie uznał, że przy czynszu trzynastu talarów wystarczy umowa ustna. W marcu 1874 roku trybunał w Berlinie uchylił ten wyrok. [20](https://www.digitale-sammlungen.de/de/view/bsb11183236?page=78) Kto w końcu orał te 42 morgi, nie wiemy.
 
