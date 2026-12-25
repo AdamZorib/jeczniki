@@ -188,6 +188,10 @@ Słowa posła Stablewskiego w protokole pruskiej izby poselskiej. [35](https://
 
 Osadników przyszło niewielu. Utworzono dla nich cztery gospodarstwa, a resztę ziemi kupili miejscowi, wśród nich Heinrich Rahmel i Johann Semrau. Dziesięć lat później wyliczono nadwyżkę, ale większość pieniędzy osadnicy mieli dopiero spłacić. W rubrykach „szkoła” i „kościół” wpisano: „nic”. Franz Ruhnke też kupił kawałek, ale nie płacił. Państwo odebrało mu ziemię. [36](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451)
 
+### Dokąd płynie gnojówka
+
+Latem 1895 roku komisja oceniała gospodarstwa w powiecie. Zgłosił się także Joh. Theiß z Wielkich Jęcznik. Nagrody nie zdobył, ale miał dostać od dwudziestu do trzydziestu marek na porządną gnojownię, z brukiem i dołem. Taką miał wtedy tylko jeden z ocenianych gospodarzy. U innych gnojówka płynęła, „gdzie akurat znalazła ujście”. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+
 ### Zima u Rudnicka
 
 Na początku XX wieku zakład fotograficzny z Sopotu wydał pocztówkę z Jęcznik. Śnieg na dachu, drzewa w szronie. Na schodach gospody Alberta Rudnicka stanęła kobieta, przy niej troje dzieci, a z tyłu mężczyzna w czapce. [47](https://commons.wikimedia.org/wiki/File:Gro%C3%9F_Jenznick,_Westpreu%C3%9Fen_-_Gasthof_(Zeno_Ansichtskarten).jpg) To jedyne stare zdjęcie wsi, które znaleźliśmy.
@@ -875,6 +879,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 98. [Thorner Zeitung, 15 XII 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1) · DE  
    Wiadomość z Chojnic z 12 grudnia o stolarzu, który pojechał na zderzakach. — Odczyt ze skanu · XII 2026
+
+99. [„Der Gesellige”, Grudziądz, nr 229, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
+   Sprawozdanie z konkursu gospodarstw w powiecie człuchowskim, komisja z lipca i sierpnia 1895 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
