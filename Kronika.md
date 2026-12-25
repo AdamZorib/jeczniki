@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Jezioro zamiast pola
 
-Jęczniki Wielkie i Jęczniki Małe leżą na wschód od Człuchowa, po dwóch stronach jednego jeziora. Na południowym brzegu była wieś, po niemiecku Groß Jenznick. Na północnym dwór szlachecki, Klein Jenznick. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [10](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=270)
+Jęczniki Wielkie i Jęczniki Małe leżą na wschód od [Człuchowa](https://adamzorib.github.io/czluchow/), po dwóch stronach jednego jeziora. Na południowym brzegu była wieś, po niemiecku Groß Jenznick. Na północnym dwór szlachecki, Klein Jenznick. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [10](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=270)
 
 ### Sołtys Wynand
 
@@ -437,7 +437,7 @@ W 1598 roku mełło zboże w tym samym młynie. [4](https://polona.pl/preview
 
 Od 1920 roku granica z Polską. W 1934 roku przejechali ją strażacy z Jęcznik. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [49](https://archive.org/details/kpbc.umk.pl.publikacja34111_189454)
 
-**Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer z brzegu na brzeg
 
