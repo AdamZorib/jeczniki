@@ -403,7 +403,7 @@ Wieś na południowym brzegu jeziora. [50](http://maps.mapywig.org/m/German_maps
 
 ### Jęczniki Małe (Klein Jenznick)
 
-Dwór na północnym brzegu. Do 1920 roku w powiecie chojnickim. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up)
+Dwór na północnym brzegu. Jeszcze w 1910 roku w powiecie chojnickim. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up)
 
 ### Stacja Wierzchowo (Bf. Firchau)
 
@@ -437,7 +437,7 @@ W 1598 roku mełło zboże w tym samym młynie. [4](https://polona.pl/preview
 
 Od 1920 roku granica z Polską. W 1934 roku przejechali ją strażacy z Jęcznik. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [49](https://archive.org/details/kpbc.umk.pl.publikacja34111_189454)
 
-**Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Płonica](https://adamzorib.github.io/plonica/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer z brzegu na brzeg
 
