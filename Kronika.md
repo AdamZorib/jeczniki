@@ -74,6 +74,12 @@ W 1773 roku w Jęcznikach Wielkich mieszkało 138 osób, mniej więcej po po
 
 „Kl. Jensnick” na północnym brzegu, „Gr. Jentznick” na południowym. [9](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Jenznick”, czyli szkoła wiejska w Jęcznikach. [96](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) Uczył w niej może już Johann Seeger, o którym jest niżej.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [96](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Wiersze i twierdza
 
 25 września 1816 roku urodził się tu August Semrau, syn sołtysa. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122) [12](https://www.digitale-sammlungen.de/de/view/bsb11832542?page=76) Chodził do gimnazjum w Chełmnie, studiował w Berlinie i Wrocławiu. W 1845 roku wydał w Chojnicach 43 strony wierszy w Plattdeutsch, mowie tutejszych niemieckich wsi. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
@@ -317,6 +323,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **25 IX 1816** — Rodzi się August Semrau. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
 
 **1821** — Małe Jęczniki są w powiecie chojnickim. [10](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=270)
+
+**1823** — Szkoła w Jęcznikach zamawia kronikę wydaną w Królewcu. [96](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
 **1833** — Johann Seeger zostaje nauczycielem na stałe. [13](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=293)
 
@@ -846,6 +854,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [Belastung und Bereicherung, 2020, s. 628](https://archive.org/details/oapen-20.500.12657-47748) · DE  
    Praca o wysiedlonych w Brandenburgii. Ksiądz Bruno Stolpmann, urodzony w 1913 roku w Groß Jenznick. — Opracowanie wtórne · odczyt XII 2026
+
+96. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
+   S. XXIX: „Die Dorfschule zu Jenznick”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
