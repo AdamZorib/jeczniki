@@ -200,6 +200,8 @@ Powiększony fragment pocztówki. Kto to jest, nie wiemy. Photo-Kunst, Zoppot, d
 
 Dwór w Małych Jęcznikach należał do Boninów. Otto Bonin urodził się 5 września 1879 roku. W 1896 roku zdał egzamin końcowy w progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/). [79](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) Umarł w 1909 roku, miał trzydzieści lat. W 1992 roku jego nagrobek stał jeszcze na małym cmentarzu z ceglanym murem i lipami. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) W 1910 roku w dworskiej wsi mieszkały 53 osoby. Dziewięć mówiło po polsku. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) W Wielkich na 664 osoby po polsku mówiło 49. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
+W Wielkich Jęcznikach też był większy właściciel ziemski, pan Roggenbach. W 1906 roku sprzedał swoją posiadłość za 68 000 marek. Kupił ją pan Stanke z okolic Malborka. [97](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592365/page/n4)
+
 W 1912 roku toruńska gazeta pisała o rodzinie z Jęcznik, w której w trzy lata urodziły się trojaczki i dwa razy bliźnięta. Z siedmiorga dzieci żyło pięcioro. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569)
 
 ### Ksiądz, rolnik, lekarz
@@ -357,6 +359,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **20 III 1889** — Poseł Stablewski mówi o nim w Berlinie. [35](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
 
 **12 IX 1893** — Umiera August Semrau. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
+
+**IX 1906** — Roggenbach sprzedaje posiadłość w Wielkich Jęcznikach. [97](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592365/page/n4)
 
 **1909** — Umiera Otto Bonin, właściciel dworu. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html)
 
@@ -857,6 +861,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
    S. XXIX: „Die Dorfschule zu Jenznick”. — Odczyt ze skanu · XII 2026
+
+97. [Thorner Zeitung, 6 IX 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592365/page/n4) · DE  
+   Roggenbach z Wielkich Jęcznik sprzedaje ziemię za 68 000 marek. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
