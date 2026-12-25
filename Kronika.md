@@ -4,7 +4,11 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Jezioro zamiast pola
 
-Jęczniki Wielkie i Jęczniki Małe leżą na wschód od [Człuchowa](https://adamzorib.github.io/czluchow/), po dwóch stronach jednego jeziora. Na południowym brzegu była wieś, po niemiecku Groß Jenznick. Na północnym dwór szlachecki, Klein Jenznick. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [10](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=270)
+Jęczniki Wielkie i Jęczniki Małe leżą na wschód od [Człuchowa](https://adamzorib.github.io/czluchow/), po dwóch stronach jednego jeziora. Na południowym brzegu była wieś, po niemiecku Groß Jenznick. Na północnym dwór szlachecki, Klein Jenznick. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [10](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=270)
+
+### Przed sołtysem
+
+Nad jeziorem mieszkali ludzie, zanim powstały obie wsie. W Jęcznikach Wielkich archeolodzy zapisali ponad pięćdziesiąt stanowisk. Prawie połowa to ślady osad z wczesnego średniowiecza. Są też dużo starsze, z epoki kamienia. [74](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ### Sołtys Wynand
 
@@ -14,7 +18,7 @@ Jęczniki Wielkie i Jęczniki Małe leżą na wschód od [Człuchowa](https://a
 
 Odnowiony dokument sołtysa Wynanda. Druk z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Zgodę na pierwszy dokument dał wielki mistrz Luther z Brunszwiku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Rządził tylko od 1331 do 1335 roku. [67](https://pl.wikipedia.org/wiki/Luther_z_Brunszwiku) Wieś powstała więc najpewniej w tych latach.
+Zgodę na pierwszy dokument dał wielki mistrz Luther z Brunszwiku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Rządził tylko od 1331 do 1335 roku. [71](https://pl.wikipedia.org/wiki/Luther_z_Brunszwiku) Wieś powstała więc najpewniej w tych latach.
 
 ### Dziewięć łanów za dużo
 
@@ -58,7 +62,7 @@ Wielkie Jęczniki w spisie dóbr królewskich. Druk z 1938 roku. [6](https://
 
 Dwaj sołtysi powinni dać czternaście korców owsa. „Dla zniszczenia wielkiego” dali cztery i pół. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Kościół odbudowano później, ale daty nie znamy. W 1887 roku spisano go jako drewniany, z XVIII wieku, ze znakiem zapytania. [31](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Patronką była święta Katarzyna. [24](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
+Kościół odbudowano później, ale daty nie znamy. W 1887 roku spisano go jako drewniany, z XVIII wieku, ze znakiem zapytania. [32](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Patronką była święta Katarzyna. [25](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
 
 ## 1772–1871 · Syn sołtysa i skradzione sanie
 
@@ -86,7 +90,7 @@ W czasie rewolucji 1848 roku redagował w Berlinie demokratyczną gazetę „
 
 ### Pół wieku przy tablicy
 
-W 1833 roku wieś dostała na stałe nauczyciela Johanna Seegera. [13](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=293) 16 marca 1872 roku nauczyciel Seeger z Jęcznik dostał pruski order. [20](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=326) W spisie orderów stoi przy nim liczba 50, najpewniej za pięćdziesiąt lat służby. [21](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=974) Jeśli to ten sam człowiek, uczył od około 1822 roku.
+W 1833 roku wieś dostała na stałe nauczyciela Johanna Seegera. [13](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=293) 16 marca 1872 roku nauczyciel Seeger z Jęcznik dostał pruski order. [21](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=326) W spisie orderów stoi przy nim liczba 50, najpewniej za pięćdziesiąt lat służby. [22](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=974) Jeśli to ten sam człowiek, uczył od około 1822 roku.
 
 ### Sołectwo pod młotkiem
 
@@ -104,143 +108,157 @@ Urzędowa zgoda na zmianę parafii. [17](https://www.digitale-sammlungen.de/de/v
 
 ### Wyspa na lądzie
 
-W 1871 roku Jęczniki Wielkie miały 464 mieszkańców, a Małe 49. [18](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=494) Mały dwór wciąż należał do powiatu chojnickiego. W 1878 roku sejm w Berlinie sprawdzał wybory i wydrukował pismo landrata. Małe Jęczniki, Mąkowo i Platendienst nazwał on eksklawą, czyli wyspą powiatu chojnickiego wśród ziem człuchowskiego. [23](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981)
+W 1871 roku Jęczniki Wielkie miały 464 mieszkańców, a Małe 49. [18](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=494) Mały dwór wciąż należał do powiatu chojnickiego. W 1878 roku sejm w Berlinie sprawdzał wybory i wydrukował pismo landrata. Małe Jęczniki, Mąkowo i Platendienst nazwał on eksklawą, czyli wyspą powiatu chojnickiego wśród ziem człuchowskiego. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981)
 
 ![Wyspa powiatu chojnickiego](assets/eksklawa1878.webp)
 
-Wyjaśnienie landrata w druku sejmowym. [23](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981)
+Wyjaśnienie landrata w druku sejmowym. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981)
+
+### Odpis zamiast umowy
+
+W 1864 roku karczmarz wziął w dzierżawę na dwanaście lat około 42 mórg pola. Potem gospodarstwo sprzedano na licytacji i nowy właściciel zażądał ziemi z powrotem. Karczmarz pokazał umowę. Przysiąc na podpis nie chciał, bo w aktach leżał odpis, a nie oryginał. [20](https://www.digitale-sammlungen.de/de/view/bsb11183236?page=78)
+
+Sąd w Kwidzynie uznał, że przy czynszu trzynastu talarów wystarczy umowa ustna. W marcu 1874 roku trybunał w Berlinie uchylił ten wyrok. [20](https://www.digitale-sammlungen.de/de/view/bsb11183236?page=78) Kto w końcu orał te 42 morgi, nie wiemy.
 
 ### Gospodarz Göde
 
-W 1885 roku Göde kupił dwa jagnięta owiec mlecznych z Fryzji Wschodniej, za 55 marek. [26](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr102) W tym samym roku na jego polu, dwa metry pod ziemią, trafiono na węgiel brunatny. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_081_137854) Dwa lata później gazeta pisała, że fryzyjskie owce w powiecie zawiodły. Udały się tylko mieszańce gospodarza G. z Jęcznik: były większe, dawały więcej wełny i mięsa. [27](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77385705) O kopalni źródła milczą.
+W 1885 roku Göde kupił dwa jagnięta owiec mlecznych z Fryzji Wschodniej, za 55 marek. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr102) W tym samym roku na jego polu, dwa metry pod ziemią, trafiono na węgiel brunatny. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_081_137854) Dwa lata później gazeta pisała, że fryzyjskie owce w powiecie zawiodły. Udały się tylko mieszańce gospodarza G. z Jęcznik: były większe, dawały więcej wełny i mięsa. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77385705) O kopalni źródła milczą.
 
 ### Żywa żaba
 
-20 czerwca 1886 roku syn gospodarza S. założył się z zagrodnikiem B. Obiecał antałek piwa albo trzy litry wódki, jeśli B. pogryzie i połknie żywą żabę. B. wygrał. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_144_139472)
+20 czerwca 1886 roku syn gospodarza S. założył się z zagrodnikiem B. Obiecał antałek piwa albo trzy litry wódki, jeśli B. pogryzie i połknie żywą żabę. B. wygrał. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_144_139472)
 
 ![„O pewnym zakładzie”](assets/zaba1886.webp)
 
-Notatka w gazecie toruńskiej. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_144_139472)
+Notatka w gazecie toruńskiej. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_144_139472)
 
-Przyszli widzowie i zabrali się za wódkę. Zwycięzcy zrobiło się niedobrze i poszedł do łóżka. Wtedy wszyscy się przestraszyli i z niepokojem czekali do rana. Rano B. wstał zdrów i poszedł do pracy. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_144_139472)
+Przyszli widzowie i zabrali się za wódkę. Zwycięzcy zrobiło się niedobrze i poszedł do łóżka. Wtedy wszyscy się przestraszyli i z niepokojem czekali do rana. Rano B. wstał zdrów i poszedł do pracy. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_144_139472)
 
 ### 142 dzieci, jeden nauczyciel
 
-W 1887 roku szkoła miała jedną klasę, 142 uczniów i jednego nauczyciela, Martina Hannemanna. Dzieci przychodziły na zmiany, na pół dnia. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+W 1887 roku szkoła miała jedną klasę, 142 uczniów i jednego nauczyciela, Martina Hannemanna. Dzieci przychodziły na zmiany, na pół dnia. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+
+Rok później we wsi szerzyła się jaglica, zakaźna choroba oczu. W całej wsi odwołano przez nią szczepienie przeciw ospie. [33](https://www.digitale-sammlungen.de/de/view/bsb11480720?page=30)
 
 ### Jedyny Polak
 
-Piekarski był ostatnim polskim gospodarzem we wsi. [32](https://polona.pl/preview/2098efd9-dd0f-4762-afec-50de5bf08bec) 9 listopada 1888 roku jego 193 hektary kupiła Komisja Kolonizacyjna. Był to urząd, który wykupywał polską ziemię dla niemieckich osadników. [34](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451)
+Piekarski był ostatnim polskim gospodarzem we wsi. [34](https://polona.pl/preview/2098efd9-dd0f-4762-afec-50de5bf08bec) 9 listopada 1888 roku jego 193 hektary kupiła Komisja Kolonizacyjna. Był to urząd, który wykupywał polską ziemię dla niemieckich osadników. [36](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451)
 
-20 marca 1889 roku mówił o tym w sejmie w Berlinie poseł Florian Stablewski, ksiądz, późniejszy arcybiskup. Jedyny Polak żył tam „jak pustelnik pośród całkiem niemieckiej ludności”. A jednak państwo kupiło jego ziemię. „Dlaczego?”, pytano w Prusach Zachodnich. Uważał, że wśród niemieckich katolików miał powstać „punkt oparcia” dla protestanckiej propagandy i dla wyborów. [33](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
+20 marca 1889 roku mówił o tym w sejmie w Berlinie poseł Florian Stablewski, ksiądz, późniejszy arcybiskup. Jedyny Polak żył tam „jak pustelnik pośród całkiem niemieckiej ludności”. A jednak państwo kupiło jego ziemię. „Dlaczego?”, pytano w Prusach Zachodnich. Uważał, że wśród niemieckich katolików miał powstać „punkt oparcia” dla protestanckiej propagandy i dla wyborów. [35](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
 
 ![„Jak pustelnik”](assets/sejm1889.webp)
 
-Słowa posła Stablewskiego w protokole pruskiej izby poselskiej. [33](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
+Słowa posła Stablewskiego w protokole pruskiej izby poselskiej. [35](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
 
-Osadników przyszło niewielu. Utworzono dla nich cztery gospodarstwa, a resztę ziemi kupili miejscowi, wśród nich Heinrich Rahmel i Johann Semrau. Dziesięć lat później wyliczono nadwyżkę, ale większość pieniędzy osadnicy mieli dopiero spłacić. W rubrykach „szkoła” i „kościół” wpisano: „nic”. Franz Ruhnke też kupił kawałek, ale nie płacił. Państwo odebrało mu ziemię. [34](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451)
+Osadników przyszło niewielu. Utworzono dla nich cztery gospodarstwa, a resztę ziemi kupili miejscowi, wśród nich Heinrich Rahmel i Johann Semrau. Dziesięć lat później wyliczono nadwyżkę, ale większość pieniędzy osadnicy mieli dopiero spłacić. W rubrykach „szkoła” i „kościół” wpisano: „nic”. Franz Ruhnke też kupił kawałek, ale nie płacił. Państwo odebrało mu ziemię. [36](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451)
 
 ### Zima u Rudnicka
 
-Na początku XX wieku zakład fotograficzny z Sopotu wydał pocztówkę z Jęcznik. Śnieg na dachu, drzewa w szronie. Na schodach gospody Alberta Rudnicka stanęła kobieta, przy niej troje dzieci, a z tyłu mężczyzna w czapce. [44](https://commons.wikimedia.org/wiki/File:Gro%C3%9F_Jenznick,_Westpreu%C3%9Fen_-_Gasthof_(Zeno_Ansichtskarten).jpg) To jedyne stare zdjęcie wsi, które znaleźliśmy.
+Na początku XX wieku zakład fotograficzny z Sopotu wydał pocztówkę z Jęcznik. Śnieg na dachu, drzewa w szronie. Na schodach gospody Alberta Rudnicka stanęła kobieta, przy niej troje dzieci, a z tyłu mężczyzna w czapce. [47](https://commons.wikimedia.org/wiki/File:Gro%C3%9F_Jenznick,_Westpreu%C3%9Fen_-_Gasthof_(Zeno_Ansichtskarten).jpg) To jedyne stare zdjęcie wsi, które znaleźliśmy.
 
 ![Ludzie na schodach](assets/gospodawejscie.webp)
 
-Powiększony fragment pocztówki. Kto to jest, nie wiemy. Photo-Kunst, Zoppot, domena publiczna, Zeno.org przez Wikimedia Commons. [44](https://commons.wikimedia.org/wiki/File:Gro%C3%9F_Jenznick,_Westpreu%C3%9Fen_-_Gasthof_(Zeno_Ansichtskarten).jpg)
+Powiększony fragment pocztówki. Kto to jest, nie wiemy. Photo-Kunst, Zoppot, domena publiczna, Zeno.org przez Wikimedia Commons. [47](https://commons.wikimedia.org/wiki/File:Gro%C3%9F_Jenznick,_Westpreu%C3%9Fen_-_Gasthof_(Zeno_Ansichtskarten).jpg)
 
 ### Dwór Boninów
 
-Dwór w Małych Jęcznikach należał do Boninów. Otto Bonin umarł w 1909 roku, miał trzydzieści lat. W 1992 roku jego nagrobek stał jeszcze na małym cmentarzu z ceglanym murem i lipami. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) W 1910 roku w dworskiej wsi mieszkały 53 osoby. Dziewięć mówiło po polsku. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) W Wielkich na 664 osoby po polsku mówiło 49. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
+Dwór w Małych Jęcznikach należał do Boninów. Otto Bonin umarł w 1909 roku, miał trzydzieści lat. W 1992 roku jego nagrobek stał jeszcze na małym cmentarzu z ceglanym murem i lipami. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) W 1910 roku w dworskiej wsi mieszkały 53 osoby. Dziewięć mówiło po polsku. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) W Wielkich na 664 osoby po polsku mówiło 49. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
+
+W 1912 roku toruńska gazeta pisała o rodzinie z Jęcznik, w której w trzy lata urodziły się trojaczki i dwa razy bliźnięta. Z siedmiorga dzieci żyło pięcioro. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569)
 
 ### Cztery wpisy
 
-Na listach strat z pierwszej wojny jest około 70 osób z obu wsi. Przy 21 stoi słowo „tot”, czyli „nie żyje”. [42](https://doi.org/10.5281/zenodo.18330751) Albert Schmidt jest na czterech listach. Kwiecień 1915: ranny. Wrzesień 1916: ranny. Grudzień 1917: zaginiony. Kwiecień 1918: nie żyje. [42](https://doi.org/10.5281/zenodo.18330751) Czy to jeden człowiek? Wskazują na to tylko nazwisko i wieś.
+Na listach strat z pierwszej wojny jest około 70 osób z obu wsi. Przy 21 stoi słowo „tot”, czyli „nie żyje”. [45](https://doi.org/10.5281/zenodo.18330751) Albert Schmidt jest na czterech listach. Kwiecień 1915: ranny. Wrzesień 1916: ranny. Grudzień 1917: zaginiony. Kwiecień 1918: nie żyje. [45](https://doi.org/10.5281/zenodo.18330751) Czy to jeden człowiek? Wskazują na to tylko nazwisko i wieś.
 
 ### Kosz w Berlinie
 
-W 1915 roku w Chojnicach sądzono berlińczyka, który okradał kościoły. Na liście były też Jęczniki. Część łupu leżała w koszu w jego mieszkaniu. Przeczytali o tym nawet Niemcy w Ameryce, bo sprawę opisała gazeta ze Scranton w Pensylwanii. [43](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
+W 1915 roku w Chojnicach sądzono berlińczyka, który okradał kościoły. Na liście były też Jęczniki. Część łupu leżała w koszu w jego mieszkaniu. Przeczytali o tym nawet Niemcy w Ameryce, bo sprawę opisała gazeta ze Scranton w Pensylwanii. [46](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
 
 ## 1918–1945 · Granica dwa i pół kilometra dalej
 
 ### Jedno zdanie w gazecie
 
-W maju 1919 roku polska gazeta podała warunki pokoju. „Polsce przypada: Niesewanz, Jenznick i Steinborn”, pisała „Nowa Reforma”. [45](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000047_1919_202_PP) Niesewanz to [Nieżywięć](https://adamzorib.github.io/niezywiec/), Steinborn to [Słupia](https://adamzorib.github.io/slupia/). Wszystkie trzy wsie zostały jednak w Niemczech.
+W maju 1919 roku polska gazeta podała warunki pokoju. „Polsce przypada: Niesewanz, Jenznick i Steinborn”, pisała „Nowa Reforma”. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000047_1919_202_PP) Niesewanz to [Nieżywięć](https://adamzorib.github.io/niezywiec/), Steinborn to [Słupia](https://adamzorib.github.io/slupia/). Wszystkie trzy wsie zostały jednak w Niemczech.
 
 ### Wreszcie razem
 
-Po 1920 roku Chojnice były w Polsce, a dwór w Małych Jęcznikach w Niemczech. Oba brzegi znalazły się w jednym powiecie, a potem w jednej gminie. W 1925 roku mieszkało na nich 886 osób. [47](http://web.archive.org/web/20161021200951/http://gemeinde.gross-jenznick.kreis-schlochau.de/) Szkoła miała w 1927 roku cztery klasy, 147 dzieci i trzech nauczycieli. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+Po 1920 roku Chojnice były w Polsce, a dwór w Małych Jęcznikach w Niemczech. Oba brzegi znalazły się w jednym powiecie, a potem w jednej gminie. W 1925 roku mieszkało na nich 886 osób. [50](http://web.archive.org/web/20161021200951/http://gemeinde.gross-jenznick.kreis-schlochau.de/) Szkoła miała w 1927 roku cztery klasy, 147 dzieci i trzech nauczycieli. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
 
 ![147 dzieci i cztery klasy](assets/szkola1927.webp)
 
-Szkoła w Gr. Jenznick w spisie szkół. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+Szkoła w Gr. Jenznick w spisie szkół. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
 
-Stacja kolejowa Firchau, dziś Wierzchowo, stała w połowie na polach Jęcznik. [48](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau)
+Stacja kolejowa Firchau, dziś Wierzchowo, stała w połowie na polach Jęcznik. [51](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau)
 
 ![Dwór, jezioro, wieś i stacja](assets/mapa1935.webp)
 
-Mapa z 1935 roku. U góry Kl. Jenznick z dworem, na dole stacja Firchau. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Mapa z 1935 roku. U góry Kl. Jenznick z dworem, na dole stacja Firchau. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Pożar w Moszczenicy
 
-W maju 1934 roku paliła się Moszczenica pod Chojnicami, już w Polsce. Wiatr przenosił ogień z jednego gospodarstwa na drugie. Gasili strażacy z Chojnic, a obok nich „straże pożarne z Niemiec z miejscowości Firchau i Gr. Jenznick”. [49](https://archive.org/details/kpbc.umk.pl.publikacja34111_189454)
+W maju 1934 roku paliła się Moszczenica pod Chojnicami, już w Polsce. Wiatr przenosił ogień z jednego gospodarstwa na drugie. Gasili strażacy z Chojnic, a obok nich „straże pożarne z Niemiec z miejscowości Firchau i Gr. Jenznick”. [52](https://archive.org/details/kpbc.umk.pl.publikacja34111_189454)
 
 ### Luty 1945
 
-24 lutego 1945 roku Jęczniki Wielkie zajęła radziecka 19. Armia. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Kościół został uszkodzony. [2](http://archiwum.ugczluchow.pl/rys-historyczny-jeczniki.html)
+24 lutego 1945 roku Jęczniki Wielkie zajęła radziecka 19. Armia. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Kościół został uszkodzony. [2](http://archiwum.ugczluchow.pl/rys-historyczny-jeczniki.html)
 
 ## Od 1945 · Szklanki, strajk i sosny
 
 ### Bez kościoła
 
-We wrześniu 1947 roku w Jęcznikach Wielkich mieszkały 44 rodziny polskie i sześć ukraińskich, wysiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [51](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Uszkodzony kościół rozebrano w 1955 roku. Do najbliższego trzeba było chodzić na Wierzchowo Dworzec. [2](http://archiwum.ugczluchow.pl/rys-historyczny-jeczniki.html) W 2009 roku proboszcz przyznał, że trzy i pół kilometra z Jęcznik Małych „to niemały kawałek drogi”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
+We wrześniu 1947 roku w Jęcznikach Wielkich mieszkały 44 rodziny polskie i sześć ukraińskich, wysiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [54](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Uszkodzony kościół rozebrano w 1955 roku. Do najbliższego trzeba było chodzić na Wierzchowo Dworzec. [2](http://archiwum.ugczluchow.pl/rys-historyczny-jeczniki.html) W 2009 roku proboszcz przyznał, że trzy i pół kilometra z Jęcznik Małych „to niemały kawałek drogi”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
 
 ### Sto dwadzieścia drzewek
 
-W kwietniu 1967 roku gazeta opisała kłopoty rolnika z Jęcznik Wielkich. Miał nowy sad: 120 drzew i 100 krzewów ze spółdzielni ogrodniczej. Ekipa tej samej spółdzielni przyjechała zrobić oprysk i spaliła wszystko. Dostał 107 nowych drzewek. Razem z rachunkiem. Spółdzielnia ustąpiła, kiedy zajęła się tym gazeta. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66421)
+W kwietniu 1967 roku gazeta opisała kłopoty rolnika z Jęcznik Wielkich. Miał nowy sad: 120 drzew i 100 krzewów ze spółdzielni ogrodniczej. Ekipa tej samej spółdzielni przyjechała zrobić oprysk i spaliła wszystko. Dostał 107 nowych drzewek. Razem z rachunkiem. Spółdzielnia ustąpiła, kiedy zajęła się tym gazeta. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66421)
 
 ### Upomnienie za szklanki
 
-W maju 1967 roku gazeta policzyła wino. Sklep w Jęcznikach sprzedawał od 500 do 750 butelek miesięcznie. Sklepowa dostała upomnienie, ale nie za wino. Za to, że pożyczała klientom szklanki. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66608)
+W maju 1967 roku gazeta policzyła wino. Sklep w Jęcznikach sprzedawał od 500 do 750 butelek miesięcznie. Sklepowa dostała upomnienie, ale nie za wino. Za to, że pożyczała klientom szklanki. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66608)
 
 ### Osiemnaste urodziny
 
-1 czerwca 1969 roku były wybory. Pewna mieszkanka Jęcznik stała się pełnoletnia akurat tego dnia. Dostała kwiaty i album o Ziemi Koszalińskiej. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69875)
+1 czerwca 1969 roku były wybory. Pewna mieszkanka Jęcznik stała się pełnoletnia akurat tego dnia. Dostała kwiaty i album o Ziemi Koszalińskiej. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69875)
 
 ### Dyrektor Bielawski
 
-W Jęcznikach Małych działało [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). We wrześniu 1970 roku jego dyrektor Franciszek Bielawski dostał Krzyż Kawalerski. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70586) Umarł niecały rok później. „Tracimy nieodżałowanego przełożonego”, napisali pracownicy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+W Jęcznikach Małych działało [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). We wrześniu 1970 roku jego dyrektor Franciszek Bielawski dostał Krzyż Kawalerski. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70586) Umarł niecały rok później. „Tracimy nieodżałowanego przełożonego”, napisali pracownicy. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
-Miesiąc potem Jęczniki wygrały z [Mosinami](https://adamzorib.github.io/mosiny/) turniej gromad 21:14. Zawody trwały do późnego wieczora. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71083)
+Miesiąc potem Jęczniki wygrały z [Mosinami](https://adamzorib.github.io/mosiny/) turniej gromad 21:14. Zawody trwały do późnego wieczora. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71083)
 
 ### O siódmej rano
 
-9 lutego 1989 roku obok bramy Zakładu Rolnego zawisł napis „strajk” i biało-czerwone flagi. Część załogi założyła czerwone opaski. Siedmioosobowy komitet chciał 60 tysięcy złotych miesięcznie i samodzielności zakładu. Zwierzęta karmiono normalnie. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
+9 lutego 1989 roku obok bramy Zakładu Rolnego zawisł napis „strajk” i biało-czerwone flagi. Część załogi założyła czerwone opaski. Siedmioosobowy komitet chciał 60 tysięcy złotych miesięcznie i samodzielności zakładu. Zwierzęta karmiono normalnie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
-Ludzie wypominali też ogrzewanie. W mieszkaniach chcieli je zrobić sami, a dostał je tylko biurowiec. Pogotowie strajkowe ogłosiły zakłady w [Kiełpinie](https://adamzorib.github.io/kielpin/), Nieżywięciu, Wierzchowie i Człuchowie. Porozumienie podpisano jeszcze tego samego dnia. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
+Ludzie wypominali też ogrzewanie. W mieszkaniach chcieli je zrobić sami, a dostał je tylko biurowiec. Pogotowie strajkowe ogłosiły zakłady w [Kiełpinie](https://adamzorib.github.io/kielpin/), Nieżywięciu, Wierzchowie i Człuchowie. Porozumienie podpisano jeszcze tego samego dnia. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
 ### Interrol i Zryw
 
-W 2002 roku mała wieś miała dwie drużyny piłkarskie w jednej lidze: Interrol i Zryw. W tabeli sąsiadowały ze sobą. Dzielił je jeden punkt. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
+W 2002 roku mała wieś miała dwie drużyny piłkarskie w jednej lidze: Interrol i Zryw. W tabeli sąsiadowały ze sobą. Dzielił je jeden punkt. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
 
 ### Trzy łabędzie
 
-W styczniu 2009 roku chłopiec zobaczył na jeziorze trzy martwe łabędzie, jeszcze młode. Bano się ptasiej grypy, więc przyjechali strażacy i weterynarz. Ptaki najpewniej przymarzły do lodu, a potem zaatakowało je inne zwierzę. Reszta stada odleciała. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322)
+W styczniu 2009 roku chłopiec zobaczył na jeziorze trzy martwe łabędzie, jeszcze młode. Bano się ptasiej grypy, więc przyjechali strażacy i weterynarz. Ptaki najpewniej przymarzły do lodu, a potem zaatakowało je inne zwierzę. Reszta stada odleciała. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322)
 
 ### Pod sosnami
 
-W latach siedemdziesiątych i osiemdziesiątych w sosnowym lasku w Jęcznikach Małych zakopywano stare środki ochrony roślin. Większość mieszkańców o tym nie wiedziała. W 2009 roku policzono: siedemnaście betonowych studni, murowany silos i ponad 45 ton chemikaliów. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82455)
+W latach siedemdziesiątych i osiemdziesiątych w sosnowym lasku w Jęcznikach Małych zakopywano stare środki ochrony roślin. Większość mieszkańców o tym nie wiedziała. W 2009 roku policzono: siedemnaście betonowych studni, murowany silos i ponad 45 ton chemikaliów. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82455)
 
-Od 1 do 12 października ludzie w białych kombinezonach i maskach gazowych wszystko wykopali. Trucizna pojechała do spalarni, a ponad 720 ton skażonej ziemi i gruzu na składowisko. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
+Od 1 do 12 października ludzie w białych kombinezonach i maskach gazowych wszystko wykopali. Trucizna pojechała do spalarni, a ponad 720 ton skażonej ziemi i gruzu na składowisko. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
+
+Rok później na placu zabaw wyrósł barszcz Sosnowskiego i poparzył dziecko. Tę roślinę sprowadzono w latach siedemdziesiątych jako paszę. Bydłu nie smakowała, a wytępić się jej nie udało. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642)
 
 ### Dwa brzegi dziś
 
-W 2021 roku w Jęcznikach Wielkich mieszkały 304 osoby, w Małych 291. [66](https://www.polskawliczbach.pl/wies_Jeczniki_Wielkie) Kiedyś po północnej stronie był tylko dwór i kilka rodzin. Dziś oba brzegi są prawie równe. W 2010 roku przy srebrnym świerku leżał w kawałkach pomnik z nazwiskami poległych z pierwszej wojny. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82639)
+W 2021 roku w Jęcznikach Wielkich mieszkały 304 osoby, w Małych 291. [69](https://www.polskawliczbach.pl/wies_Jeczniki_Wielkie) Kiedyś po północnej stronie był tylko dwór i kilka rodzin. Dziś oba brzegi są prawie równe. W 2010 roku przy srebrnym świerku leżał w kawałkach pomnik z nazwiskami poległych z pierwszej wojny. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82639)
+
+Wykaz zabytków gminy wymienia w Małych Jęcznikach budynki dawnego folwarku i magazyn na zboże. W Wielkich jest dom z końca XIX wieku i cztery cmentarze. [74](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
-**1331–1335** — Najpewniej wtedy powstaje wieś sołtysa Wynanda. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [67](https://pl.wikipedia.org/wiki/Luther_z_Brunszwiku)
+**1331–1335** — Najpewniej wtedy powstaje wieś sołtysa Wynanda. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [71](https://pl.wikipedia.org/wiki/Luther_z_Brunszwiku)
 
 **17 III 1350** — Nowy dokument: jezioro zamiast dziesiątego łanu. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -270,55 +288,55 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1871** — Spis: 464 osoby w Wielkich, 49 w Małych. [18](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=494)
 
-**1878** — Sejm czyta pismo landrata o wyspie powiatu chojnickiego. [23](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981)
+**1878** — Sejm czyta pismo landrata o wyspie powiatu chojnickiego. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981)
 
-**1885** — Göde kupuje fryzyjskie owce i trafia na węgiel. [26](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr102) [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_081_137854)
+**1885** — Göde kupuje fryzyjskie owce i trafia na węgiel. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr102) [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_081_137854)
 
-**20 VI 1886** — Zakład o żywą żabę. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_144_139472)
+**20 VI 1886** — Zakład o żywą żabę. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_144_139472)
 
-**1887** — Jeden nauczyciel uczy 142 dzieci. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+**1887** — Jeden nauczyciel uczy 142 dzieci. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
 
-**9 XI 1888** — Komisja Kolonizacyjna kupuje ziemię Piekarskiego. [34](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451)
+**9 XI 1888** — Komisja Kolonizacyjna kupuje ziemię Piekarskiego. [36](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451)
 
-**20 III 1889** — Poseł Stablewski mówi o nim w Berlinie. [33](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
+**20 III 1889** — Poseł Stablewski mówi o nim w Berlinie. [35](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
 
 **12 IX 1893** — Umiera August Semrau. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
 
 **1909** — Umiera Otto Bonin, właściciel dworu. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html)
 
-**1 XII 1910** — Spis: 664 osoby w Wielkich, 53 w Małych. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up)
+**1 XII 1910** — Spis: 664 osoby w Wielkich, 53 w Małych. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up)
 
-**30 IV 1918** — Albert Schmidt po raz czwarty na liście strat. [42](https://doi.org/10.5281/zenodo.18330751)
+**30 IV 1918** — Albert Schmidt po raz czwarty na liście strat. [45](https://doi.org/10.5281/zenodo.18330751)
 
-**V 1919** — Gazeta podaje, że wieś przypadnie Polsce. [45](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000047_1919_202_PP)
+**V 1919** — Gazeta podaje, że wieś przypadnie Polsce. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000047_1919_202_PP)
 
-**1927** — Szkoła ma 147 dzieci. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
+**1927** — Szkoła ma 147 dzieci. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
 
-**V 1934** — Strażacy z Jęcznik gaszą pożar w Polsce. [49](https://archive.org/details/kpbc.umk.pl.publikacja34111_189454)
+**V 1934** — Strażacy z Jęcznik gaszą pożar w Polsce. [52](https://archive.org/details/kpbc.umk.pl.publikacja34111_189454)
 
-**24 II 1945** — Wieś zajmuje radziecka 19. Armia. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**24 II 1945** — Wieś zajmuje radziecka 19. Armia. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
-**14 IX 1947** — 44 rodziny polskie i sześć ukraińskich. [51](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+**14 IX 1947** — 44 rodziny polskie i sześć ukraińskich. [54](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 **1955** — Rozbiórka kościoła. [2](http://archiwum.ugczluchow.pl/rys-historyczny-jeczniki.html)
 
-**IV 1967** — Gazeta pisze o sadzie spalonym opryskiem. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66421)
+**IV 1967** — Gazeta pisze o sadzie spalonym opryskiem. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66421)
 
-**V 1967** — Upomnienie za pożyczanie szklanek. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66608)
+**V 1967** — Upomnienie za pożyczanie szklanek. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66608)
 
-**IX 1970** — Dyrektor Bielawski dostaje Krzyż Kawalerski. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70586)
+**IX 1970** — Dyrektor Bielawski dostaje Krzyż Kawalerski. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70586)
 
-**22 VII 1971** — Jęczniki wygrywają turniej z Mosinami. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71083)
+**22 VII 1971** — Jęczniki wygrywają turniej z Mosinami. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71083)
 
-**9 II 1989** — Strajk w Zakładzie Rolnym. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
+**9 II 1989** — Strajk w Zakładzie Rolnym. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
-**2002** — Dwie drużyny w jednej lidze. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
+**2002** — Dwie drużyny w jednej lidze. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
 
-**I 2009** — Trzy martwe łabędzie na jeziorze. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322)
+**I 2009** — Trzy martwe łabędzie na jeziorze. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322)
 
-**1–12 X 2009** — Wykopano trujące odpady spod sosen. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
+**1–12 X 2009** — Wykopano trujące odpady spod sosen. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
 
-**2021** — Spis: 304 osoby w Wielkich i 291 w Małych. [66](https://www.polskawliczbach.pl/wies_Jeczniki_Wielkie)
+**2021** — Spis: 304 osoby w Wielkich i 291 w Małych. [69](https://www.polskawliczbach.pl/wies_Jeczniki_Wielkie)
 
 ## Liczby, nazwy, osoby
 
@@ -331,15 +349,16 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1821 | 183 | Wielkie 159, Małe 24. [10](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=270) |
 | 1867 | 476 | Wielkie 433, Małe 43. [18](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=494) |
 | 1871 | 513 | Wielkie 464, Małe 49. W Wielkich 136 ewangelików, 323 katolików i 5 Żydów. [18](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=494) |
-| 1885 | 635 | Wielkie 578, Małe 57. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=170) |
-| 1895 | 657 | Wielkie 602, Małe 55. [36](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [37](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) |
-| 1905 | 649 | Wielkie 589, Małe 60. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n46/mode/1up) |
-| 1910 | 717 | Wielkie 664, Małe 53. Po polsku mówiło 58 osób. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) |
-| 1925 | 886 | Inny wykaz podaje 838, najpewniej bez Małych. [47](http://web.archive.org/web/20161021200951/http://gemeinde.gross-jenznick.kreis-schlochau.de/) [68](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1933 | 835 | Spis powszechny. Cała gmina. [68](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 834 | 200 gospodarstw domowych. Inny wykaz podaje 833 osoby. [68](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [48](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) |
-| 2002 | 557 | Wielkie 268, Małe 289. [66](https://www.polskawliczbach.pl/wies_Jeczniki_Wielkie) |
-| 2021 | 595 | Wielkie 304, Małe 291. [66](https://www.polskawliczbach.pl/wies_Jeczniki_Wielkie) |
+| 1885 | 635 | Wielkie 578, Małe 57. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [30](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=170) |
+| 1895 | 657 | Wielkie 602, Małe 55. [38](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) |
+| 1905 | 649 | Wielkie 589, Małe 60. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n46/mode/1up) |
+| 1910 | 717 | Wielkie 664, Małe 53. Po polsku mówiło 58 osób. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) |
+| 1925 | 886 | Inny wykaz podaje 838, najpewniej bez Małych. [50](http://web.archive.org/web/20161021200951/http://gemeinde.gross-jenznick.kreis-schlochau.de/) [72](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 835 | Spis powszechny. Cała gmina. [72](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 834 | 200 gospodarstw domowych. Inny wykaz podaje 833 osoby. [72](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [51](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) |
+| 2002 | 557 | Wielkie 268, Małe 289. [69](https://www.polskawliczbach.pl/wies_Jeczniki_Wielkie) |
+| 2021 | 595 | Wielkie 304, Małe 291. [69](https://www.polskawliczbach.pl/wies_Jeczniki_Wielkie) |
+| 2025 | 551 | Wielkie 286, Małe 265. Zameldowani na stałe, dane gminy. [75](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -383,11 +402,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Gdzie szukać śladów rodziny?
 
-Nazwę zapisywano na wiele sposobów: Gynczknik, Jącznick, Gentznick, Jonczonka, Jentznick, Jensnik, Jenznick, a po polsku Jączniki i Jęczonki. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) [4](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [9](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [24](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c) Szukaj zestawu *Groß Jenznick, Kreis Schlochau*, ale dla dworu *Klein Jenznick, Kreis Konitz*.
+Nazwę zapisywano na wiele sposobów: Gynczknik, Jącznick, Gentznick, Jonczonka, Jentznick, Jensnik, Jenznick, a po polsku Jączniki i Jęczonki. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) [4](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [9](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [25](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c) Szukaj zestawu *Groß Jenznick, Kreis Schlochau*, ale dla dworu *Klein Jenznick, Kreis Konitz*.
 
-Od 1874 roku urząd stanu cywilnego był w Jęcznikach Wielkich, także dla Dębnicy. [22](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) W 1910 roku ewangelicy należeli do Człuchowa, a katolicy do Debrzna. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) Ewangelików sprzed 1869 roku szukaj w Chojnicach. [17](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=195) Dwór w Małych Jęcznikach miał urząd stanu cywilnego w Jakobsdorf, a katolicy stamtąd należeli do Człuchowa. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=170) [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n46/mode/1up)
+Od 1874 roku urząd stanu cywilnego był w Jęcznikach Wielkich, także dla Dębnicy. [23](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) W 1910 roku ewangelicy należeli do Człuchowa, a katolicy do Debrzna. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) Ewangelików sprzed 1869 roku szukaj w Chojnicach. [17](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=195) Dwór w Małych Jęcznikach miał urząd stanu cywilnego w Jakobsdorf, a katolicy stamtąd należeli do Człuchowa. [30](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=170) [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n46/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [69](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [73](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -399,15 +418,15 @@ Dotknij punktu na mapie, aby poznać jego związek z Jęcznikami. Możesz prze�
 
 ### Jęczniki Wielkie (Groß Jenznick)
 
-Wieś na południowym brzegu jeziora. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Wieś na południowym brzegu jeziora. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Jęczniki Małe (Klein Jenznick)
 
-Dwór na północnym brzegu. Jeszcze w 1910 roku w powiecie chojnickim. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up)
+Dwór na północnym brzegu. Jeszcze w 1910 roku w powiecie chojnickim. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up)
 
 ### Stacja Wierzchowo (Bf. Firchau)
 
-W połowie na polach Jęcznik. [48](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau)
+W połowie na polach Jęcznik. [51](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau)
 
 ### Wierzchowo (Firchau)
 
@@ -415,7 +434,7 @@ Tutaj od 1598 roku trzeba było mleć zboże. [4](https://polona.pl/preview/8a3
 
 ### Ględowo (Lichtenhagen)
 
-Przed 1878 rokiem był tu lokal wyborczy, „niecałe cztery kilometry” szosą. [23](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981)
+Przed 1878 rokiem był tu lokal wyborczy, „niecałe cztery kilometry” szosą. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981)
 
 ### Człuchów (Schlochau)
 
@@ -423,11 +442,11 @@ Zamek komtura, potem parafia ewangelików z Jęcznik. [1](https://polona.pl/pre
 
 ### Mąkowo (Mankau)
 
-Razem z Małymi Jęcznikami wyspa powiatu chojnickiego. [23](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981)
+Razem z Małymi Jęcznikami wyspa powiatu chojnickiego. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981)
 
 ### Dębnica (Damnitz)
 
-Jej mieszkańcy od 1874 roku zapisywali śluby i narodziny w Jęcznikach. [22](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
+Jej mieszkańcy od 1874 roku zapisywali śluby i narodziny w Jęcznikach. [23](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
 
 ### Brzeźno (Deutsch Briesen)
 
@@ -435,7 +454,7 @@ W 1598 roku mełło zboże w tym samym młynie. [4](https://polona.pl/preview
 
 ### Granica (Reichsgrenze)
 
-Od 1920 roku granica z Polską. W 1934 roku przejechali ją strażacy z Jęcznik. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [49](https://archive.org/details/kpbc.umk.pl.publikacja34111_189454)
+Od 1920 roku granica z Polską. W 1934 roku przejechali ją strażacy z Jęcznik. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [52](https://archive.org/details/kpbc.umk.pl.publikacja34111_189454)
 
 **Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Płonica](https://adamzorib.github.io/plonica/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -449,41 +468,41 @@ Dwór Boninów. W 1570 roku dzielili go dwaj szlachcice. [8](https://poewangel
 
 ### Jezioro (See)
 
-Najpewniej to samo, które w 1350 roku dostał sołtys. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Tu w 2009 roku znaleziono łabędzie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322)
+Najpewniej to samo, które w 1350 roku dostał sołtys. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Tu w 2009 roku znaleziono łabędzie. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322)
 
 ### Szosa do Człuchowa (Straße nach Schlochau)
 
-Szosa z Człuchowa schodzi tu do jeziora i do wsi. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Szosa z Człuchowa schodzi tu do jeziora i do wsi. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Plac (Dorfplatz)
 
-Dwie ulice obejmują podłużny plac. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Gdzieś tu stała gospoda Rudnicka. Dokładnego miejsca nie znamy. [44](https://commons.wikimedia.org/wiki/File:Gro%C3%9F_Jenznick,_Westpreu%C3%9Fen_-_Gasthof_(Zeno_Ansichtskarten).jpg)
+Dwie ulice obejmują podłużny plac. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Gdzieś tu stała gospoda Rudnicka. Dokładnego miejsca nie znamy. [47](https://commons.wikimedia.org/wiki/File:Gro%C3%9F_Jenznick,_Westpreu%C3%9Fen_-_Gasthof_(Zeno_Ansichtskarten).jpg)
 
 ### Duże podwórza (Höfe)
 
-Kilka gospodarstw z budynkami w czworobok. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Kilka gospodarstw z budynkami w czworobok. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Szosa do stacji (Straße zum Bahnhof)
 
-Prosta droga na południowy wschód. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Prosta droga na południowy wschód. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Szkoła przy stacji (Schule)
 
-Na mapie z 1935 roku podpisana „Schule”. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Na mapie z 1935 roku podpisana „Schule”. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Stacja (Bf. Firchau)
 
-Stacja wspólna z Wierzchowem. [48](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) Po wojnie chodzono tu do kościoła. [2](http://archiwum.ugczluchow.pl/rys-historyczny-jeczniki.html)
+Stacja wspólna z Wierzchowem. [51](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) Po wojnie chodzono tu do kościoła. [2](http://archiwum.ugczluchow.pl/rys-historyczny-jeczniki.html)
 
 ## Groß und Klein Jenznick im Kreis Schlochau
 
 Jęczniki Wielkie und Jęczniki Małe, bis 1945 Groß und Klein Jenznick, liegen östlich von Schlochau an zwei Ufern eines Sees. Am 17. März 1350 erneuerte der Komtur Ludolf Hake die Handfeste des Schulzen Wynand über 60 Hufen. Statt der zehnten Hufe vom Übermaß bekam der Schulze den See bei Klein Jenznick. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-1570 stand im Dorf eine Kirche. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) 1664 waren von 22 Bauern zwei übrig, die Kirche war niedergebrannt. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Der Schulzensohn August Semrau (1816–1893) schrieb plattdeutsche Gedichte, war 1848 Redakteur in Berlin und saß drei Jahre auf der Festung Glatz. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122) Klein Jenznick war eine Exklave des Kreises Konitz. [23](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981) 1888 kaufte die Ansiedlungskommission den Hof des einzigen Polen im Dorf. [34](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451) [33](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
+1570 stand im Dorf eine Kirche. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) 1664 waren von 22 Bauern zwei übrig, die Kirche war niedergebrannt. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Der Schulzensohn August Semrau (1816–1893) schrieb plattdeutsche Gedichte, war 1848 Redakteur in Berlin und saß drei Jahre auf der Festung Glatz. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122) Klein Jenznick war eine Exklave des Kreises Konitz. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981) 1888 kaufte die Ansiedlungskommission den Hof des einzigen Polen im Dorf. [36](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451) [35](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
 
-Einwohner beider Orte: 513 im Jahr 1871, 635 im Jahr 1885, 717 im Jahr 1910, 886 im Jahr 1925, 834 im Jahr 1939. [18](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [47](http://web.archive.org/web/20161021200951/http://gemeinde.gross-jenznick.kreis-schlochau.de/) [68](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+Einwohner beider Orte: 513 im Jahr 1871, 635 im Jahr 1885, 717 im Jahr 1910, 886 im Jahr 1925, 834 im Jahr 1939. [18](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [50](http://web.archive.org/web/20161021200951/http://gemeinde.gross-jenznick.kreis-schlochau.de/) [72](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
-Zur Familienforschung: Standesamt Groß Jenznick, evangelische Pfarrei Schlochau, bis 1869 Konitz, katholische Pfarrei Preußisch Friedland. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [17](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=195)
+Zur Familienforschung: Standesamt Groß Jenznick, evangelische Pfarrei Schlochau, bis 1869 Konitz, katholische Pfarrei Preußisch Friedland. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [17](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=195)
 
 ## Źródła i opracowania
 
@@ -546,155 +565,173 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 19. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, powiat Konitz](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=494) · DE  
    S. 480–481, nr 174: „Jenznick (Klein), adlig Gut”, 2 domy, 49 osób; w 1867 r. 43. — Odczyt ze skanu · XII 2026
 
-20. [Zentralblatt für die gesamte Unterrichtsverwaltung in Preußen, 1872](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=326) · DE  
+20. [Entscheidungen des Königlichen Obertribunals, t. 72, 1874, wyrok z 9 III 1874](https://www.digitale-sammlungen.de/de/view/bsb11183236?page=78) · DE  
+   S. 66–68: spór nowego właściciela z karczmarzem o 42 morgi wydzierżawione w 1864 r. na 12 lat; czy dzierżawa musi być na piśmie. — Tekst rozpoznany maszynowo · XII 2026
+
+21. [Zentralblatt für die gesamte Unterrichtsverwaltung in Preußen, 1872](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=326) · DE  
    Katolicki nauczyciel Seeger z Groß Jenznick dostaje orła do orderu domowego Hohenzollernów. — Tekst rozpoznany maszynowo · XII 2026
 
-21. [Königlich Preußische Ordensliste, 1886](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=974) · DE  
+22. [Königlich Preußische Ordensliste, 1886](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=974) · DE  
    S. 964, pod rokiem 1872: „16. März. Seeger (m. 50) Schullehrer zu Gr.-Jenznick”. — Tekst rozpoznany maszynowo · XII 2026
 
-22. [Amtsblatt für den Regierungsbezirk Marienwerder, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) · DE  
+23. [Amtsblatt für den Regierungsbezirk Marienwerder, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) · DE  
    Nr XV: Groß Jenznick z Damnitz; urzędnik Krüger, zastępca Musolf. — Tekst rozpoznany maszynowo · XII 2026
 
-23. [Anlagen zu den Verhandlungen des Hauses der Abgeordneten, 1878, nr 283](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981) · DE  
+24. [Anlagen zu den Verhandlungen des Hauses der Abgeordneten, 1878, nr 283](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981) · DE  
    S. 17. Landrat v. Tepper-Laski: Mankau, Platendienst i Klein-Jenznick są eksklawą powiatu Konitz. — Odczyt ze skanu · XII 2026
 
-24. [Słownik geograficzny Królestwa Polskiego, t. III, 1882, hasło Jęczniki](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c) · PL  
+25. [Słownik geograficzny Królestwa Polskiego, t. III, 1882, hasło Jęczniki](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c) · PL  
    S. 586–587 (obrazy 592–593). Dwie posiadłości w dwóch powiatach, rozdzielone jeziorem; kościół św. Katarzyny. Obejrzana s. 587, s. 586 tekst maszynowy. — Odczyt ze skanu · XII 2026
 
-25. [Thorner Presse, 1885, nr 81](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_081_137854) · DE  
+26. [Thorner Presse, 1885, nr 81](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_081_137854) · DE  
    Węgiel brunatny na głębokości dwóch metrów na gruncie Goedego, wybudowanie Gr. Jenznick. — Tekst rozpoznany maszynowo · XII 2026
 
-26. [Westpreußisches Volksblatt, 1885, nr 102](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr102) · DE  
+27. [Westpreußisches Volksblatt, 1885, nr 102](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr102) · DE  
    Wschodniofryzyjskie owce mleczne: Göde kupił dwa jagnięta za 55 marek. — Tekst rozpoznany maszynowo · XII 2026
 
-27. [Thorner Zeitung, 30 III 1887](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77385705) · DE  
+28. [Thorner Zeitung, 30 III 1887](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77385705) · DE  
    Udane krzyżowanie owiec u gospodarza G. — Tekst rozpoznany maszynowo · XII 2026
 
-28. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) · DE  
+29. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) · DE  
    S. 158–159, nr 33: 1469 ha, 63 domy, 578 mieszkańców (157 ewangelików, 415 katolików, 6 Żydów). — Odczyt ze skanu · XII 2026
 
-29. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885, powiat Konitz](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=170) · DE  
+30. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885, powiat Konitz](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=170) · DE  
    S. 156–157, nr 96: Klein Jenznick, 246 ha, 2 domy, 57 mieszkańców. — Odczyt ze skanu · XII 2026
 
-30. [Thorner Presse, 1886, nr 144](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_144_139472) · DE  
+31. [Thorner Presse, 1886, nr 144](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_144_139472) · DE  
    Korespondencja z Hammerstein, 21 VI: zakład o połknięcie żywej żaby. — Odczyt ze skanu · XII 2026
 
-31. [J. Heise, Die Bau- und Kunstdenkmäler der Provinz Westpreussen, z. IV, Gdańsk 1887](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) · DE  
+32. [J. Heise, Die Bau- und Kunstdenkmäler der Provinz Westpreussen, z. IV, Gdańsk 1887](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) · DE  
    S. 388, przypis 10 (obraz 159): „Jensnick h. 18. Jahrh. (?)”, kościół drewniany, XVIII wiek ze znakiem zapytania. — Odczyt ze skanu · XII 2026
 
-32. [Gazeta Rolnicza, 17 I 1889, nr 3](https://polona.pl/preview/2098efd9-dd0f-4762-afec-50de5bf08bec) · PL  
+33. [Zeitschrift des Königlich Preussischen Statistischen Bureaus, 1890](https://www.digitale-sammlungen.de/de/view/bsb11480720?page=30) · DE  
+   Z powodu jaglicy odwołano całe szczepienie w Groß Jenznick. — Tekst rozpoznany maszynowo · XII 2026
+
+34. [Gazeta Rolnicza, 17 I 1889, nr 3](https://polona.pl/preview/2098efd9-dd0f-4762-afec-50de5bf08bec) · PL  
    „Ostatni gospodarz polski Piekarski we wsi Jęczonki” sprzedał gospodarstwo komisji za 80 000 marek. — Tekst rozpoznany maszynowo · XII 2026
 
-33. [Haus der Abgeordneten, 39. posiedzenie, 20 III 1889](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308) · DE  
+35. [Haus der Abgeordneten, 39. posiedzenie, 20 III 1889](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308) · DE  
    S. 1183–1184. Poseł Florian Stablewski o jedynym Polaku w Groß-Jentznick i wykupie jego ziemi. — Odczyt ze skanu · XII 2026
 
-34. [Haus der Abgeordneten, Aktenstück nr 50, 1899: rachunek majątku kolonizacyjnego Groß-Jenznik](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451) · DE  
+36. [Haus der Abgeordneten, Aktenstück nr 50, 1899: rachunek majątku kolonizacyjnego Groß-Jenznik](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451) · DE  
    S. 1949–1951 (obrazy 451–453). Kupno 9 XI 1888, 193,1207 ha, koszt 82 244,68 marki, cztery miejsca osadników, nadwyżka 12 467,56 marki. — Odczyt ze skanu · XII 2026
 
-35. [Schematyzm szkolny prowincji Prusy Zachodnie, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
+37. [Schematyzm szkolny prowincji Prusy Zachodnie, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
    S. 125, nr 27: jednoklasowa katolicka szkoła półdniowa, 142 uczniów, nauczyciel Martin Hannemann, urodzony w 1849 roku. — Odczyt ze skanu · XII 2026
 
-36. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+38. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
    S. 156–157, nr 33: 69 domów, 602 mieszkańców (172 ewangelików, 430 katolików). — Odczyt ze skanu · XII 2026
 
-37. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895, powiat Konitz](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) · DE  
+39. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895, powiat Konitz](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) · DE  
    S. 154–155, nr 83: Klein Jenznick, 4 domy, 55 mieszkańców. — Odczyt ze skanu · XII 2026
 
-38. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
+40. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
    S. 112–113, nr 33: 65 domów, 589 mieszkańców. — Odczyt ze skanu · XII 2026
 
-39. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, powiat Konitz](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n46/mode/1up) · DE  
+41. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, powiat Konitz](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n46/mode/1up) · DE  
    S. 68–69, nr 85: Klein Jenznick, 4 domy, 60 mieszkańców. — Odczyt ze skanu · XII 2026
 
-40. [Gemeindelexikon für den Regierungsbezirk Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) · DE  
+42. [Gemeindelexikon für den Regierungsbezirk Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) · DE  
    S. 52–53, nr 33: 75 domów, 664 mieszkańców, 613 z językiem niemieckim, 49 z polskim. — Odczyt ze skanu · XII 2026
 
-41. [Gemeindelexikon für den Regierungsbezirk Marienwerder, spis z 1 XII 1910, powiat Konitz](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) · DE  
+43. [Gemeindelexikon für den Regierungsbezirk Marienwerder, spis z 1 XII 1910, powiat Konitz](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) · DE  
    S. 32, nr 84: Klein Jenznick, 245,7 ha, 5 domów, 53 mieszkańców, 44 z językiem niemieckim, 9 z polskim. — Odczyt ze skanu · XII 2026
 
-42. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+44. [Die Presse, 1912, nr 84](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569) · DE  
+   Trojaczki i dwa razy bliźnięta w jednej rodzinie w trzy lata. — Tekst rozpoznany maszynowo · XII 2026
+
+45. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks pruskich list strat: 96 wpisów z Jęcznikami, 72 osoby, 21 z adnotacją „tot”. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
-43. [Scranton Wochenblatt, 18 XI 1915](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1) · DE  
+46. [Scranton Wochenblatt, 18 XI 1915](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1) · DE  
    Proces berlińczyka w Chojnicach o okradanie kościołów; na liście Groß-Jenznick. — Tekst rozpoznany maszynowo · XII 2026
 
-44. [Pocztówka „Gr. Jenznick”, Photo-Kunst, Zoppot, początek XX wieku](https://commons.wikimedia.org/wiki/File:Gro%C3%9F_Jenznick,_Westpreu%C3%9Fen_-_Gasthof_(Zeno_Ansichtskarten).jpg) · DE  
+47. [Pocztówka „Gr. Jenznick”, Photo-Kunst, Zoppot, początek XX wieku](https://commons.wikimedia.org/wiki/File:Gro%C3%9F_Jenznick,_Westpreu%C3%9Fen_-_Gasthof_(Zeno_Ansichtskarten).jpg) · DE  
    Gospoda Alberta Rudnicka zimą. Domena publiczna; zbiór Zeno.org przez Wikimedia Commons, 2122 × 1322 piksele. — Odczyt ze skanu · XII 2026
 
-45. [Nowa Reforma, 1919, nr 202](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000047_1919_202_PP) · PL  
+48. [Nowa Reforma, 1919, nr 202](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000047_1919_202_PP) · PL  
    Warunki pokoju z maja 1919: „Polsce przypada: Niesewanz, Jenznick i Steinborn”. — Tekst rozpoznany maszynowo · XII 2026
 
-46. [Statystyka szkół ludowych, stan z 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up) · DE  
+49. [Statystyka szkół ludowych, stan z 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up) · DE  
    S. 72, nr 132: szkoła symultanna, 4 klasy, 147 dzieci (39 ewangelickich, 108 katolickich), 3 nauczycieli. — Odczyt ze skanu · XII 2026
 
-47. [G. Stübs, opis gminy Groß Jenznick według Gemeindelexikon z 1930 r. (spis z 16 VI 1925), kopia w Internet Archive](http://web.archive.org/web/20161021200951/http://gemeinde.gross-jenznick.kreis-schlochau.de/) · DE  
+50. [G. Stübs, opis gminy Groß Jenznick według Gemeindelexikon z 1930 r. (spis z 16 VI 1925), kopia w Internet Archive](http://web.archive.org/web/20161021200951/http://gemeinde.gross-jenznick.kreis-schlochau.de/) · DE  
    Gmina z dwiema miejscowościami: 17,1 km², 92 domy, 174 gospodarstwa domowe, 886 mieszkańców (435 mężczyzn i 451 kobiet). — Opracowanie wtórne · odczyt XII 2026
 
-48. [Heimatkreis Schlochau, opisy gmin okręgu Schlochau](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) · DE  
+51. [Heimatkreis Schlochau, opisy gmin okręgu Schlochau](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) · DE  
    Groß Jenznick: wieś placowa z wieloma wybudowaniami, 1714 ha, 833 mieszkańców, 200 gospodarstw domowych; dworzec Firchau w połowie na gruntach Jęcznik. — Opracowanie wtórne · odczyt XII 2026
 
-49. [Dziennik Bydgoski, 1934, nr 111](https://archive.org/details/kpbc.umk.pl.publikacja34111_189454) · PL  
+52. [Dziennik Bydgoski, 1934, nr 111](https://archive.org/details/kpbc.umk.pl.publikacja34111_189454) · PL  
    Pożar w Moszczenicy w powiecie chojnickim; pomagały „straże pożarne z Niemiec z miejscowości Firchau i Gr. Jenznick”. — Tekst rozpoznany maszynowo · XII 2026
 
-50. [Topographische Karte 1:25 000, ark. 2370 Schlochau, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) · MAPA  
+53. [Topographische Karte 1:25 000, ark. 2370 Schlochau, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) · MAPA  
    Obie wsie po dwóch stronach jeziora, dwór w Małych, szkoły, wybudowania, stacja Firchau. — Odczyt ze skanu · XII 2026
 
-51. [R. Drozd, wykaz rodzin z 14 IX 1947, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+54. [R. Drozd, wykaz rodzin z 14 IX 1947, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 238: Jęczniki Wielkie, 44 rodziny polskie i 6 ukraińskich. — Sprawdzono ze źródłem · XII 2026
 
-52. [Głos Słupski, 24 II 1970, nr 55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+55. [Głos Słupski, 24 II 1970, nr 55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk: Jęczniki Wielkie zajęte 24 II 1945 przez 19. armię. — Tekst rozpoznany maszynowo · XII 2026
 
-53. [Głos Koszaliński, IV 1967, nr 83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66421) · PL  
+56. [Głos Koszaliński, IV 1967, nr 83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66421) · PL  
    Oprysk spalił rolnikowi z Jęcznik Wielkich 120 drzew i 100 krzewów. — Tekst rozpoznany maszynowo · XII 2026
 
-54. [Głos Słupski, V 1967, nr 125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66608) · PL  
+57. [Głos Słupski, V 1967, nr 125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66608) · PL  
    „Folklor patykiem pisany”: sklep w Jęcznikach sprzedaje 500–750 butelek wina miesięcznie. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Głos Koszaliński, 2 VI 1969, nr 139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69875) · PL  
+58. [Głos Koszaliński, 2 VI 1969, nr 139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69875) · PL  
    Wybory 1 VI 1969: pełnoletnia w dniu głosowania mieszkanka Jęcznik dostaje kwiaty i album. — Tekst rozpoznany maszynowo · XII 2026
 
-56. [Głos Koszaliński, 6 IX 1970, nr 248](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70586) · PL  
+59. [Głos Koszaliński, 6 IX 1970, nr 248](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70586) · PL  
    Franciszek Bielawski, dyrektor PGR Jęczniki Małe, dostaje Krzyż Kawalerski. — Tekst rozpoznany maszynowo · XII 2026
 
-57. [Głos Koszaliński, 29 VI 1971, nr 180](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) · PL  
+60. [Głos Koszaliński, 29 VI 1971, nr 180](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) · PL  
    Nekrolog Franciszka Bielawskiego, zmarłego 26 VI 1971. — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Głos Słupski, 25 VII 1971, nr 206](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71083) · PL  
+61. [Głos Słupski, 25 VII 1971, nr 206](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71083) · PL  
    Turniej gromad Jęczniki–Mosiny na stadionie w Wierzchowie, 22 VII, wynik 21:14. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [Głos Pomorza, II 1989, nr 36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914) · PL  
+62. [Głos Pomorza, II 1989, nr 36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914) · PL  
    „Ten strajk nie jest dla nas zaskoczeniem”: strajk w Zakładzie Rolnym Jęczniki 9 II 1989. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [Dziennik Człuchowski, 5 VII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403) · PL  
+63. [Dziennik Człuchowski, 5 VII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403) · PL  
    Tabela klasy B: Interrol Jęczniki 7. miejsce z 15 punktami, Zryw Jęczniki 8. z 14. — Tekst rozpoznany maszynowo · XII 2026
 
-61. [Dziennik Człuchowski, 9 I 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322) · PL  
+64. [Dziennik Człuchowski, 9 I 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322) · PL  
    Trzy młode łabędzie przymarzły do jeziora w Jęcznikach Wielkich. — Tekst rozpoznany maszynowo · XII 2026
 
-62. [Dziennik Bałtycki, 11 IX 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82455) · PL  
+65. [Dziennik Bałtycki, 11 IX 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82455) · PL  
    „Wykopią ekologiczną bombę spod ziemi”: mogilnik w Jęcznikach Małych, 17 studni i silos, ponad 45 ton środków chemicznych. — Tekst rozpoznany maszynowo · XII 2026
 
-63. [Dziennik Bałtycki, 16 X 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460) · PL  
+66. [Dziennik Bałtycki, 16 X 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460) · PL  
    „Jęczniki wreszcie pozbyły się ekologicznej bomby”: prace od 1 do 12 X 2009, blisko 700 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
 
-64. [Dziennik Bałtycki, 18 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) · PL  
+67. [Dziennik Bałtycki, 18 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) · PL  
    Historia parafii w Wierzchowie i rozmowa z proboszczem o planach kaplicy w Jęcznikach Małych. — Tekst rozpoznany maszynowo · XII 2026
 
-65. [Dziennik Bałtycki, 6 VIII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82639) · PL  
+68. [Dziennik Bałtycki, 6 VIII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82639) · PL  
    Opis sołectwa: 309 mieszkańców w Jęcznikach Wielkich, 316 w Małych; jezioro, świetlica, obelisk, cmentarz. — Tekst rozpoznany maszynowo · XII 2026
 
-66. [Polska w liczbach: Jęczniki Wielkie i Jęczniki Małe (osobna strona osady), dane GUS](https://www.polskawliczbach.pl/wies_Jeczniki_Wielkie) · PL  
+69. [Polska w liczbach: Jęczniki Wielkie i Jęczniki Małe (osobna strona osady), dane GUS](https://www.polskawliczbach.pl/wies_Jeczniki_Wielkie) · PL  
    Liczba ludności w latach 1998, 2002, 2011 i 2021 z podziałem na kobiety i mężczyzn. — Opracowanie wtórne · odczyt XII 2026
 
-67. [Luther z Brunszwiku, Wikipedia](https://pl.wikipedia.org/wiki/Luther_z_Brunszwiku) · PL  
+70. [Dziennik Bałtycki, 27 VIII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) · PL  
+   Barszcz Sosnowskiego na placu zabaw w Jęcznikach; sprowadzony w latach siedemdziesiątych jako pasza. — Tekst rozpoznany maszynowo · XII 2026
+
+71. [Luther z Brunszwiku, Wikipedia](https://pl.wikipedia.org/wiki/Luther_z_Brunszwiku) · PL  
    Wielki mistrz zakonu krzyżackiego w latach 1331–1335. — Opracowanie wtórne · odczyt XII 2026
 
-68. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+72. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Groß Jenznick: 1925: 838, 1933: 835, 1939: 834. — Sprawdzono ze źródłem · XII 2026
 
-69. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+73. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+74. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+   Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
+
+75. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+   Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
