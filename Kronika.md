@@ -62,13 +62,13 @@ Wielkie Jęczniki w spisie dóbr królewskich. Druk z 1938 roku. [6](https://
 
 Dwaj sołtysi powinni dać czternaście korców owsa. „Dla zniszczenia wielkiego” dali cztery i pół. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Kościół odbudowano później, ale daty nie znamy. W 1887 roku spisano go jako drewniany, z XVIII wieku, ze znakiem zapytania. [32](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Patronką była święta Katarzyna. [25](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
+Kościół odbudowano później, ale daty nie znamy. W 1887 roku spisano go jako drewniany, z XVIII wieku, ze znakiem zapytania. [32](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Kalendarz z 1935 roku opisał go dokładniej. Ściany były z połówek pni, ułożonych poziomo i splecionych na rogach. Tak samo zbudowano w 1599 roku kościół w sąsiednim [Wierzchowie](https://adamzorib.github.io/wierzchowo/), a jęcznicki miał być „trochę młodszy”. [93](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1935_300.172622302/page/n103/mode/1up) Patronką była święta Katarzyna. [25](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
 
 ## 1772–1871 · Syn sołtysa i skradzione sanie
 
 ### Mała wieś, mały dwór
 
-W 1773 roku w Jęcznikach Wielkich mieszkało 138 osób, mniej więcej po połowie luteranów i katolików. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-wielkie-cmentarz.html) W 1821 roku było ich 159, a w dworze po drugiej stronie 24. Małe Jęczniki leżały już w innym powiecie, chojnickim. [10](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=270)
+W 1773 roku w Jęcznikach Wielkich mieszkało 138 osób, mniej więcej po połowie luteranów i katolików. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-wielkie-cmentarz.html) W 1821 roku było ich 159, a w dworze po drugiej stronie 24. Małe Jęczniki leżały już w innym powiecie, chojnickim. [10](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=270) Tamtejszy dwór miał własny sąd nad swoimi ludźmi. W 1837 roku prowadził go już sąd królewski w Człuchowie. [94](https://www.digitale-sammlungen.de/de/view/bsb10552756?page=159)
 
 ![Jedno jezioro, dwa podpisy](assets/mapa1800.webp)
 
@@ -78,17 +78,29 @@ W 1773 roku w Jęcznikach Wielkich mieszkało 138 osób, mniej więcej po po
 
 25 września 1816 roku urodził się tu August Semrau, syn sołtysa. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122) [12](https://www.digitale-sammlungen.de/de/view/bsb11832542?page=76) Chodził do gimnazjum w Chełmnie, studiował w Berlinie i Wrocławiu. W 1845 roku wydał w Chojnicach 43 strony wierszy w Plattdeutsch, mowie tutejszych niemieckich wsi. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
 
-W czasie rewolucji 1848 roku redagował w Berlinie demokratyczną gazetę „Reform”. Potem spędził trzy lata w twierdzy w Kłodzku. Potem przez trzydzieści jeden lat był redaktorem we Wrocławiu. Wiersze wznawiano dwa razy, ostatni raz dwa lata przed jego śmiercią. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
+W czasie rewolucji 1848 roku redagował w Berlinie demokratyczną gazetę „Reform”. Trzy lata spędził w twierdzy w Kłodzku, o czym opowiadamy niżej. Potem przez trzydzieści jeden lat był redaktorem we Wrocławiu. Wiersze wznawiano dwa razy, ostatni raz dwa lata przed jego śmiercią. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
 
 ![Poeta z Jęcznik](assets/semrau1896.webp)
 
 Życiorys Augusta Semraua w roczniku językoznawców. Pod spodem trzy wydania jego wierszy. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
 
-W 1834 roku do gimnazjum w Chojnicach chodziło dwóch chłopców z Jęcznik: siedemnastoletni August Semrau, najpewniej późniejszy poeta, i piętnastoletni August Gatz. [76](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n22) [77](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n25)
+W 1834 roku do gimnazjum w Chojnicach chodziło dwóch chłopców z Jęcznik: siedemnastoletni August Semrau, najpewniej późniejszy poeta, i piętnastoletni August Gatz. [76](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n22) [77](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n25) Gatz szesnaście lat później skończył seminarium nauczycielskie w Grudziądzu. Miał 31 lat i był najstarszy z trzynastu. [92](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=235)
 
 ### Sanie sprzed karczmy
 
 31 stycznia 1848 roku wieczorem sanie z majątku Dobbrin wracały z Chojnic, dokąd zawiozły okowitę. Ciągnęły je trzy konie. Po drodze dołączyli dwaj nieznajomi i spoili woźnicę wódką. Przed karczmą w Jęcznikach sanie stanęły, a nieprzytomnego woźnicę wniesiono do izby. Wtedy sanie zniknęły, najpewniej razem z nieznajomymi. Landrat opisał konie w gazecie: ciemnobrązowy wałach i dwie jasnobrązowe klacze. [14](https://archive.org/details/kreisblatt-flatow-1848) Czy się znalazły, nie wiemy.
+
+### Mowa spod Neptuna
+
+19 marca 1848 roku we Wrocławiu zebrał się tłum. W Prusach trwała rewolucja. August Semrau, syn sołtysa z Jęcznik, stanął na obmurowaniu fontanny z Neptunem i przemawiał. Oprócz niego mówili między innymi hrabia i czeladnik krawiecki. [83](https://www.digitale-sammlungen.de/de/view/bsb10505446?page=1523) Nadburmistrz poprosił mówców, żeby uspokoili ludzi. Podpisali więc razem odezwę. Prosili w niej, żeby na razie nie stawiać gwałtownych żądań. Kończyła się słowami: „Niech żyje wolność, niech żyje lud, niech żyje ojczyzna!”. [84](https://www.digitale-sammlungen.de/de/view/bsb10487143?page=911)
+
+![Podpis pod odezwą](assets/odezwa1848.webp)
+
+„Niech żyje wolność, niech żyje lud, niech żyje ojczyzna!” Drugi podpisał A. Semrau. [84](https://www.digitale-sammlungen.de/de/view/bsb10487143?page=911)
+
+W maju 1849 roku we Wrocławiu doszło do walk na ulicach. Semraua oskarżono, że podburzał do nich plakatem i mowami. [86](https://www.digitale-sammlungen.de/de/view/bsb11575555?page=476) Rok później stanął przed sądem. Powiedział, że jest socjalistą, i to „z całą świadomością”. Bronił się ostro i dowcipnie. Sprawozdawca bał się, że przysięgłym się to nie spodoba. [85](https://www.digitale-sammlungen.de/de/view/bsb10394606?page=204) Dostał trzy lata twierdzy. [86](https://www.digitale-sammlungen.de/de/view/bsb11575555?page=476)
+
+Siedział w kazamatach w Kłodzku. [87](https://www.digitale-sammlungen.de/de/view/bsb10136856?page=188) Pod koniec marca 1853 roku miał wyjść na wolność. Przez następne trzy lata miała go pilnować policja. Gazeta dodała, że śnieg sypie już siódmy dzień. [88](https://www.digitale-sammlungen.de/de/view/bsb10504391?page=1441)
 
 ### Pół wieku przy tablicy
 
@@ -125,6 +137,18 @@ Wyjaśnienie landrata w druku sejmowym. [24](https://www.digitale-sammlungen.de
 W 1864 roku karczmarz wziął w dzierżawę na dwanaście lat około 42 mórg pola. Potem gospodarstwo sprzedano na licytacji i nowy właściciel zażądał ziemi z powrotem. Karczmarz pokazał umowę. Przysiąc na podpis nie chciał, bo w aktach leżał odpis, a nie oryginał. [20](https://www.digitale-sammlungen.de/de/view/bsb11183236?page=78)
 
 Sąd w Kwidzynie uznał, że przy czynszu trzynastu talarów wystarczy umowa ustna. W marcu 1874 roku trybunał w Berlinie uchylił ten wyrok. [20](https://www.digitale-sammlungen.de/de/view/bsb11183236?page=78) Kto w końcu orał te 42 morgi, nie wiemy.
+
+### Dziesięć kilo lekkiej lektury
+
+We wrześniu 1877 roku gazeta podała wyniki konkursu na felieton. Ogłosiło go biuro literackie w Berlinie. Przyszły 134 teksty. Trzecią nagrodę dostał August Semrau, syn sołtysa z Jęcznik, dawny więzień z Kłodzka, a teraz redaktor we Wrocławiu. [89](https://www.digitale-sammlungen.de/de/view/bsb11353194?page=290)
+
+![Nagrodzony felieton](assets/felieton1878.webp)
+
+„Słowo za domowymi bibliotekami”, August Semrau, trzecia nagroda. [90](https://www.digitale-sammlungen.de/de/view/bsb11966954?page=57)
+
+W tym tekście lekarz każe mu odpoczywać i czytać najwyżej lekkie rzeczy. Semrau posyła więc do wypożyczalni. Pół godziny później przy łóżku leży „co najmniej dziesięć kilo” lekkich rzeczy. Książki są brudne i podarte. Na marginesie, obok czułych scen, gospodyni zapisała pranie: dziesięć koszul, dwadzieścia par skarpet, piętnaście chustek. Dziecko dorysowało kolumny jeźdźców. Z plam da się odczytać cudzy obiad, od zupy do deseru. [90](https://www.digitale-sammlungen.de/de/view/bsb11966954?page=57)
+
+Na końcu Semrau odsyła książki. Za odzyskaną kaucję chce kupić własne. „Zakładajmy domowe biblioteki!”, kończy. [90](https://www.digitale-sammlungen.de/de/view/bsb11966954?page=57)
 
 ### Gospodarz Göde
 
@@ -176,6 +200,8 @@ W 1912 roku toruńska gazeta pisała o rodzinie z Jęcznik, w której w tr
 
 Czterej synowie gospodarzy z Wielkich Jęcznik zapisali w szkole, kim chcą być. Anton Konitzer zdał maturę w Chojnicach w 1895 roku i wybrał teologię. Louis Bordt skończył rok później szkołę w Debrznie i chciał gospodarować. W 1904 roku Willi Rahmel wybrał medycynę, a August Konitzer pracę w sądzie. [80](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) [79](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) [81](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19) [82](https://archive.org/details/kpbc.umk.pl.1776_Preusich_Friedland_Konigliches_Progymnasium_zu_1904_001_243527/page/n11)
 
+Z Wielkich Jęcznik pochodził też ksiądz Bruno Stolpmann, urodzony w 1913 roku. Od 1948 roku był księdzem przy kaplicy w miasteczku Dahme na południe od Berlina. W 1925 roku żyło tam stu katolików, w 1946 roku już 569. Większość przybyszów to najpewniej uciekinierzy i wysiedleni ze wschodu. [95](https://archive.org/details/oapen-20.500.12657-47748)
+
 ### Cztery wpisy
 
 Na listach strat z pierwszej wojny jest około 70 osób z obu wsi. Przy 21 stoi słowo „tot”, czyli „nie żyje”. [45](https://doi.org/10.5281/zenodo.18330751) Albert Schmidt jest na czterech listach. Kwiecień 1915: ranny. Wrzesień 1916: ranny. Grudzień 1917: zaginiony. Kwiecień 1918: nie żyje. [45](https://doi.org/10.5281/zenodo.18330751) Czy to jeden człowiek? Wskazują na to tylko nazwisko i wieś.
@@ -189,6 +215,12 @@ W 1915 roku w Chojnicach sądzono berlińczyka, który okradał kościoły. N
 ### Jedno zdanie w gazecie
 
 W maju 1919 roku polska gazeta podała warunki pokoju. „Polsce przypada: Niesewanz, Jenznick i Steinborn”, pisała „Nowa Reforma”. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000047_1919_202_PP) Niesewanz to [Nieżywięć](https://adamzorib.github.io/niezywiec/), Steinborn to [Słupia](https://adamzorib.github.io/slupia/). Wszystkie trzy wsie zostały jednak w Niemczech.
+
+Wyjaśnienie przyniosła depesza z Berlina z 25 czerwca 1919 roku. Na ostatecznej mapie granicę koło Chojnic poprowadzono inaczej. Linia kolejowa z Chojnic do Piły została dzięki temu po niemieckiej stronie. Granica miała przeciąć tory właśnie „koło Jenznick”. [91](https://www.digitale-sammlungen.de/de/view/bsb00131410?page=423) O losie wsi zdecydowały więc najpewniej szyny.
+
+![Granica koło torów](assets/granica1919.webp)
+
+Monachijska gazeta z 26 czerwca 1919 roku. W ostatnim wierszu: granica przecina tory „bei Jenznick”. [91](https://www.digitale-sammlungen.de/de/view/bsb00131410?page=423)
 
 ### Wreszcie razem
 
@@ -292,11 +324,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **31 I 1848** — Sprzed karczmy znikają sanie z trzema końmi. [14](https://archive.org/details/kreisblatt-flatow-1848)
 
+**19 III 1848** — August Semrau przemawia we Wrocławiu spod Neptuna. [83](https://www.digitale-sammlungen.de/de/view/bsb10505446?page=1523)
+
+**1 VI 1850** — Sąd skazuje Semraua na trzy lata twierdzy. [85](https://www.digitale-sammlungen.de/de/view/bsb10394606?page=204)
+
 **18 XI 1867** — Termin pierwszej licytacji wolnego sołectwa. [15](https://www.digitale-sammlungen.de/de/view/bsb10486499?page=1212)
 
 **1869** — Ewangelicy przechodzą do parafii w Człuchowie. [17](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=195)
 
 **1 XII 1871** — Spis: 464 osoby w Wielkich, 49 w Małych. [18](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=494)
+
+**IX 1877** — Trzecia nagroda za felieton Semraua. [89](https://www.digitale-sammlungen.de/de/view/bsb11353194?page=290)
 
 **1878** — Sejm czyta pismo landrata o wyspie powiatu chojnickiego. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981)
 
@@ -319,6 +357,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **30 IV 1918** — Albert Schmidt po raz czwarty na liście strat. [45](https://doi.org/10.5281/zenodo.18330751)
 
 **V 1919** — Gazeta podaje, że wieś przypadnie Polsce. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000047_1919_202_PP)
+
+**25 VI 1919** — Depesza: granica przetnie tory koło Jenznick. [91](https://www.digitale-sammlungen.de/de/view/bsb00131410?page=423)
 
 **1927** — Szkoła ma 147 dzieci. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
 
@@ -385,6 +425,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Lorenz Lewe** — stracony za czary w 1623 roku
 
 **August Semrau** — poeta i redaktor, 1816–1893
+
+**August Gatz** — uczeń w Chojnicach, w 1850 roku skończył seminarium nauczycielskie
+
+**Bruno Stolpmann** — ksiądz, 1913–1973
 
 **Johann Seeger** — nauczyciel od 1833 roku
 
@@ -763,6 +807,45 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Program progimnazjum w Debrznie (Pr. Friedland), 1904](https://archive.org/details/kpbc.umk.pl.1776_Preusich_Friedland_Konigliches_Progymnasium_zu_1904_001_243527/page/n11) · DE  
    S. 12: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1903/04. — Odczyt ze skanu · XII 2026
+
+83. [Königlich privilegirte Berlinische Zeitung („Vossische Zeitung”), marzec 1848](https://www.digitale-sammlungen.de/de/view/bsb10505446?page=1523) · DE  
+   List z Wrocławia z 21 marca: Semrau, May, Pelz i hrabia Reichenbach przemawiają z obmurowania fontanny Neptuna. — Odczyt ze skanu · XII 2026
+
+84. [„Leipziger Zeitung”, 24 marca 1848, s. 1777](https://www.digitale-sammlungen.de/de/view/bsb10487143?page=911) · DE  
+   Zakończenie odezwy wrocławskiej „Deputacji Ludowej” z podpisem A. Semrau. — Odczyt ze skanu · XII 2026
+
+85. [Hitzig’s Annalen der deutschen und ausländischen Criminal-Rechtspflege, 1850, s. 200–201](https://www.digitale-sammlungen.de/de/view/bsb10394606?page=204) · DE  
+   Sprawozdanie z wrocławskiego procesu po walkach z maja 1849 roku. Obrona Semraua. — Odczyt ze skanu · XII 2026
+
+86. [Geschichte der Stadt Breslau im neunzehnten Jahrhundert, 1884, s. 455–456](https://www.digitale-sammlungen.de/de/view/bsb11575555?page=476) · DE  
+   Opis procesu: zarzuty wobec Semraua i wyrok, trzy lata twierdzy w Kłodzku. — Odczyt ze skanu · XII 2026
+
+87. [Gustav Rasch, Aus meiner Festungszeit, 1868, s. 172](https://www.digitale-sammlungen.de/de/view/bsb10136856?page=188) · DE  
+   Semrau, redaktor „Breslauer Morgenzeitung”, siedział trzy lata w kazamatach w Kłodzku. — Odczyt ze skanu · XII 2026
+
+88. [„Allgemeine Zeitung”, 29 marca 1853, s. 1395](https://www.digitale-sammlungen.de/de/view/bsb10504391?page=1441) · DE  
+   List z Wrocławia z 25 marca: Semrau wychodzi z twierdzy, trzy lata nadzoru policji, siódmy dzień śnieżycy. — Odczyt ze skanu · XII 2026
+
+89. [„Didaskalia”, 21 września 1877](https://www.digitale-sammlungen.de/de/view/bsb11353194?page=290) · DE  
+   Wynik konkursu na felieton: 134 prace, trzecia nagroda dla Augusta Semraua. — Odczyt ze skanu · XII 2026
+
+90. [Ernster Sinn im heiteren Wort. Deutsche Preis-Feuilletons, Berlin 1878, s. 29–38](https://www.digitale-sammlungen.de/de/view/bsb11966954?page=57) · DE  
+   August Semrau, „Ein Wort für die Hausbibliotheken”. Pełny tekst felietonu. — Odczyt ze skanu · XII 2026
+
+91. [„Münchner Neueste Nachrichten”, nr 246, 26 czerwca 1919, s. 1](https://www.digitale-sammlungen.de/de/view/bsb00131410?page=423) · DE  
+   Artykuł „Die neue Ostgrenze”: granicę zmieniono tak, żeby kolej z Chojnic do Piły została w Niemczech. — Odczyt ze skanu · XII 2026
+
+92. [Amtsblatt der Regierung zu Marienwerder, 1850, s. 203](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=235) · DE  
+   Lista absolwentów seminarium nauczycielskiego w Grudziądzu. Pod numerem 3 August Gatz z Jenznick, 31 lat. — Odczyt ze skanu · XII 2026
+
+93. [Heimatkalender für den Kreis Deutsch Krone, 1935, s. 102](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1935_300.172622302/page/n103/mode/1up) · DE  
+   Opis drewnianych kościołów, wśród nich kościoła w Groß Jenznick. — Odczyt ze skanu · XII 2026
+
+94. [W. F. C. Starke, Justiz-Verwaltungs-Statistik des Preussischen Staats, 1839, s. 155](https://www.digitale-sammlungen.de/de/view/bsb10552756?page=159) · DE  
+   Sąd w Człuchowie i sądy dworskie, które prowadził. Wśród nich Klein-Jenznick. — Odczyt ze skanu · XII 2026
+
+95. [Belastung und Bereicherung, 2020, s. 628](https://archive.org/details/oapen-20.500.12657-47748) · DE  
+   Praca o wysiedlonych w Brandenburgii. Ksiądz Bruno Stolpmann, urodzony w 1913 roku w Groß Jenznick. — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
