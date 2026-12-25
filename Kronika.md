@@ -84,6 +84,8 @@ W czasie rewolucji 1848 roku redagował w Berlinie demokratyczną gazetę „
 
 Życiorys Augusta Semraua w roczniku językoznawców. Pod spodem trzy wydania jego wierszy. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
 
+W 1834 roku do gimnazjum w Chojnicach chodziło dwóch chłopców z Jęcznik: siedemnastoletni August Semrau, najpewniej późniejszy poeta, i piętnastoletni August Gatz. [76](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n22) [77](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n25)
+
 ### Sanie sprzed karczmy
 
 31 stycznia 1848 roku wieczorem sanie z majątku Dobbrin wracały z Chojnic, dokąd zawiozły okowitę. Ciągnęły je trzy konie. Po drodze dołączyli dwaj nieznajomi i spoili woźnicę wódką. Przed karczmą w Jęcznikach sanie stanęły, a nieprzytomnego woźnicę wniesiono do izby. Wtedy sanie zniknęły, najpewniej razem z nieznajomymi. Landrat opisał konie w gazecie: ciemnobrązowy wałach i dwie jasnobrązowe klacze. [14](https://archive.org/details/kreisblatt-flatow-1848) Czy się znalazły, nie wiemy.
@@ -91,6 +93,10 @@ W czasie rewolucji 1848 roku redagował w Berlinie demokratyczną gazetę „
 ### Pół wieku przy tablicy
 
 W 1833 roku wieś dostała na stałe nauczyciela Johanna Seegera. [13](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=293) 16 marca 1872 roku nauczyciel Seeger z Jęcznik dostał pruski order. [21](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=326) W spisie orderów stoi przy nim liczba 50, najpewniej za pięćdziesiąt lat służby. [22](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=974) Jeśli to ten sam człowiek, uczył od około 1822 roku.
+
+### Szkarlatyna
+
+Gustav Bonin z Wielkich Jęcznik był w drugiej klasie gimnazjum w Chojnicach. Umarł w domu na szkarlatynę 22 maja 1856 roku, mimo „najwierniejszej opieki”, jak napisała szkoła. [78](https://archive.org/details/kpbc.umk.pl.550_konitz_jahresberichtuber_1856_001_212524/page/n57) W tym samym miesiącu umarło jeszcze dwóch jej uczniów. [78](https://archive.org/details/kpbc.umk.pl.550_konitz_jahresberichtuber_1856_001_212524/page/n57)
 
 ### Sołectwo pod młotkiem
 
@@ -162,9 +168,13 @@ Powiększony fragment pocztówki. Kto to jest, nie wiemy. Photo-Kunst, Zoppot, d
 
 ### Dwór Boninów
 
-Dwór w Małych Jęcznikach należał do Boninów. Otto Bonin umarł w 1909 roku, miał trzydzieści lat. W 1992 roku jego nagrobek stał jeszcze na małym cmentarzu z ceglanym murem i lipami. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) W 1910 roku w dworskiej wsi mieszkały 53 osoby. Dziewięć mówiło po polsku. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) W Wielkich na 664 osoby po polsku mówiło 49. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
+Dwór w Małych Jęcznikach należał do Boninów. Otto Bonin urodził się 5 września 1879 roku. W 1896 roku zdał egzamin końcowy w progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/). [79](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) Umarł w 1909 roku, miał trzydzieści lat. W 1992 roku jego nagrobek stał jeszcze na małym cmentarzu z ceglanym murem i lipami. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) W 1910 roku w dworskiej wsi mieszkały 53 osoby. Dziewięć mówiło po polsku. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) W Wielkich na 664 osoby po polsku mówiło 49. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
 W 1912 roku toruńska gazeta pisała o rodzinie z Jęcznik, w której w trzy lata urodziły się trojaczki i dwa razy bliźnięta. Z siedmiorga dzieci żyło pięcioro. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569)
+
+### Ksiądz, rolnik, lekarz
+
+Czterej synowie gospodarzy z Wielkich Jęcznik zapisali w szkole, kim chcą być. Anton Konitzer zdał maturę w Chojnicach w 1895 roku i wybrał teologię. Louis Bordt skończył rok później szkołę w Debrznie i chciał gospodarować. W 1904 roku Willi Rahmel wybrał medycynę, a August Konitzer pracę w sądzie. [80](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) [79](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) [81](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19) [82](https://archive.org/details/kpbc.umk.pl.1776_Preusich_Friedland_Konigliches_Progymnasium_zu_1904_001_243527/page/n11)
 
 ### Cztery wpisy
 
@@ -732,6 +742,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 75. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+76. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1834](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n22) · DE  
+   S. 23: spis wszystkich uczniów gimnazjum, 1834. — Odczyt ze skanu · XII 2026
+
+77. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1834](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n25) · DE  
+   S. 26: spis wszystkich uczniów gimnazjum, 1834. — Odczyt ze skanu · XII 2026
+
+78. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1856](https://archive.org/details/kpbc.umk.pl.550_konitz_jahresberichtuber_1856_001_212524/page/n57) · DE  
+   S. 18: kronika szkoły: śmierć ucznia Gustava Bonina 22 maja 1856. — Odczyt ze skanu · XII 2026
+
+79. [Program progimnazjum w Debrznie (Pr. Friedland), 1896](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) · DE  
+   S. 11: absolwenci ze świadectwem dojrzałości do obersekundy, Wielkanoc 1896. — Odczyt ze skanu · XII 2026
+
+80. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1895](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) · DE  
+   S. 27: maturzyści, 1 września 1894 i 20 marca 1895. — Odczyt ze skanu · XII 2026
+
+81. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1904](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19) · DE  
+   S. 20: maturzyści, 24 września 1903 i 16 marca 1904. — Odczyt ze skanu · XII 2026
+
+82. [Program progimnazjum w Debrznie (Pr. Friedland), 1904](https://archive.org/details/kpbc.umk.pl.1776_Preusich_Friedland_Konigliches_Progymnasium_zu_1904_001_243527/page/n11) · DE  
+   S. 12: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1903/04. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
