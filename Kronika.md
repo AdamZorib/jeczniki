@@ -204,6 +204,12 @@ W Wielkich Jęcznikach też był większy właściciel ziemski, pan Roggenbach.
 
 W 1912 roku toruńska gazeta pisała o rodzinie z Jęcznik, w której w trzy lata urodziły się trojaczki i dwa razy bliźnięta. Z siedmiorga dzieci żyło pięcioro. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569)
 
+### Z biletem na zderzakach
+
+W grudniu 1906 roku stolarz z Wielkich Jęcznik chciał pojechać do Chojnic. Na stację Firchau, dziś Wierzchowo, przyszedł trochę spóźniony. Bilet jeszcze kupił, ale gdy wszedł na peron, pociąg już ruszał. Stolarz wskoczył więc na zderzaki i tak pojechał. [98](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1)
+
+Po drodze zauważyli go dróżnicy. W Chojnicach kolejarze już na niego „czekali”. Gazeta nazwała to „wesołą jazdą”. Z nazwiska podała tylko początek: „Sch.”. Czy dostał karę, nie napisała. [98](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1)
+
 ### Ksiądz, rolnik, lekarz
 
 Czterej synowie gospodarzy z Wielkich Jęcznik zapisali w szkole, kim chcą być. Anton Konitzer zdał maturę w Chojnicach w 1895 roku i wybrał teologię. Louis Bordt skończył rok później szkołę w Debrznie i chciał gospodarować. W 1904 roku Willi Rahmel wybrał medycynę, a August Konitzer pracę w sądzie. [80](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) [79](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) [81](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19) [82](https://archive.org/details/kpbc.umk.pl.1776_Preusich_Friedland_Konigliches_Progymnasium_zu_1904_001_243527/page/n11)
@@ -361,6 +367,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **12 IX 1893** — Umiera August Semrau. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
 
 **IX 1906** — Roggenbach sprzedaje posiadłość w Wielkich Jęcznikach. [97](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592365/page/n4)
+
+**XII 1906** — Stolarz jedzie do Chojnic na zderzakach. [98](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1)
 
 **1909** — Umiera Otto Bonin, właściciel dworu. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html)
 
@@ -864,6 +872,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 97. [Thorner Zeitung, 6 IX 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592365/page/n4) · DE  
    Roggenbach z Wielkich Jęcznik sprzedaje ziemię za 68 000 marek. — Odczyt ze skanu · XII 2026
+
+98. [Thorner Zeitung, 15 XII 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1) · DE  
+   Wiadomość z Chojnic z 12 grudnia o stolarzu, który pojechał na zderzakach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
