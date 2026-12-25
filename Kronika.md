@@ -174,7 +174,9 @@ Przyszli widzowie i zabrali się za wódkę. Zwycięzcy zrobiło się niedobrze
 
 W 1887 roku szkoła miała jedną klasę, 142 uczniów i jednego nauczyciela, Martina Hannemanna. Dzieci przychodziły na zmiany, na pół dnia. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
 
-Rok później we wsi szerzyła się jaglica, zakaźna choroba oczu. W całej wsi odwołano przez nią szczepienie przeciw ospie. [33](https://www.digitale-sammlungen.de/de/view/bsb11480720?page=30)
+W 1888 roku we wsi szerzyła się jaglica, zakaźna choroba oczu. W całej wsi odwołano przez nią szczepienie przeciw ospie. [33](https://www.digitale-sammlungen.de/de/view/bsb11480720?page=30)
+
+17 kwietnia 1894 roku Hannemann pokazał innym nauczycielom, jak uczyć o sadzie. Zebrali się najpewniej w szkole w [Ględowie](https://adamzorib.github.io/gledowo/). Uczył tamtejszych chłopców czterech sposobów szczepienia drzew owocowych. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4) W lipcu 1898 roku podobną lekcję dał w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/), na konferencji nauczycieli z powiatu. Mówił o tym, jak z pestki wyhodować drzewko, jak o nie dbać i jak je zaszczepić. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221/page/n4)
 
 ### Jedyny Polak
 
@@ -882,6 +884,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [„Der Gesellige”, Grudziądz, nr 229, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
    Sprawozdanie z konkursu gospodarstw w powiecie człuchowskim, komisja z lipca i sierpnia 1895 — Odczyt ze skanu · XII 2026
+
+100. [„Der Gesellige”, Grudziądz, nr 92, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4) · DE  
+   Wiadomość z Chojnic z 17 kwietnia: konferencja nauczycieli, lekcja z chłopcami ze szkoły w Ględowie — Odczyt ze skanu · XII 2026
+
+101. [„Der Gesellige”, Grudziądz, nr 165, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 14 lipca: konferencja nauczycieli w Rzeczenicy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
