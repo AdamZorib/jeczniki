@@ -6,7 +6,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 Jęczniki Wielkie i Jęczniki Małe leżą na wschód od Człuchowa, po dwóch stronach jednego jeziora. Na południowym brzegu była wieś, po niemiecku Groß Jenznick. Na północnym dwór szlachecki, Klein Jenznick. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [10](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=270)
 
-### Przed sołtysem
+### Najstarsze ślady
 
 Nad jeziorem mieszkali ludzie, zanim powstały obie wsie. W Jęcznikach Wielkich archeolodzy zapisali ponad pięćdziesiąt stanowisk. Prawie połowa to ślady osad z wczesnego średniowiecza. Są też dużo starsze, z epoki kamienia. [73](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
@@ -20,7 +20,7 @@ Odnowiony dokument sołtysa Wynanda. Druk z 1921 roku. [1](https://polona.pl/p
 
 Zgodę na pierwszy dokument dał wielki mistrz Luther z Brunszwiku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Rządził tylko od 1331 do 1335 roku. [70](https://pl.wikipedia.org/wiki/Luther_z_Brunszwiku) Wieś powstała więc najpewniej w tych latach.
 
-### Dziewięć łanów za dużo
+### Nadwyżka ziemi i jezioro
 
 Przed 1350 rokiem wieś zmierzono. Wyszło, że ma o dziewięć łanów i dziesięć mórg więcej, niż płaci. Nadwyżkę sprzedano spadkobiercom Wynanda i mieszkańcom. Sołtys nie mógł jednak wziąć z niej co dziesiątego łanu. Dostał w zamian jezioro „koło Małych Jęcznik” i prawo łowienia dużymi i małymi sieciami. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -40,7 +40,7 @@ W 1570 roku Jęczniki Wielkie miały kościół i 67 łanów. Dwanaście z n
 
 Zboża nie wolno było mleć, gdzie się chciało. W 1598 roku starosta wyznaczył Jęcznikom młyn w [Wierzchowie](https://adamzorib.github.io/wierzchowo/). Kupił go wtedy Hans Bonin. [4](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-### Margaretha
+### Zły duch Margaretha i proces Lewego
 
 W 1623 roku parobek Lorenz Lewe rozpowiadał w Chojnicach, że żona miejskiego sługi rzuciła czar na dzierżawcę folwarku. Wzięto go na tortury. Od razu wszystko odwołał: nagadał na nią „z nienawiści i zazdrości”. Tortury trwały dalej. [5](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=126)
 
@@ -50,9 +50,9 @@ Wtedy opowiedział, że około dwudziestu lat wcześniej mieszkał w Jęcznikac
 
 Zeznanie Lorenza Lewego na torturach i po nich. Druk z 1829 roku. [5](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=126)
 
-Lewego spalono. Potem spalono też kobietę, którą oskarżył. Przy okazji wyszło na jaw, że jej mąż i syn okradli ratusz. Ojca poćwiartowano, syna ścięto. [5](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=126) Tortury pokazują, czego bali się sędziowie. O tym, co naprawdę działo się na strychu, nie mówią nic.
+Lewego spalono. Potem spalono też kobietę, którą oskarżył. Przy okazji wyszło na jaw, że jej mąż i syn okradli ratusz. Ojca poćwiartowano, syna ścięto. [5](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=126) Zeznania Lewego wymuszono torturami, więc nie wiemy, co jest w nich prawdą.
 
-### „Teraz nie masz tylko 2”
+### Z dwudziestu dwóch gospodarzy zostało dwóch
 
 W 1664 roku, po wojnie ze Szwedami, urzędnik zapisał: „Bywało w tej wsi gburow 22, teraz nie masz tylko 2”. Z trzech karczem jedną właśnie odbudowywano. Kościół spalił nieprzyjaciel, a pola księdza leżały puste. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
@@ -62,7 +62,9 @@ Wielkie Jęczniki w spisie dóbr królewskich. Druk z 1938 roku. [6](https://
 
 Dwaj sołtysi powinni dać czternaście korców owsa. „Dla zniszczenia wielkiego” dali cztery i pół. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Kościół odbudowano później, ale daty nie znamy. W 1887 roku spisano go jako drewniany, z XVIII wieku, ze znakiem zapytania. [32](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Kalendarz z 1935 roku opisał go dokładniej. Ściany były z połówek pni, ułożonych poziomo i splecionych na rogach. Tak samo zbudowano w 1599 roku kościół w sąsiednim [Wierzchowie](https://adamzorib.github.io/wierzchowo/), a jęcznicki miał być „trochę młodszy”. [92](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1935_300.172622302/page/n103/mode/1up) Patronką była święta Katarzyna. [25](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
+### Drewniany kościół świętej Katarzyny
+
+Kościół spalony w czasie wojny ze Szwedami odbudowano później, ale daty nie znamy. W 1887 roku spisano go jako drewniany, z XVIII wieku, ze znakiem zapytania. [32](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Kalendarz z 1935 roku opisał go dokładniej. Ściany były z połówek pni, ułożonych poziomo i splecionych na rogach. Tak samo zbudowano w 1599 roku kościół w sąsiednim [Wierzchowie](https://adamzorib.github.io/wierzchowo/), a jęcznicki miał być „trochę młodszy”. [92](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1935_300.172622302/page/n103/mode/1up) Patronką była święta Katarzyna. [25](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c)
 
 ## 1772–1871 · Syn sołtysa i skradzione sanie
 
@@ -84,7 +86,11 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [95](https://w
 
 W 1830 roku Jęczniki, najpewniej Małe, były folwarkiem w dużych dobrach. Należały do nich Zamarte, po niemiecku Jakobsdorf, kilka innych folwarków i młyn. Sąd w Kwidzynie miał wystawić całość na licytację. Berlińska gazeta podała to w tabeli. Wartość: 58 318 talarów. Termin: 17 listopada 1830 roku. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NVJ2KAVNZ6JQIG3KKUWA456X45BG5JXE?issuepage=1) Jak się skończyło, nie wiemy. Na tej samej liście jest [Płonica](https://adamzorib.github.io/plonica/#licytacja1830).
 
-### Wiersze i twierdza
+### Nauczyciel Johann Seeger
+
+W 1833 roku wieś dostała na stałe nauczyciela Johanna Seegera. [13](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=293) 16 marca 1872 roku nauczyciel Seeger z Jęcznik dostał pruski order. [21](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=326) W spisie orderów stoi przy nim liczba 50, najpewniej za pięćdziesiąt lat służby. [22](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=974) Jeśli to ten sam człowiek, uczył od około 1822 roku.
+
+### August Semrau, poeta i redaktor
 
 25 września 1816 roku urodził się tu August Semrau, syn sołtysa. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122) [12](https://www.digitale-sammlungen.de/de/view/bsb11832542?page=76) Chodził do gimnazjum w Chełmnie, studiował w Berlinie i Wrocławiu. W 1845 roku wydał w Chojnicach 43 strony wierszy w Plattdeutsch, mowie tutejszych niemieckich wsi. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
 
@@ -94,13 +100,13 @@ W czasie rewolucji 1848 roku redagował w Berlinie demokratyczną gazetę „
 
 Życiorys Augusta Semraua w roczniku językoznawców. Pod spodem trzy wydania jego wierszy. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
 
-W 1834 roku do gimnazjum w Chojnicach chodziło dwóch chłopców z Jęcznik: siedemnastoletni August Semrau, najpewniej późniejszy poeta, i piętnastoletni August Gatz. [75](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n22) [76](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n25) Gatz szesnaście lat później skończył seminarium nauczycielskie w Grudziądzu. Miał 31 lat i był najstarszy z trzynastu. [91](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=235)
+Życiorys Semraua wymienia tylko gimnazjum w Chełmnie. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122) W spisie uczniów z Chojnic z 1834 roku są jednak dwaj chłopcy z Jęcznik: siedemnastoletni August Semrau, najpewniej późniejszy poeta, i piętnastoletni August Gatz. [75](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n22) [76](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n25) Gatz szesnaście lat później skończył seminarium nauczycielskie w Grudziądzu. Miał 31 lat i był najstarszy z trzynastu. [91](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=235)
 
 ### Sanie sprzed karczmy
 
 31 stycznia 1848 roku wieczorem sanie z majątku Dobbrin wracały z Chojnic, dokąd zawiozły okowitę. Ciągnęły je trzy konie. Po drodze dołączyli dwaj nieznajomi i spoili woźnicę wódką. Przed karczmą w Jęcznikach sanie stanęły, a nieprzytomnego woźnicę wniesiono do izby. Wtedy sanie zniknęły, najpewniej razem z nieznajomymi. Landrat opisał konie w gazecie: ciemnobrązowy wałach i dwie jasnobrązowe klacze. [14](https://archive.org/details/kreisblatt-flatow-1848) Czy się znalazły, nie wiemy.
 
-### Mowa spod Neptuna
+### Semrau w rewolucji i w twierdzy
 
 19 marca 1848 roku we Wrocławiu zebrał się tłum. W Prusach trwała rewolucja. August Semrau, syn sołtysa z Jęcznik, stanął na obmurowaniu fontanny z Neptunem i przemawiał. Oprócz niego mówili między innymi hrabia i czeladnik krawiecki. [82](https://www.digitale-sammlungen.de/de/view/bsb10505446?page=1523) Nadburmistrz poprosił mówców, żeby uspokoili ludzi. Podpisali więc razem odezwę. Prosili w niej, żeby na razie nie stawiać gwałtownych żądań. Kończyła się słowami: „Niech żyje wolność, niech żyje lud, niech żyje ojczyzna!”. [83](https://www.digitale-sammlungen.de/de/view/bsb10487143?page=911)
 
@@ -111,10 +117,6 @@ W 1834 roku do gimnazjum w Chojnicach chodziło dwóch chłopców z Jęcznik
 W maju 1849 roku we Wrocławiu doszło do walk na ulicach. Semraua oskarżono, że podburzał do nich plakatem i mowami. [85](https://www.digitale-sammlungen.de/de/view/bsb11575555?page=476) Rok później stanął przed sądem. Powiedział, że jest socjalistą, i to „z całą świadomością”. Bronił się ostro i dowcipnie. Sprawozdawca bał się, że przysięgłym się to nie spodoba. [84](https://www.digitale-sammlungen.de/de/view/bsb10394606?page=204) Dostał trzy lata twierdzy. [85](https://www.digitale-sammlungen.de/de/view/bsb11575555?page=476)
 
 Siedział w kazamatach w Kłodzku. [86](https://www.digitale-sammlungen.de/de/view/bsb10136856?page=188) Pod koniec marca 1853 roku miał wyjść na wolność. Przez następne trzy lata miała go pilnować policja. Gazeta dodała, że śnieg sypie już siódmy dzień. [87](https://www.digitale-sammlungen.de/de/view/bsb10504391?page=1441)
-
-### Pół wieku przy tablicy
-
-W 1833 roku wieś dostała na stałe nauczyciela Johanna Seegera. [13](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=293) 16 marca 1872 roku nauczyciel Seeger z Jęcznik dostał pruski order. [21](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=326) W spisie orderów stoi przy nim liczba 50, najpewniej za pięćdziesiąt lat służby. [22](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=974) Jeśli to ten sam człowiek, uczył od około 1822 roku.
 
 ### Nauczyciel, którego szukano
 
@@ -138,7 +140,7 @@ Po polsku: codzienna poczta z czterema miejscami. Jenznik to dawna nazwa Jęczn
 
 Dawny majątek sołtysów, tak zwane wolne sołectwo, trafił na sprzedaż dwa razy w dwa lata. W 1867 roku sąd wystawił na licytację majątek Ottona i Idy Hansenów. Wyceniono go na 28 588 talarów. [15](https://www.digitale-sammlungen.de/de/view/bsb10486499?page=1212) W 1869 roku licytowano go znowu, tym razem u kupca Baera Jacobiego i jego żony Berthy. Wycena spadła do 15 544 talarów. [16](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=445) Licytację wyznaczono na 6 września. Trzy dni później miał pójść pod młotek także młyn w [Wierzchowie](https://adamzorib.github.io/wierzchowo/#mlyn1853). Należał do kupca Baera Jacoby’ego i jego żony Berthy, najpewniej tych samych ludzi. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWAMBNFPQ4CWLOXL4BS4J3UVVGJ6ZOTF?issuepage=13)
 
-### Rachunek za odejście
+### Ewangelicy zmieniają parafię
 
 Ewangelicy z obu wsi jeździli do kościoła w Chojnicach, ale woleli Człuchów. W 1869 roku urząd się zgodził. Musieli jednak zapłacić. Co Nowy Rok chojnicki pastor Annecke miał dostawać od nich dwadzieścia talarów, a kościelny dwa talary i dziesięć srebrnych groszy. Tak długo, aż obaj odejdą ze służby. [17](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=195)
 
@@ -162,7 +164,7 @@ W 1864 roku karczmarz wziął w dzierżawę na dwanaście lat około 42 mórg
 
 Sąd w Kwidzynie uznał, że przy czynszu trzynastu talarów wystarczy umowa ustna. W marcu 1874 roku trybunał w Berlinie uchylił ten wyrok. [20](https://www.digitale-sammlungen.de/de/view/bsb11183236?page=78) Kto w końcu orał te 42 morgi, nie wiemy.
 
-### Dziesięć kilo lekkiej lektury
+### Nagrodzony felieton Semraua
 
 We wrześniu 1877 roku gazeta podała wyniki konkursu na felieton. Ogłosiło go biuro literackie w Berlinie. Przyszły 134 teksty. Trzecią nagrodę dostał August Semrau, syn sołtysa z Jęcznik, dawny więzień z Kłodzka, a teraz redaktor we Wrocławiu. [88](https://www.digitale-sammlungen.de/de/view/bsb11353194?page=290)
 
@@ -176,7 +178,7 @@ Na końcu Semrau odsyła książki. Za odzyskaną kaucję chce kupić własne. �
 
 ### Gospodarz Göde
 
-W 1885 roku Göde kupił dwa jagnięta owiec mlecznych z Fryzji Wschodniej, za 55 marek. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr102) W tym samym roku na jego polu, dwa metry pod ziemią, trafiono na węgiel brunatny. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_081_137854) Dwa lata później gazeta pisała, że fryzyjskie owce w powiecie zawiodły. Udały się tylko mieszańce gospodarza G. z Jęcznik: były większe, dawały więcej wełny i mięsa. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77385705) O kopalni źródła milczą.
+W 1885 roku Göde kupił dwa jagnięta owiec mlecznych z Fryzji Wschodniej, za 55 marek. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr102) W tym samym roku na jego polu, dwa metry pod ziemią, trafiono na węgiel brunatny. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_081_137854) Dwa lata później gazeta pisała, że fryzyjskie owce w powiecie zawiodły. Udały się tylko mieszańce gospodarza G. z Jęcznik: były większe, dawały więcej wełny i mięsa. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77385705) O kopalni węgla nic nie znaleźliśmy.
 
 ### Komu bardziej grozi zaraza
 
@@ -206,15 +208,11 @@ W 1887 roku szkoła miała jedną klasę, 142 uczniów i jednego nauczyciela,
 
 W 1888 roku we wsi szerzyła się jaglica, zakaźna choroba oczu. W całej wsi odwołano przez nią szczepienie przeciw ospie. [33](https://www.digitale-sammlungen.de/de/view/bsb11480720?page=30)
 
-17 kwietnia 1894 roku Hannemann pokazał innym nauczycielom, jak uczyć o sadzie. Zebrali się najpewniej w szkole w [Ględowie](https://adamzorib.github.io/gledowo/). Uczył tamtejszych chłopców czterech sposobów szczepienia drzew owocowych. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4) W lipcu 1898 roku podobną lekcję dał w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/), na konferencji nauczycieli z powiatu. Mówił o tym, jak z pestki wyhodować drzewko, jak o nie dbać i jak je zaszczepić. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221/page/n4) W 1887 roku uczył sam, a szkoła była katolicka. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) W wykazie z listopada 1900 roku wieś ma już dwie posady, a przy nazwie stoją oba wyznania. [103](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
-
-### Nawóz na spółkę
-
-24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. Wielkie Jęczniki połączono z [Ględowem](https://adamzorib.github.io/gledowo/), [Dębnicą](https://adamzorib.github.io/debnica/) i [Wierzchowem](https://adamzorib.github.io/wierzchowo/#zwiazki1889). Przewodniczył H. Semrau, a zastępował go H. Riemer z Dębnicy. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+17 kwietnia 1894 roku Hannemann pokazał innym nauczycielom, jak uczyć o sadzie. Zebrali się najpewniej w szkole w [Ględowie](https://adamzorib.github.io/gledowo/). Uczył tamtejszych chłopców czterech sposobów szczepienia drzew owocowych. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4) W lipcu 1898 roku podobną lekcję dał w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/), na konferencji nauczycieli z powiatu. Mówił o tym, jak z pestki wyhodować drzewko, jak o nie dbać i jak je zaszczepić. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221/page/n4) W 1887 roku szkoła była katolicka. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) W wykazie z listopada 1900 roku wieś ma już dwie posady, a przy nazwie stoją oba wyznania. [103](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ### Jedyny Polak
 
-Piekarski był ostatnim polskim gospodarzem we wsi. [34](https://polona.pl/preview/2098efd9-dd0f-4762-afec-50de5bf08bec) 9 listopada 1888 roku jego 193 hektary kupiła Komisja Kolonizacyjna. Był to urząd, który wykupywał polską ziemię dla niemieckich osadników. [36](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451)
+Piekarski był ostatnim polskim gospodarzem we wsi. [34](https://polona.pl/preview/2098efd9-dd0f-4762-afec-50de5bf08bec) 9 listopada 1888 roku jego 193 hektary kupiła Komisja Kolonizacyjna. Był to urząd, który wykupywał polską ziemię dla niemieckich osadników. [36](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451) W styczniu 1889 roku „Gazeta Toruńska” podała, że zapłacono mu 80 000 marek. Powtórzyła to gazeta w Berlinie. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EIRFKV2EIMPV7OORPFNG6I7BGJGM5G5W?issuepage=5)
 
 20 marca 1889 roku mówił o tym w sejmie w Berlinie poseł Florian Stablewski, ksiądz, późniejszy arcybiskup. Jedyny Polak żył tam „jak pustelnik pośród całkiem niemieckiej ludności”. A jednak państwo kupiło jego ziemię. „Dlaczego?”, pytano w Prusach Zachodnich. Uważał, że wśród niemieckich katolików miał powstać „punkt oparcia” dla protestanckiej propagandy i dla wyborów. [35](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
 
@@ -224,9 +222,11 @@ Słowa posła Stablewskiego w protokole pruskiej izby poselskiej. [35](https://
 
 Osadników przyszło niewielu. Utworzono dla nich cztery gospodarstwa, a resztę ziemi kupili miejscowi, wśród nich Heinrich Rahmel i Johann Semrau. Dziesięć lat później wyliczono nadwyżkę, ale większość pieniędzy osadnicy mieli dopiero spłacić. W rubrykach „szkoła” i „kościół” wpisano: „nic”. Franz Ruhnke też kupił kawałek, ale nie płacił. Państwo odebrało mu ziemię. [36](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451)
 
-Ile zapłacono Piekarskiemu? W styczniu 1889 roku „Gazeta Toruńska” podała 80 000 marek. Powtórzyła to gazeta w Berlinie. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EIRFKV2EIMPV7OORPFNG6I7BGJGM5G5W?issuepage=5)
+### Nawóz na spółkę
 
-### Dokąd płynie gnojówka
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. Wielkie Jęczniki połączono z [Ględowem](https://adamzorib.github.io/gledowo/), [Dębnicą](https://adamzorib.github.io/debnica/) i [Wierzchowem](https://adamzorib.github.io/wierzchowo/#zwiazki1889). Przewodniczył H. Semrau, a zastępował go H. Riemer z Dębnicy. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
+### Stacja knurów i konkurs gospodarstw
 
 Powiatowe towarzystwo rolnicze kupowało dla gospodarzy maszyny i zwierzęta hodowlane. Jesienią 1890 roku postanowiło urządzić w Wielkich Jęcznikach stację knurów. [138](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) Do takiej stacji gospodarze mogli przyprowadzać maciory.
 
@@ -262,19 +262,21 @@ Na początku XX wieku zakład fotograficzny z Sopotu wydał pocztówkę z Jęc
 
 Powiększony fragment pocztówki. Kto to jest, nie wiemy. Photo-Kunst, Zoppot, domena publiczna, Zeno.org przez Wikimedia Commons. [46](https://commons.wikimedia.org/wiki/File:Gro%C3%9F_Jenznick,_Westpreu%C3%9Fen_-_Gasthof_(Zeno_Ansichtskarten).jpg)
 
-### Dwór Boninów
+### Majątek Roggenbacha
 
-Dwór w Małych Jęcznikach należał do Boninów. Otto Bonin urodził się 5 września 1879 roku. W 1896 roku zdał egzamin końcowy w progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/). [78](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) Umarł w 1909 roku, miał trzydzieści lat. W 1992 roku jego nagrobek stał jeszcze na małym cmentarzu z ceglanym murem i lipami. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) W 1910 roku w dworskiej wsi mieszkały 53 osoby. Dziewięć mówiło po polsku. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) W Wielkich na 664 osoby po polsku mówiło 49. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
-
-W Wielkich Jęcznikach też był większy właściciel ziemski, pan Roggenbach. W 1906 roku sprzedał swoją posiadłość za 68 000 marek. Kupił ją pan Stanke z okolic Malborka. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592365/page/n4)
-
-W 1914 roku każda część wsi miała telefon z innej centrali. Heymanna i Musloffa z Wielkich Jęcznik łączyło Wierzchowo. O. Bonina z Małych Jęcznik łączył Człuchów. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n109) Otto Bonin nie żył już od pięciu lat. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) To więc inny Bonin albo stary wpis.
+W Wielkich Jęcznikach był większy właściciel ziemski, pan Roggenbach. W 1906 roku sprzedał swoją posiadłość za 68 000 marek. Kupił ją pan Stanke z okolic Malborka. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592365/page/n4)
 
 ### Z biletem na zderzakach
 
 W grudniu 1906 roku stolarz z Wielkich Jęcznik chciał pojechać do Chojnic. Na stację Firchau, dziś Wierzchowo, przyszedł trochę spóźniony. Bilet jeszcze kupił, ale gdy wszedł na peron, pociąg już ruszał. Stolarz wskoczył więc na zderzaki i tak pojechał. [97](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1)
 
 Po drodze zauważyli go dróżnicy. W Chojnicach kolejarze już na niego „czekali”. Gazeta nazwała to „wesołą jazdą”. Z nazwiska podała tylko początek: „Sch.”. Czy dostał karę, nie napisała. [97](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1)
+
+### Dwór Boninów
+
+Dwór w Małych Jęcznikach należał do Boninów. Otto Bonin urodził się 5 września 1879 roku. W 1896 roku zdał egzamin końcowy w progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/). [78](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) Umarł w 1909 roku, miał trzydzieści lat. W 1992 roku jego nagrobek stał jeszcze na małym cmentarzu z ceglanym murem i lipami. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) W 1910 roku w dworskiej wsi mieszkały 53 osoby. Dziewięć mówiło po polsku. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) W Wielkich na 664 osoby po polsku mówiło 49. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
+
+W 1914 roku każda część wsi miała telefon z innej centrali. Heymanna i Musloffa z Wielkich Jęcznik łączyło Wierzchowo. O. Bonina z Małych Jęcznik łączył Człuchów. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n109) Otto Bonin nie żył już od pięciu lat. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) To więc inny Bonin albo stary wpis.
 
 ### Siedmioro dzieci w trzy lata
 
@@ -284,27 +286,29 @@ W kwietniu 1912 roku gazeta napisała o gospodarzu Semrau z Wielkich Jęczni
 
 Po polsku: trojaczki, potem bliźnięta. Gr. Jenznick to Wielkie Jęczniki. [102](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5)
 
-### Ksiądz, rolnik, prokurator
+### Kim chcieli być synowie gospodarzy
 
-Czterej synowie gospodarzy z Wielkich Jęcznik zapisali w szkole, kim chcą być. Anton Konitzer zdał maturę w Chojnicach w 1895 roku i wybrał teologię. Louis Bordt skończył rok później szkołę w Debrznie i chciał gospodarować. W 1904 roku Willi Rahmel wybrał medycynę, a August Konitzer pracę w sądzie. [79](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) [78](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) [80](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19) [81](https://archive.org/details/kpbc.umk.pl.1776_Preusich_Friedland_Konigliches_Progymnasium_zu_1904_001_243527/page/n11) Rahmel został jednak prawnikiem i prokuratorem w III Rzeszy. [137](https://de.wikipedia.org/wiki/Willy_Rahmel) Pisze o tym osobny rozdział.
+Czterej synowie gospodarzy z Wielkich Jęcznik zapisali w szkole, kim chcą być. Anton Konitzer zdał maturę w Chojnicach w 1895 roku i wybrał teologię. [79](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) Louis Bordt skończył rok później szkołę w Debrznie i chciał gospodarować. [78](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) W 1904 roku Willi Rahmel wybrał medycynę, [80](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19) a August Konitzer pracę w sądzie. [81](https://archive.org/details/kpbc.umk.pl.1776_Preusich_Friedland_Konigliches_Progymnasium_zu_1904_001_243527/page/n11) Rahmel został jednak prokuratorem w III Rzeszy. [137](https://de.wikipedia.org/wiki/Willy_Rahmel)
 
-Z Wielkich Jęcznik pochodził też ksiądz Bruno Stolpmann, urodzony w 1913 roku. Od 1948 roku był księdzem przy kaplicy w miasteczku Dahme na południe od Berlina. W 1925 roku żyło tam stu katolików, w 1946 roku już 569. Większość przybyszów to najpewniej uciekinierzy i wysiedleni ze wschodu. [94](https://archive.org/details/oapen-20.500.12657-47748)
-
-### Cztery wpisy
+### Listy strat
 
 Na listach strat z pierwszej wojny jest około 70 osób z obu wsi. Przy 21 stoi słowo „tot”, czyli „nie żyje”. [44](https://doi.org/10.5281/zenodo.18330751) Albert Schmidt jest na czterech listach. Kwiecień 1915: ranny. Wrzesień 1916: ranny. Grudzień 1917: zaginiony. Kwiecień 1918: nie żyje. [44](https://doi.org/10.5281/zenodo.18330751) Czy to jeden człowiek? Wskazują na to tylko nazwisko i wieś.
 
-### Kosz w Berlinie
+Oto nazwiska zabitych. Na listach z 1914 roku: August Zieroß, Johann Sieg. Z 1915 roku: Josef Mausolf, Reinhold Dahlke, Johann von Klopotek, Johannes Janke, Rudolf Generalski, Anton Schmidt. Z 1916 roku: Franz Konitzer, Egon Rahmel, Johann Theiß. Z 1917 roku: Hermann Ziemann, Johann Mausolf, Franz Gräber, Anton Schwemin. Z 1918 roku: Bernhard Brünn, Johann Völz, Albert Schmidt, Josef Bartel, Albert Gatz. Z 1919 roku: Gustav Freimark. [44](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+W indeksie są też zabici ze wsi zapisanej jako Jenzurck, Gentznick, Gensnik, Jansnieck i Gensnick. To najpewniej także Jęczniki: Franz Wiese, Hermann Rach, Otto Tesmer, Franz Ziemann i Johann Lachwig, na późniejszej liście Ladwig. [44](https://doi.org/10.5281/zenodo.18330751)
+
+### Złodziej kościelny z Berlina
 
 W 1915 roku w Chojnicach sądzono berlińczyka, który okradał kościoły. Na liście były też Jęczniki. Część łupu leżała w koszu w jego mieszkaniu. Przeczytali o tym nawet Niemcy w Ameryce, bo sprawę opisała gazeta ze Scranton w Pensylwanii. [45](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
 
 ## 1918–1945 · Granica dwa i pół kilometra dalej
 
-### Jedno zdanie w gazecie
+### Wieś miała przypaść Polsce
 
 W maju 1919 roku polska gazeta podała warunki pokoju. „Polsce przypada: Niesewanz, Jenznick i Steinborn”, pisała „Nowa Reforma”. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000047_1919_202_PP) Niesewanz to [Nieżywięć](https://adamzorib.github.io/niezywiec/), Steinborn to [Słupia](https://adamzorib.github.io/slupia/). Wszystkie trzy wsie zostały jednak w Niemczech.
 
-Wyjaśnienie przyniosła depesza z Berlina z 25 czerwca 1919 roku. Na ostatecznej mapie granicę koło Chojnic poprowadzono inaczej. Linia kolejowa z Chojnic do Piły została dzięki temu po niemieckiej stronie. Granica miała przeciąć tory właśnie „koło Jenznick”. [90](https://www.digitale-sammlungen.de/de/view/bsb00131410?page=423) O losie wsi zdecydowały więc najpewniej szyny.
+Wyjaśnienie przyniosła depesza z Berlina z 25 czerwca 1919 roku. Na ostatecznej mapie granicę koło Chojnic poprowadzono inaczej. Linia kolejowa z Chojnic do Piły została dzięki temu po niemieckiej stronie. Granica miała przeciąć tory właśnie „koło Jenznick”. [90](https://www.digitale-sammlungen.de/de/view/bsb00131410?page=423) Najpewniej dlatego wieś została w Niemczech.
 
 ![Granica koło torów](assets/granica1919.webp)
 
@@ -322,7 +326,7 @@ Kierownik mleczarni nazywał się Viktor Gorny. Razem z gospodarzem Johannem Ko
 
 W lutym 1923 roku w Wielkich Jęcznikach powstała spółdzielnia, która miała zbudować sieć elektryczną. W zarządzie byli Paul Stahnke, właściciel majątku, karczmarz Albert Rudnick i stolarz Konrad Schwemin. Za jeden udział członek odpowiadał sumą 1700 marek. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7MZAZUYBSW45DWSH2BLI35TTXIHBRORD?issuepage=38) Pieniądze w Niemczech szybko wtedy traciły wartość. W listopadzie 1925 roku, już po zmianie waluty, sąd wpisał, że spółdzielnia jest nieważna. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DGGE4MKPHKP5X62XC42VPYDO5K6GDGCI?issuepage=19) Czy zdążyła zbudować sieć, nie wiemy.
 
-### Wreszcie razem
+### Dwa brzegi w jednej gminie
 
 Po 1920 roku Chojnice były w Polsce, a dwór w Małych Jęcznikach w Niemczech. Oba brzegi znalazły się w jednym powiecie, a potem w jednej gminie. W 1925 roku mieszkało na nich 886 osób. [49](http://web.archive.org/web/20161021200951/http://gemeinde.gross-jenznick.kreis-schlochau.de/) Szkoła miała w 1927 roku cztery klasy, 147 dzieci i trzech nauczycieli. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
 
@@ -336,8 +340,6 @@ Stacja kolejowa Firchau, dziś Wierzchowo, stała w połowie na polach Jęcznik
 
 Mapa z 1935 roku. U góry Kl. Jenznick z dworem, na dole stacja Firchau. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
-W styczniu 1932 roku Bruno Giersche opisał stary zwyczaj z Jęcznik i trzech innych wsi powiatu. Pisał, że takie zwyczaje wciąż żyją. Artykuł wyszedł w dodatku do pisma „Ostland”. Wydawał je niemiecki związek, który chciał odzyskać ziemie oddane Polsce. W sylwestra gospodarz sypał w kąt trochę owsa albo grochu dla myszy, żeby zostawiły jego zbiory w spokoju. [111](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6) Więcej jest o tym w [kronice Kiełpina](https://adamzorib.github.io/kielpin/#myszy).
-
 ### Medal dla nauczyciela
 
 Na przełomie stycznia i lutego 1927 roku rząd Prus przyznał medale za ratowanie życia. Na liście jest Otto Kremin, nauczyciel z Wielkich Jęcznik. Dostał medal, który nosiło się na wstążce. Kogo uratował i gdzie, nie napisano. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E5UBREUUNHZS2W5YRYP7T45FN6RHOJTG?issuepage=1)
@@ -346,29 +348,37 @@ Na przełomie stycznia i lutego 1927 roku rząd Prus przyznał medale za ratow
 
 Medale za ratowanie życia w urzędowej gazecie, 4 marca 1927 roku. Otto Kremin jest ósmy od góry. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E5UBREUUNHZS2W5YRYP7T45FN6RHOJTG?issuepage=1)
 
+### Owies dla myszy
+
+W styczniu 1932 roku Bruno Giersche opisał stary zwyczaj z Jęcznik i trzech innych wsi powiatu. W sylwestra gospodarz sypał w kąt trochę owsa albo grochu dla myszy, żeby zostawiły jego zbiory w spokoju. Giersche pisał, że takie zwyczaje wciąż żyją. Artykuł wyszedł w dodatku do pisma „Ostland”. Wydawał je niemiecki związek, który chciał odzyskać ziemie oddane Polsce. [111](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6) Więcej jest o tym w [kronice Kiełpina](https://adamzorib.github.io/kielpin/#myszy).
+
 ### Pożar w Moszczenicy
 
 W maju 1934 roku paliła się Moszczenica pod Chojnicami, już w Polsce. Wiatr przenosił ogień z jednego gospodarstwa na drugie. Gasili strażacy z Chojnic, a obok nich „straże pożarne z Niemiec z miejscowości Firchau i Gr. Jenznick”. [51](https://archive.org/details/kpbc.umk.pl.publikacja34111_189454)
 
 ### Prokurator generalny
 
-Willi Rahmel urodził się w Wielkich Jęcznikach 28 grudnia 1882 roku. Gdy w 1904 roku zdawał maturę w Chojnicach, zapisał, że chce studiować medycynę. [80](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19) Został jednak prawnikiem. Po pierwszej wojnie pracował w prokuraturze w Pile, potem w Kwidzynie, Głogowie, Görlitz i Magdeburgu. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GOGE5WQZPJZDO3PHW4GHLN7L2MQT2Q2N?issuepage=5) W maju 1933 roku wstąpił do partii nazistowskiej. [137](https://de.wikipedia.org/wiki/Willy_Rahmel)
+Willi Rahmel urodził się w Wielkich Jęcznikach 28 grudnia 1882 roku. Przy maturze zapisał, że chce studiować medycynę. [80](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19) Został jednak prawnikiem. Po pierwszej wojnie pracował w prokuraturze w Pile, potem w Kwidzynie, Głogowie, Görlitz i Magdeburgu. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GOGE5WQZPJZDO3PHW4GHLN7L2MQT2Q2N?issuepage=5) W maju 1933 roku wstąpił do partii nazistowskiej. [137](https://de.wikipedia.org/wiki/Willy_Rahmel)
 
 W 1942 roku został prokuratorem generalnym w Brunszwiku, a w listopadzie 1943 roku w Kolonii. Był tam szefem prokuratorów całego okręgu. Na urząd wprowadzał go sekretarz stanu Rothenberger. Żądał od prokuratorów „bezwzględnej surowości” wobec ludzi, których władza nazywała aspołecznymi. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BFD6IF3Y63QBDGNHTVO2R6KPAKK7V4DR?issuepage=2) Sądy specjalne III Rzeszy służyły terrorowi. Skazywały na śmierć, długie więzienie albo obóz, najczęściej za drobne czyny. Od wyroku nie było odwołania. [136](https://de.wikipedia.org/wiki/Sondergericht) Rahmel przy nich działał. Siedmiu francuskim oficerom sam oznajmił wyrok śmierci. [137](https://de.wikipedia.org/wiki/Willy_Rahmel)
 
 Był też komisarzem do spraw prokuratury w Luksemburgu, który Niemcy okupowali. Po wojnie alianci go aresztowali. [137](https://de.wikipedia.org/wiki/Willy_Rahmel) W Luksemburgu stanął przed sądem z innymi niemieckimi sędziami i prokuratorami. W czerwcu 1949 roku siedmiu skazano, a sześciu uniewinniono. Rahmel był wśród uniewinnionych. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D2W6YDIQ4K3K2ED23XYMBY3MEE5SF43F?issuepage=2) Zmarł w 1971 roku. [137](https://de.wikipedia.org/wiki/Willy_Rahmel)
 
-### Luty 1945
+### Ksiądz Bruno Stolpmann
+
+Z Wielkich Jęcznik pochodził ksiądz Bruno Stolpmann, urodzony w 1913 roku. Od 1948 roku był księdzem przy kaplicy w miasteczku Dahme na południe od Berlina. W 1925 roku żyło tam stu katolików, w 1946 roku już 569. Większość przybyszów to najpewniej uciekinierzy i wysiedleni ze wschodu. [94](https://archive.org/details/oapen-20.500.12657-47748)
+
+### Wejście wojsk radzieckich
 
 24 lutego 1945 roku Jęczniki Wielkie zajęła radziecka 19. Armia. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Kościół został uszkodzony. [2](http://archiwum.ugczluchow.pl/rys-historyczny-jeczniki.html)
 
 ## Od 1945 · Szklanki, strajk i sosny
 
-### Bez kościoła
+### Osadnicy i rozebrany kościół
 
 We wrześniu 1947 roku w Jęcznikach Wielkich mieszkały 44 rodziny polskie i sześć ukraińskich, wysiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [53](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Uszkodzony kościół rozebrano w 1955 roku. Do najbliższego trzeba było chodzić na Wierzchowo Dworzec. [2](http://archiwum.ugczluchow.pl/rys-historyczny-jeczniki.html) W 2009 roku proboszcz przyznał, że trzy i pół kilometra z Jęcznik Małych „to niemały kawałek drogi”. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
 
-### Kraina mlekiem i miodem płynąca
+### Małżeństwo z Puszna
 
 W 1947 roku przyjechało w okolice Człuchowa małżeństwo z Puszna koło Opola Lubelskiego. Cały dobytek przywiozło w wagonach kolejowych. „Tutaj miała być kraina mlekiem i miodem płynąca”, mówił w 2003 roku ich syn. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74558)
 
@@ -378,7 +388,7 @@ Ojciec był przez wiele lat sołtysem. Syn wspominał, że rodzice pomagali ludz
 
 Jesienią 1954 roku Jęczniki Wielkie zostały siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada). Należały do niej też [Wierzchowo](https://adamzorib.github.io/wierzchowo/) i [Ględowo](https://adamzorib.github.io/gledowo/). [112](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) We wrześniu 1971 roku uchwalono, że gromada zostanie przyłączona do gromady [Człuchów](https://adamzorib.github.io/czluchow/). [113](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
-### Sto dwadzieścia drzewek
+### Oprysk, który spalił sad
 
 W kwietniu 1967 roku gazeta opisała kłopoty rolnika z Jęcznik Wielkich. Miał nowy sad: 120 drzew i 100 krzewów ze spółdzielni ogrodniczej. Ekipa tej samej spółdzielni przyjechała zrobić oprysk i spaliła wszystko. Dostał 107 nowych drzewek. Razem z rachunkiem. Spółdzielnia ustąpiła, kiedy zajęła się tym gazeta. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66421)
 
@@ -386,21 +396,25 @@ W kwietniu 1967 roku gazeta opisała kłopoty rolnika z Jęcznik Wielkich. Mi
 
 W maju 1967 roku gazeta policzyła wino. Sklep w Jęcznikach sprzedawał od 500 do 750 butelek miesięcznie. Sklepowa dostała upomnienie, ale nie za wino. Za to, że pożyczała klientom szklanki. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66608)
 
-### Osiemnaste urodziny
+### Album na osiemnaste urodziny
 
 1 czerwca 1969 roku były wybory. Pewna mieszkanka Jęcznik stała się pełnoletnia akurat tego dnia. Dostała kwiaty i album o Ziemi Koszalińskiej. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69875)
 
+### Zawody młodych rolników
+
 Na 19 października 1969 roku zapowiadano w Jęcznikach powiatowe zawody i zlot młodzieży, która uczyła się rolnictwa. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70086) We wsi były trzy takie zespoły. To, co wyrosło na ich poletkach, miało trafić na wystawę. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70036) Jak wypadły zawody, nie wiemy.
 
-### Dyrektor Bielawski
+### PGR i dyrektor Bielawski
 
 W Jęcznikach Małych działało [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). We wrześniu 1970 roku jego dyrektor Franciszek Bielawski dostał Krzyż Kawalerski. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70586) Umarł niecały rok później. „Tracimy nieodżałowanego przełożonego”, napisali pracownicy. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
-Miesiąc potem Jęczniki wygrały z [Mosinami](https://adamzorib.github.io/mosiny/) turniej gromad 21:14. Zawody trwały do późnego wieczora. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71083)
+### Turniej z Mosinami
 
-### O siódmej rano
+22 lipca 1971 roku Jęczniki wygrały z [Mosinami](https://adamzorib.github.io/mosiny/) turniej gromad 21:14. Zawody trwały do późnego wieczora. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71083)
 
-9 lutego 1989 roku obok bramy Zakładu Rolnego zawisł napis „strajk” i biało-czerwone flagi. Część załogi założyła czerwone opaski. Siedmioosobowy komitet chciał 60 tysięcy złotych miesięcznie i samodzielności zakładu. Zwierzęta karmiono normalnie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
+### Strajk w Zakładzie Rolnym
+
+9 lutego 1989 roku o siódmej rano obok bramy Zakładu Rolnego zawisł napis „strajk” i biało-czerwone flagi. Część załogi założyła czerwone opaski. Siedmioosobowy komitet chciał 60 tysięcy złotych miesięcznie i samodzielności zakładu. Zwierzęta karmiono normalnie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
 Ludzie wypominali też ogrzewanie. W mieszkaniach chcieli je zrobić sami, a dostał je tylko biurowiec. Pogotowie strajkowe ogłosiły zakłady w Kiełpinie, Nieżywięciu, Wierzchowie i Człuchowie. Porozumienie podpisano jeszcze tego samego dnia. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
@@ -408,7 +422,7 @@ Ludzie wypominali też ogrzewanie. W mieszkaniach chcieli je zrobić sami, a d
 
 W 2002 roku mała wieś miała dwie drużyny piłkarskie w jednej lidze: Interrol i Zryw. W tabeli sąsiadowały ze sobą. Dzielił je jeden punkt. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
 
-### Dwanaście złotych za metr
+### Kanalizacja
 
 W maju 2005 roku do gminy przyszło pismo z Jęcznik. Mieszkańcy chcieli kanalizacji i tańszego wywozu ścieków. Podpisów było ponad sześćdziesiąt. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81784)
 
@@ -420,7 +434,7 @@ W 2002 roku mieszkańcy Jęcznik zrobili partnera dla [dożynkowej baby z Dę
 
 We wrześniu 2006 roku na dożynkach gminy w Ględowie oceniano wieńce. Pierwsze miejsce dostały Jęczniki za dzwonnicę z kłosów. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
 
-### Komin
+### Komin i boisko
 
 W kwietniu 2007 roku w nocy przechylił się w Jęcznikach stary komin. Była to metalowa rura, długa na trzydzieści metrów. Od lat nie dymiła. Pięć osób, które mieszkały obok, noc spędziło u krewnych. Strażacy odcięli linię elektryczną i rano zdjęli komin. Musieli tylko pożyczyć liny. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049)
 
@@ -430,15 +444,17 @@ W tym samym roku Jęczniki Wielkie dostały boisko. [122](https://bibliotekacyf
 
 W styczniu 2009 roku chłopiec zobaczył na jeziorze trzy martwe łabędzie, jeszcze młode. Bano się ptasiej grypy, więc przyjechali strażacy i weterynarz. Ptaki najpewniej przymarzły do lodu, a potem zaatakowało je inne zwierzę. Reszta stada odleciała. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322)
 
-### Pod sosnami
+### Trucizna pod sosnami
 
 W latach siedemdziesiątych i osiemdziesiątych w sosnowym lasku w Jęcznikach Małych zakopywano stare środki ochrony roślin. Większość mieszkańców o tym nie wiedziała. W 2009 roku policzono: siedemnaście betonowych studni, murowany silos i ponad 45 ton chemikaliów. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82455)
 
 Od 1 do 12 października ludzie w białych kombinezonach i maskach gazowych wszystko wykopali. Trucizna pojechała do spalarni, a ponad 720 ton skażonej ziemi i gruzu na składowisko. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
 
-Rok później na placu zabaw wyrósł barszcz Sosnowskiego i poparzył dziecko. Tę roślinę sprowadzono w latach siedemdziesiątych jako paszę. Bydłu nie smakowała, a wytępić się jej nie udało. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) Próbowano już wcześniej. W maju 2005 roku gmina opryskała brzegi jeziora i pobocze drogi, a następne opryski zapowiadała na czerwiec i wrzesień. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81786)
+### Barszcz Sosnowskiego
 
-### „Czy my jesteśmy gorsi?”
+W 2010 roku na placu zabaw wyrósł barszcz Sosnowskiego i poparzył dziecko. Tę roślinę sprowadzono w latach siedemdziesiątych jako paszę. Bydłu nie smakowała, a wytępić się jej nie udało. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) Próbowano już wcześniej. W maju 2005 roku gmina opryskała brzegi jeziora i pobocze drogi, a następne opryski zapowiadała na czerwiec i wrzesień. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81786)
+
+### Spór o drogę na osiedlu
 
 W sierpniu 2010 roku w Jęcznikach Małych remontowano drogi na osiedlu. Obok leżała już nowa kostka, a pod dwoma blokami miało zostać błoto. „Czy my jesteśmy gorsi?”, pytali mieszkańcy. Dopiero wtedy dowiedzieli się, że ta droga należy do nich. Dostali ją kiedyś razem z budynkami. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
@@ -512,15 +528,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 XI 1888** — Komisja Kolonizacyjna kupuje ziemię Piekarskiego. [36](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451)
 
-**I 1889** — „Gazeta Toruńska” podaje cenę: 80 000 marek. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EIRFKV2EIMPV7OORPFNG6I7BGJGM5G5W?issuepage=5)
-
 **20 III 1889** — Poseł Stablewski mówi o nim w Berlinie. [35](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
 
-**jesień 1890** — Towarzystwo rolnicze planuje w Wielkich Jęcznikach stację knurów. [138](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4)
-
 **12 IX 1893** — Umiera August Semrau. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
-
-**VII 1896** — Gawrony wyciągają z trzech mórg wszystkie sadzonki brukwi. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_170_257733/page/n4)
 
 **VIII 1899** — Posadę w Jęcznikach ma dostać nauczyciel zwolniony za kartkę noworoczną. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_194_259439/page/n4)
 
@@ -556,8 +566,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 1947** — 44 rodziny polskie i sześć ukraińskich. [53](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**1947** — Małżeństwo z Puszna, później z Jęcznik Wielkich, przywozi w te strony dobytek w wagonach. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74558)
-
 **5 X 1954** — Uchwała o gromadzie z siedzibą w Jęcznikach Wielkich. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 **1955** — Rozbiórka kościoła. [2](http://archiwum.ugczluchow.pl/rys-historyczny-jeczniki.html)
@@ -570,17 +578,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **22 VII 1971** — Jęczniki wygrywają turniej z Mosinami. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71083)
 
-**9 II 1989** — Strajk w Zakładzie Rolnym. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
+**29 IX 1971** — Uchwała: gromada Jęczniki Wielkie zostanie przyłączona do Człuchowa. [113](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
-**2002** — Dwie drużyny w jednej lidze. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
+**9 II 1989** — Strajk w Zakładzie Rolnym. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
 **XII 2005** — Jęczniki Małe mają kanalizację. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81969)
 
 **IX 2006** — Dzwonnica z kłosów wygrywa konkurs wieńców. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
-
-**IV 2007** — Strażacy zdejmują przechylony komin. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049)
-
-**I 2009** — Trzy martwe łabędzie na jeziorze. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322)
 
 **1–12 X 2009** — Wykopano trujące odpady spod sosen. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
 
