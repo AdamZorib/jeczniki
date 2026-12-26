@@ -176,7 +176,7 @@ W 1887 roku szkoła miała jedną klasę, 142 uczniów i jednego nauczyciela,
 
 W 1888 roku we wsi szerzyła się jaglica, zakaźna choroba oczu. W całej wsi odwołano przez nią szczepienie przeciw ospie. [33](https://www.digitale-sammlungen.de/de/view/bsb11480720?page=30)
 
-17 kwietnia 1894 roku Hannemann pokazał innym nauczycielom, jak uczyć o sadzie. Zebrali się najpewniej w szkole w [Ględowie](https://adamzorib.github.io/gledowo/). Uczył tamtejszych chłopców czterech sposobów szczepienia drzew owocowych. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4) W lipcu 1898 roku podobną lekcję dał w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/), na konferencji nauczycieli z powiatu. Mówił o tym, jak z pestki wyhodować drzewko, jak o nie dbać i jak je zaszczepić. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221/page/n4)
+17 kwietnia 1894 roku Hannemann pokazał innym nauczycielom, jak uczyć o sadzie. Zebrali się najpewniej w szkole w [Ględowie](https://adamzorib.github.io/gledowo/). Uczył tamtejszych chłopców czterech sposobów szczepienia drzew owocowych. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4) W lipcu 1898 roku podobną lekcję dał w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/), na konferencji nauczycieli z powiatu. Mówił o tym, jak z pestki wyhodować drzewko, jak o nie dbać i jak je zaszczepić. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221/page/n4) W 1887 roku uczył sam, a szkoła była katolicka. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) W wykazie z listopada 1900 roku wieś ma już dwie posady, a przy nazwie stoją oba wyznania. [103](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ### Jedyny Polak
 
@@ -905,6 +905,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 102. [„Die Presse”, Toruń, nr 84, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5) · DE  
    Wiadomość z Chojnic z 4 kwietnia: siedmioro dzieci w trzy lata — Odczyt ze skanu · XII 2026
+
+103. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 40: Gr. Jenznik, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
