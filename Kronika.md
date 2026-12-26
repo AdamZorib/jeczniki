@@ -1105,7 +1105,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 18: inwestycje gminy w 2007 roku, boisko w Jęcznikach Wielkich, 60 tys. zł. — Tekst rozpoznany maszynowo · XII 2026
 
 123. [Allgemeine preußische Staats-Zeitung, 17 VIII 1830](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NVJ2KAVNZ6JQIG3KKUWA456X45BG5JXE?issuepage=1) · DE  
-   S. 1 dodatku z ogłoszeniami, tabela licytacji: dobra Jakobsdorf z folwarkami, wśród nich Jenznick. — Tekst rozpoznany maszynowo · XII 2026
+   S. 1 dodatku z ogłoszeniami, tabela licytacji: dobra Jakobsdorf z folwarkami, wśród nich Jenznick. — Odczyt ze skanu · XII 2026
 
 124. [National-Zeitung, 10 I 1889](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EIRFKV2EIMPV7OORPFNG6I7BGJGM5G5W?issuepage=5) · DE  
    S. 5, wiadomość z Torunia z 8 I: cena majątku Piekarskiego. Za „Gazetą Toruńską”. — Odczyt ze skanu · XII 2026
@@ -1114,7 +1114,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 25: Hermann Bordt w zarządzie mleczarni „Jacobsdorf”. — Tekst rozpoznany maszynowo · XII 2026
 
 126. [Deutsche Tageszeitung, 16 VII 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJSD6L37ZKR5KCWHLICN5IDCHZM6SFZM?issuepage=4) · DE  
-   S. 4, nekrolog Hermanna Bordta z Wielkich Jęcznik, z 14 VII. — Tekst rozpoznany maszynowo · XII 2026
+   S. 4, nekrolog Hermanna Bordta z Wielkich Jęcznik, z 14 VII. — Odczyt ze skanu · XII 2026
 
 127. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 IX 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QAURXLE2UPSHP5CVWLL4BKYORUMKR2Z2?issuepage=19) · DE  
    S. 19: Louis Bordt w zarządzie mleczarni zamiast zmarłego Hermanna Bordta. — Odczyt ze skanu · XII 2026
@@ -1123,10 +1123,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 32: mleczarnia „Bahnhof Firchau (vormals Jakobsdorf)” w Wielkich Jęcznikach. — Odczyt ze skanu · XII 2026
 
 129. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 II 1943](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UPUPLUWAWT2RF6MWGT4A7CMBIHCIG4SA?issuepage=8) · DE  
-   S. 8: spółdzielnię mleczarską rozwiązano uchwałą z 19 IV 1941. — Tekst rozpoznany maszynowo · XII 2026
+   S. 8: spółdzielnię mleczarską rozwiązano uchwałą z 19 IV 1941. — Odczyt ze skanu · XII 2026
 
 130. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 III 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7MZAZUYBSW45DWSH2BLI35TTXIHBRORD?issuepage=38) · DE  
-   S. 38: spółdzielnia do budowy sieci elektrycznej w Wielkich Jęcznikach, statut z 26 II 1923. — Tekst rozpoznany maszynowo · XII 2026
+   S. 38: spółdzielnia do budowy sieci elektrycznej w Wielkich Jęcznikach, statut z 26 II 1923. — Odczyt ze skanu · XII 2026
 
 131. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 15 XII 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DGGE4MKPHKP5X62XC42VPYDO5K6GDGCI?issuepage=19) · DE  
    S. 19: spółdzielnia elektryczna w Wielkich Jęcznikach uznana za nieważną. — Odczyt ze skanu · XII 2026
@@ -1135,7 +1135,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 1: lista osób z medalem za ratowanie życia, wśród nich nauczyciel Otto Kremin. — Odczyt ze skanu · XII 2026
 
 133. [General-Anzeiger, 13 XI 1943](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BFD6IF3Y63QBDGNHTVO2R6KPAKK7V4DR?issuepage=2) · DE  
-   S. 2: nowy prokurator generalny w Kolonii, jego życiorys i mowa Rothenbergera. Prasa sterowana przez nazistów. — Tekst rozpoznany maszynowo · XII 2026
+   S. 2: nowy prokurator generalny w Kolonii, jego życiorys i mowa Rothenbergera. Prasa sterowana przez nazistów. — Odczyt ze skanu · XII 2026
 
 134. [Der neue Tag, 14 XI 1943](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GOGE5WQZPJZDO3PHW4GHLN7L2MQT2Q2N?issuepage=5) · DE  
    S. 5: życiorys Williego Rahmela. Gazeta partii nazistowskiej. — Tekst rozpoznany maszynowo · XII 2026
