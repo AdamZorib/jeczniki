@@ -112,9 +112,23 @@ Siedział w kazamatach w Kłodzku. [86](https://www.digitale-sammlungen.de/de/
 
 W 1833 roku wieś dostała na stałe nauczyciela Johanna Seegera. [13](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=293) 16 marca 1872 roku nauczyciel Seeger z Jęcznik dostał pruski order. [21](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=326) W spisie orderów stoi przy nim liczba 50, najpewniej za pięćdziesiąt lat służby. [22](https://www.digitale-sammlungen.de/de/view/bsb11500166?page=974) Jeśli to ten sam człowiek, uczył od około 1822 roku.
 
+### Nauczyciel, którego szukano
+
+W sierpniu 1855 roku sąd w Landsbergu, dziś Gorzowie Wielkopolskim, szukał nauczyciela z Małych Jęcznik. Nazywał się Friedrich Wilhelm Pahl. Miał do odsiedzenia pół roku więzienia. Wcześniej uczył w Seegenfelde. Dziś to Żabicko koło Strzelec Krajeńskich. Sąd uznał, że przez nieostrożność zranił tam człowieka i nie dopełnił obowiązków nauczyciela. Kogo zranił i jak, ogłoszenie nie mówi. Wyrok był ze stycznia 1854 roku. [104](https://www.digitale-sammlungen.de/de/view/bsb10000666?page=1381)
+
+Landrat z Chojnic zawiadomił, że Pahl wyprowadził się z Jęcznik do młyna Owitz koło Starogardu Gdańskiego. Tam też go nie było. W ogłoszeniu stoi, że miał 53 lata i znał francuski i łacinę. [104](https://www.digitale-sammlungen.de/de/view/bsb10000666?page=1381) Czy go znaleziono, nie wiemy.
+
 ### Szkarlatyna
 
 Gustav Bonin z Wielkich Jęcznik był w drugiej klasie gimnazjum w Chojnicach. Umarł w domu na szkarlatynę 22 maja 1856 roku, mimo „najwierniejszej opieki”, jak napisała szkoła. [77](https://archive.org/details/kpbc.umk.pl.550_konitz_jahresberichtuber_1856_001_212524/page/n57) W tym samym miesiącu umarło jeszcze dwóch jej uczniów. [77](https://archive.org/details/kpbc.umk.pl.550_konitz_jahresberichtuber_1856_001_212524/page/n57)
+
+### Cztery miejsca do Kamienia
+
+Od 1 marca 1861 roku przez Jęczniki miała codziennie przejeżdżać poczta z Człuchowa do Kamienia Krajeńskiego. Wóz miał cztery miejsca dla podróżnych. Z Człuchowa miał wyjeżdżać o dziewiątej rano, a w Kamieniu być o jedenastej. O drugiej miał ruszać z powrotem. Przystanki wyznaczono w [Ględowie](https://adamzorib.github.io/gledowo/), Jęcznikach i Zamartem, które nazywało się wtedy Jacobsdorf. [105](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=95)
+
+![„4sitzige tägliche Personenpost”](assets/u_poczta1861.webp)
+
+Po polsku: codzienna poczta z czterema miejscami. Jenznik to dawna nazwa Jęcznik. [105](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=95)
 
 ### Sołectwo pod młotkiem
 
@@ -160,6 +174,18 @@ Na końcu Semrau odsyła książki. Za odzyskaną kaucję chce kupić własne. �
 
 W 1885 roku Göde kupił dwa jagnięta owiec mlecznych z Fryzji Wschodniej, za 55 marek. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr102) W tym samym roku na jego polu, dwa metry pod ziemią, trafiono na węgiel brunatny. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_081_137854) Dwa lata później gazeta pisała, że fryzyjskie owce w powiecie zawiodły. Udały się tylko mieszańce gospodarza G. z Jęcznik: były większe, dawały więcej wełny i mięsa. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77385705) O kopalni źródła milczą.
 
+### Komu bardziej grozi zaraza
+
+Właściciele koni i bydła płacili w prowincji składkę na wspólny fundusz ubezpieczeń. Mieszkańcy Wielkich Jęcznik poprosili sejm prowincji, żeby liczyć ją osobno dla dużych i dla małych gospodarstw. Twierdzili, że w majątkach stoją wielkie stada, więc zaraza grozi im bardziej niż małym gospodarzom. [106](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=73)
+
+Sejm mówił o tym 18 grudnia 1885 roku. Poseł Scheffer chciał najpierw zebrać dane i sprawdzić, czy mieszkańcy mają rację. Wehr, który kierował zarządem prowincji, odpowiedział, że jest odwrotnie: zaraza bardziej grozi bydłu małych gospodarzy. Poseł Schwaan uważał, że skarga jest słuszna, ale nie wiedział, jak to zmienić. Przedstawiciel rządu przyznał, że równa składka jest trochę krzywdząca. Dzielić ludzi na dużych i małych jednak nie chciał. [106](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=73)
+
+![„Petition Nr. 7 der Eingesessenen von Groß-Jenznick”](assets/u_petycja1885.webp)
+
+Po polsku: petycja numer 7 mieszkańców Wielkich Jęcznik. Zapis obrad sejmu prowincji. [106](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=73)
+
+Sejm nie zgodził się na zbieranie danych i oddalił petycję. Na następny rok składki i tak nie planowano. [106](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=73)
+
 ### Żywa żaba
 
 20 czerwca 1886 roku syn gospodarza S. założył się z zagrodnikiem B. Obiecał antałek piwa albo trzy litry wódki, jeśli B. pogryzie i połknie żywą żabę. B. wygrał. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_144_139472)
@@ -194,6 +220,14 @@ Osadników przyszło niewielu. Utworzono dla nich cztery gospodarstwa, a reszt�
 
 Latem 1895 roku komisja oceniała gospodarstwa w powiecie. Zgłosił się także Joh. Theiß z Wielkich Jęcznik. Nagrody nie zdobył, ale miał dostać od dwudziestu do trzydziestu marek na porządną gnojownię, z brukiem i dołem. Taką miał wtedy tylko jeden z ocenianych gospodarzy. U innych gnojówka płynęła, „gdzie akurat znalazła ujście”. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
+### Ani jednej sadzonki
+
+Pod koniec czerwca 1896 roku gospodarz R. z Wielkich Jęcznik kazał obsadzić brukwią trzy morgi, czyli około trzech czwartych hektara. W lipcu poszedł obejrzeć pole. Nie było ani jednej rośliny. Wszystkie powyciągały gawrony. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_170_257733/page/n4)
+
+![„Fand er nicht eine einzige Pflanze vor”](assets/u_gawrony1896.webp)
+
+Po polsku: nie zastał ani jednej rośliny. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_170_257733/page/n4)
+
 ### Zima u Rudnicka
 
 Na początku XX wieku zakład fotograficzny z Sopotu wydał pocztówkę z Jęcznik. Śnieg na dachu, drzewa w szronie. Na schodach gospody Alberta Rudnicka stanęła kobieta, przy niej troje dzieci, a z tyłu mężczyzna w czapce. [46](https://commons.wikimedia.org/wiki/File:Gro%C3%9F_Jenznick,_Westpreu%C3%9Fen_-_Gasthof_(Zeno_Ansichtskarten).jpg) To jedyne stare zdjęcie wsi, które znaleźliśmy.
@@ -207,6 +241,18 @@ Powiększony fragment pocztówki. Kto to jest, nie wiemy. Photo-Kunst, Zoppot, d
 Dwór w Małych Jęcznikach należał do Boninów. Otto Bonin urodził się 5 września 1879 roku. W 1896 roku zdał egzamin końcowy w progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/). [78](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) Umarł w 1909 roku, miał trzydzieści lat. W 1992 roku jego nagrobek stał jeszcze na małym cmentarzu z ceglanym murem i lipami. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) W 1910 roku w dworskiej wsi mieszkały 53 osoby. Dziewięć mówiło po polsku. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) W Wielkich na 664 osoby po polsku mówiło 49. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
 W Wielkich Jęcznikach też był większy właściciel ziemski, pan Roggenbach. W 1906 roku sprzedał swoją posiadłość za 68 000 marek. Kupił ją pan Stanke z okolic Malborka. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592365/page/n4)
+
+W 1914 roku każda część wsi miała telefon z innej centrali. Heymanna i Musloffa z Wielkich Jęcznik łączyło Wierzchowo. O. Bonina z Małych Jęcznik łączył Człuchów. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n109) Otto Bonin nie żył już od pięciu lat. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) To więc inny Bonin albo stary wpis.
+
+### Kartka na Nowy Rok
+
+W sierpniu 1899 roku gazeta podała, że posadę w Jęcznikach dostanie nauczyciel Draeger. Wcześniej uczył w Papowie Toruńskim i został zwolniony. Powodem była gorsząca kartka, którą wysłał na Nowy Rok. Gazeta dodała, że czytelnicy pewnie jeszcze to pamiętają. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_194_259439/page/n4)
+
+![„Anstößige Neujahrskarte”](assets/u_kartka1899.webp)
+
+Po polsku: gorsząca kartka noworoczna. Wiadomość o nowej posadzie nauczyciela. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_194_259439/page/n4)
+
+Co było na kartce i kto ją dostał, nie wiemy. W styczniu 1896 roku nowym chórem w Papowie kierował nauczyciel Draeger, najpewniej ten sam. [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_014_257389/page/n2)
 
 ### Odznaka dla listonosza
 
@@ -266,6 +312,8 @@ Stacja kolejowa Firchau, dziś Wierzchowo, stała w połowie na polach Jęcznik
 
 Mapa z 1935 roku. U góry Kl. Jenznick z dworem, na dole stacja Firchau. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
+W styczniu 1932 roku Bruno Giersche opisał stary zwyczaj z Jęcznik i trzech innych wsi powiatu. Pisał, że takie zwyczaje wciąż żyją. Artykuł wyszedł w dodatku do pisma „Ostland”. Wydawał je niemiecki związek, który chciał odzyskać ziemie oddane Polsce. W sylwestra gospodarz sypał w kąt trochę owsa albo grochu dla myszy, żeby zostawiły jego zbiory w spokoju. [111](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6) Więcej jest o tym w [kronice Kiełpina](https://adamzorib.github.io/kielpin/#myszy).
+
 ### Pożar w Moszczenicy
 
 W maju 1934 roku paliła się Moszczenica pod Chojnicami, już w Polsce. Wiatr przenosił ogień z jednego gospodarstwa na drugie. Gasili strażacy z Chojnic, a obok nich „straże pożarne z Niemiec z miejscowości Firchau i Gr. Jenznick”. [51](https://archive.org/details/kpbc.umk.pl.publikacja34111_189454)
@@ -302,7 +350,7 @@ Miesiąc potem Jęczniki wygrały z [Mosinami](https://adamzorib.github.io/mosin
 
 9 lutego 1989 roku obok bramy Zakładu Rolnego zawisł napis „strajk” i biało-czerwone flagi. Część załogi założyła czerwone opaski. Siedmioosobowy komitet chciał 60 tysięcy złotych miesięcznie i samodzielności zakładu. Zwierzęta karmiono normalnie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
-Ludzie wypominali też ogrzewanie. W mieszkaniach chcieli je zrobić sami, a dostał je tylko biurowiec. Pogotowie strajkowe ogłosiły zakłady w [Kiełpinie](https://adamzorib.github.io/kielpin/), Nieżywięciu, Wierzchowie i Człuchowie. Porozumienie podpisano jeszcze tego samego dnia. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
+Ludzie wypominali też ogrzewanie. W mieszkaniach chcieli je zrobić sami, a dostał je tylko biurowiec. Pogotowie strajkowe ogłosiły zakłady w Kiełpinie, Nieżywięciu, Wierzchowie i Człuchowie. Porozumienie podpisano jeszcze tego samego dnia. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
 ### Interrol i Zryw
 
@@ -360,6 +408,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 VI 1850** — Sąd skazuje Semraua na trzy lata twierdzy. [84](https://www.digitale-sammlungen.de/de/view/bsb10394606?page=204)
 
+**29 VIII 1855** — Sąd szuka nauczyciela Pahla z Małych Jęcznik. [104](https://www.digitale-sammlungen.de/de/view/bsb10000666?page=1381)
+
+**1 III 1861** — Ma ruszyć codzienna poczta z Człuchowa do Kamienia, z przystankiem w Jęcznikach. [105](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=95)
+
 **18 XI 1867** — Termin pierwszej licytacji wolnego sołectwa. [15](https://www.digitale-sammlungen.de/de/view/bsb10486499?page=1212)
 
 **1869** — Ewangelicy przechodzą do parafii w Człuchowie. [17](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=195)
@@ -372,6 +424,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1885** — Göde kupuje fryzyjskie owce i trafia na węgiel. [27](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr102) [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_081_137854)
 
+**18 XII 1885** — Sejm prowincji oddala petycję o składce od koni i bydła. [106](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=73)
+
 **20 VI 1886** — Zakład o żywą żabę. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_144_139472)
 
 **1887** — Jeden nauczyciel uczy 142 dzieci. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
@@ -381,6 +435,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **20 III 1889** — Poseł Stablewski mówi o nim w Berlinie. [35](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
 
 **12 IX 1893** — Umiera August Semrau. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
+
+**VII 1896** — Gawrony wyciągają z trzech mórg wszystkie sadzonki brukwi. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_170_257733/page/n4)
+
+**VIII 1899** — Posadę w Jęcznikach ma dostać nauczyciel zwolniony za kartkę noworoczną. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_194_259439/page/n4)
 
 **IX 1906** — Roggenbach sprzedaje posiadłość w Wielkich Jęcznikach. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592365/page/n4)
 
@@ -908,6 +966,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 40: Gr. Jenznik, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+104. [Amtsblatt der Regierung zu Frankfurt a. d. Oder, 1855](https://www.digitale-sammlungen.de/de/view/bsb10000666?page=1381) · DE  
+   List sądu w Landsbergu z 29 sierpnia 1855: poszukiwany nauczyciel Pahl z Klein-Jenznick — Odczyt ze skanu · XII 2026
+
+105. [Amtsblatt der Regierung zu Marienwerder, 1861](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=95) · DE  
+   Ogłoszenie z 16 lutego 1861: poczta osobowa Człuchów–Kamień, przystanek Jenznik — Odczyt ze skanu · XII 2026
+
+106. [Verhandlungen des Westpreußischen Provinzial-Landtages, posiedzenie z 18 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=73) · DE  
+   S. 49–50 stenogramu: petycja nr 7 mieszkańców Groß-Jenznick w sprawie składki od koni i bydła — Odczyt ze skanu · XII 2026
+
+107. [„Der Gesellige”, Grudziądz, nr 170, 22 VII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_170_257733/page/n4) · DE  
+   Wiadomość z Człuchowa z 19 lipca: gawrony wyciągnęły sadzonki brukwi — Odczyt ze skanu · XII 2026
+
+108. [„Der Gesellige”, Grudziądz, nr 194, 19 VIII 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_194_259439/page/n4) · DE  
+   Nauczyciel Draeger, zwolniony za kartkę noworoczną, dostaje posadę w Jęcznikach w powiecie człuchowskim — Odczyt ze skanu · XII 2026
+
+109. [„Der Gesellige”, Grudziądz, nr 14, 17 I 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_014_257389/page/n2) · DE  
+   Nauczyciel Draeger prowadzi nowe towarzystwo śpiewacze w Papowie Toruńskim — Odczyt ze skanu · XII 2026
+
+110. [Spis abonentów telefonicznych okręgów Bydgoszcz, Gdańsk, Gąbin, Królewiec i Koszalin, październik 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n109) · DE  
+   Centrala Firchau: Heymann, Gr.-Jenznick, 7, i Musloff, wybudowania Gr. Jenznick, 9. Centrala Schlochau (obraz n246): Bonin, O., Kl.-Jenznik, 83 — Odczyt ze skanu · XII 2026
+
+111. [Bruno Giersche, Die Jahreswende im Volksleben der Grenzmark Posen-Westpreußen, „Ostland-Kultur”, dodatek do „Ostland” nr 2, 8 I 1932](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6) · DE  
+   Zwyczaje sylwestrowe z Nieżywięcia, Jęcznik, Rychnów i Kiełpina: ziarno dla myszy i chleb dla bydła. „Ostland” wydawał Deutscher Ostbund, związek, który chciał odzyskać ziemie oddane Polsce. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
