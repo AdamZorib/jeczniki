@@ -80,6 +80,10 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [95](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
+### Folwark na licytacji
+
+W 1830 roku Jęczniki, najpewniej Małe, były folwarkiem w dużych dobrach. Należały do nich Zamarte, po niemiecku Jakobsdorf, kilka innych folwarków i młyn. Sąd w Kwidzynie miał wystawić całość na licytację. Berlińska gazeta podała to w tabeli. Wartość: 58 318 talarów. Termin: 17 listopada 1830 roku. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NVJ2KAVNZ6JQIG3KKUWA456X45BG5JXE?issuepage=1) Jak się skończyło, nie wiemy. Na tej samej liście jest [Płonica](https://adamzorib.github.io/plonica/#licytacja1830).
+
 ### Wiersze i twierdza
 
 25 września 1816 roku urodził się tu August Semrau, syn sołtysa. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122) [12](https://www.digitale-sammlungen.de/de/view/bsb11832542?page=76) Chodził do gimnazjum w Chełmnie, studiował w Berlinie i Wrocławiu. W 1845 roku wydał w Chojnicach 43 strony wierszy w Plattdeutsch, mowie tutejszych niemieckich wsi. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
@@ -216,6 +220,8 @@ Słowa posła Stablewskiego w protokole pruskiej izby poselskiej. [35](https://
 
 Osadników przyszło niewielu. Utworzono dla nich cztery gospodarstwa, a resztę ziemi kupili miejscowi, wśród nich Heinrich Rahmel i Johann Semrau. Dziesięć lat później wyliczono nadwyżkę, ale większość pieniędzy osadnicy mieli dopiero spłacić. W rubrykach „szkoła” i „kościół” wpisano: „nic”. Franz Ruhnke też kupił kawałek, ale nie płacił. Państwo odebrało mu ziemię. [36](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451)
 
+Ile zapłacono Piekarskiemu? W styczniu 1889 roku „Gazeta Toruńska” podała 80 000 marek. Powtórzyła to gazeta w Berlinie. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EIRFKV2EIMPV7OORPFNG6I7BGJGM5G5W?issuepage=5)
+
 ### Dokąd płynie gnojówka
 
 Latem 1895 roku komisja oceniała gospodarstwa w powiecie. Zgłosił się także Joh. Theiß z Wielkich Jęcznik. Nagrody nie zdobył, ale miał dostać od dwudziestu do trzydziestu marek na porządną gnojownię, z brukiem i dołem. Taką miał wtedy tylko jeden z ocenianych gospodarzy. U innych gnojówka płynęła, „gdzie akurat znalazła ujście”. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
@@ -272,9 +278,9 @@ W kwietniu 1912 roku gazeta napisała o gospodarzu Semrau z Wielkich Jęczni
 
 Po polsku: trojaczki, potem bliźnięta. Gr. Jenznick to Wielkie Jęczniki. [102](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5)
 
-### Ksiądz, rolnik, lekarz
+### Ksiądz, rolnik, prokurator
 
-Czterej synowie gospodarzy z Wielkich Jęcznik zapisali w szkole, kim chcą być. Anton Konitzer zdał maturę w Chojnicach w 1895 roku i wybrał teologię. Louis Bordt skończył rok później szkołę w Debrznie i chciał gospodarować. W 1904 roku Willi Rahmel wybrał medycynę, a August Konitzer pracę w sądzie. [79](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) [78](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) [80](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19) [81](https://archive.org/details/kpbc.umk.pl.1776_Preusich_Friedland_Konigliches_Progymnasium_zu_1904_001_243527/page/n11)
+Czterej synowie gospodarzy z Wielkich Jęcznik zapisali w szkole, kim chcą być. Anton Konitzer zdał maturę w Chojnicach w 1895 roku i wybrał teologię. Louis Bordt skończył rok później szkołę w Debrznie i chciał gospodarować. W 1904 roku Willi Rahmel wybrał medycynę, a August Konitzer pracę w sądzie. [79](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) [78](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) [80](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19) [81](https://archive.org/details/kpbc.umk.pl.1776_Preusich_Friedland_Konigliches_Progymnasium_zu_1904_001_243527/page/n11) Rahmel został jednak prawnikiem i prokuratorem w III Rzeszy. [137](https://de.wikipedia.org/wiki/Willy_Rahmel) Pisze o tym osobny rozdział.
 
 Z Wielkich Jęcznik pochodził też ksiądz Bruno Stolpmann, urodzony w 1913 roku. Od 1948 roku był księdzem przy kaplicy w miasteczku Dahme na południe od Berlina. W 1925 roku żyło tam stu katolików, w 1946 roku już 569. Większość przybyszów to najpewniej uciekinierzy i wysiedleni ze wschodu. [94](https://archive.org/details/oapen-20.500.12657-47748)
 
@@ -298,6 +304,16 @@ Wyjaśnienie przyniosła depesza z Berlina z 25 czerwca 1919 roku. Na ostatec
 
 Monachijska gazeta z 26 czerwca 1919 roku. W ostatnim wierszu: granica przecina tory „bei Jenznick”. [90](https://www.digitale-sammlungen.de/de/view/bsb00131410?page=423)
 
+### Mleczarnia zmienia nazwę
+
+Gospodarze z Wielkich Jęcznik należeli do spółdzielni mleczarskiej „Jacobsdorf”. Tak nazywało się po niemiecku Zamarte. W styczniu 1905 roku wpisano do zarządu Hermanna Bordta. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QCSVVPG7BOD2WOA4HBS4HHEKZA3VTFOZ?issuepage=25) Zmarł w lipcu następnego roku. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJSD6L37ZKR5KCWHLICN5IDCHZM6SFZM?issuepage=4) Zastąpił go Louis Bordt, [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QAURXLE2UPSHP5CVWLL4BKYORUMKR2Z2?issuepage=19) najpewniej ten sam, który po szkole chciał gospodarować.
+
+Po 1920 roku Zamarte było w Polsce, a Jęczniki w Niemczech. W grudniu 1921 roku sąd w Człuchowie wpisał do rejestru mleczarnię „Dworzec Firchau (dawniej Jakobsdorf)” z siedzibą w Wielkich Jęcznikach. Firchau to [Wierzchowo](https://adamzorib.github.io/wierzchowo/). W zarządzie był Marcell Musolf ze wsi. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FUPJHH7WUQCBVUYXEMCIOKLET3CEGI23?issuepage=32) Najpewniej spółdzielnia przeniosła się tu przez nową granicę. Rozwiązano ją w kwietniu 1941 roku. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UPUPLUWAWT2RF6MWGT4A7CMBIHCIG4SA?issuepage=8)
+
+### Spółdzielnia na prąd
+
+W lutym 1923 roku w Wielkich Jęcznikach powstała spółdzielnia, która miała zbudować sieć elektryczną. W zarządzie byli Paul Stahnke, właściciel majątku, karczmarz Albert Rudnick i stolarz Konrad Schwemin. Za jeden udział członek odpowiadał sumą 1700 marek. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7MZAZUYBSW45DWSH2BLI35TTXIHBRORD?issuepage=38) Pieniądze w Niemczech szybko wtedy traciły wartość. W listopadzie 1925 roku, już po zmianie waluty, sąd wpisał, że spółdzielnia jest nieważna. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DGGE4MKPHKP5X62XC42VPYDO5K6GDGCI?issuepage=19) Czy zdążyła zbudować sieć, nie wiemy.
+
 ### Wreszcie razem
 
 Po 1920 roku Chojnice były w Polsce, a dwór w Małych Jęcznikach w Niemczech. Oba brzegi znalazły się w jednym powiecie, a potem w jednej gminie. W 1925 roku mieszkało na nich 886 osób. [49](http://web.archive.org/web/20161021200951/http://gemeinde.gross-jenznick.kreis-schlochau.de/) Szkoła miała w 1927 roku cztery klasy, 147 dzieci i trzech nauczycieli. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
@@ -314,9 +330,25 @@ Mapa z 1935 roku. U góry Kl. Jenznick z dworem, na dole stacja Firchau. [52
 
 W styczniu 1932 roku Bruno Giersche opisał stary zwyczaj z Jęcznik i trzech innych wsi powiatu. Pisał, że takie zwyczaje wciąż żyją. Artykuł wyszedł w dodatku do pisma „Ostland”. Wydawał je niemiecki związek, który chciał odzyskać ziemie oddane Polsce. W sylwestra gospodarz sypał w kąt trochę owsa albo grochu dla myszy, żeby zostawiły jego zbiory w spokoju. [111](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6) Więcej jest o tym w [kronice Kiełpina](https://adamzorib.github.io/kielpin/#myszy).
 
+### Medal dla nauczyciela
+
+Na przełomie stycznia i lutego 1927 roku rząd Prus przyznał medale za ratowanie życia. Na liście jest Otto Kremin, nauczyciel z Wielkich Jęcznik. Dostał medal, który nosiło się na wstążce. Kogo uratował i gdzie, nie napisano. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E5UBREUUNHZS2W5YRYP7T45FN6RHOJTG?issuepage=1)
+
+![Lista odznaczonych](assets/u_medal1927.webp)
+
+Medale za ratowanie życia w urzędowej gazecie, 4 marca 1927 roku. Otto Kremin jest ósmy od góry. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E5UBREUUNHZS2W5YRYP7T45FN6RHOJTG?issuepage=1)
+
 ### Pożar w Moszczenicy
 
 W maju 1934 roku paliła się Moszczenica pod Chojnicami, już w Polsce. Wiatr przenosił ogień z jednego gospodarstwa na drugie. Gasili strażacy z Chojnic, a obok nich „straże pożarne z Niemiec z miejscowości Firchau i Gr. Jenznick”. [51](https://archive.org/details/kpbc.umk.pl.publikacja34111_189454)
+
+### Prokurator generalny
+
+Willi Rahmel urodził się w Wielkich Jęcznikach 28 grudnia 1882 roku. Gdy w 1904 roku zdawał maturę w Chojnicach, zapisał, że chce studiować medycynę. [80](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19) Został jednak prawnikiem. Po pierwszej wojnie pracował w prokuraturze w Pile, potem w Kwidzynie, Głogowie, Görlitz i Magdeburgu. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GOGE5WQZPJZDO3PHW4GHLN7L2MQT2Q2N?issuepage=5) W maju 1933 roku wstąpił do partii nazistowskiej. [137](https://de.wikipedia.org/wiki/Willy_Rahmel)
+
+W 1942 roku został prokuratorem generalnym w Brunszwiku, a w listopadzie 1943 roku w Kolonii. Był tam szefem prokuratorów całego okręgu. Na urząd wprowadzał go sekretarz stanu Rothenberger. Żądał od prokuratorów „bezwzględnej surowości” wobec ludzi, których władza nazywała aspołecznymi. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BFD6IF3Y63QBDGNHTVO2R6KPAKK7V4DR?issuepage=2) Sądy specjalne III Rzeszy służyły terrorowi. Skazywały na śmierć, długie więzienie albo obóz, najczęściej za drobne czyny. Od wyroku nie było odwołania. [136](https://de.wikipedia.org/wiki/Sondergericht) Rahmel przy nich działał. Siedmiu francuskim oficerom sam oznajmił wyrok śmierci. [137](https://de.wikipedia.org/wiki/Willy_Rahmel)
+
+Był też komisarzem do spraw prokuratury w Luksemburgu, który Niemcy okupowali. Po wojnie alianci go aresztowali. [137](https://de.wikipedia.org/wiki/Willy_Rahmel) W Luksemburgu stanął przed sądem z innymi niemieckimi sędziami i prokuratorami. W czerwcu 1949 roku siedmiu skazano, a sześciu uniewinniono. Rahmel był wśród uniewinnionych. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D2W6YDIQ4K3K2ED23XYMBY3MEE5SF43F?issuepage=2) Zmarł w 1971 roku. [137](https://de.wikipedia.org/wiki/Willy_Rahmel)
 
 ### Luty 1945
 
@@ -422,6 +454,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1823** — Szkoła w Jęcznikach zamawia kronikę wydaną w Królewcu. [95](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
+**17 XI 1830** — Termin licytacji dóbr Jakobsdorf razem z folwarkiem Jenznick. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NVJ2KAVNZ6JQIG3KKUWA456X45BG5JXE?issuepage=1)
+
 **1833** — Johann Seeger zostaje nauczycielem na stałe. [13](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=293)
 
 **1845** — Semrau wydaje wiersze w Chojnicach. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
@@ -456,6 +490,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 XI 1888** — Komisja Kolonizacyjna kupuje ziemię Piekarskiego. [36](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451)
 
+**I 1889** — „Gazeta Toruńska” podaje cenę: 80 000 marek. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EIRFKV2EIMPV7OORPFNG6I7BGJGM5G5W?issuepage=5)
+
 **20 III 1889** — Poseł Stablewski mówi o nim w Berlinie. [35](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
 
 **12 IX 1893** — Umiera August Semrau. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
@@ -480,9 +516,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 VI 1919** — Depesza: granica przetnie tory koło Jenznick. [90](https://www.digitale-sammlungen.de/de/view/bsb00131410?page=423)
 
+**XII 1921** — Mleczarnia „Dworzec Firchau” wpisana do rejestru. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FUPJHH7WUQCBVUYXEMCIOKLET3CEGI23?issuepage=32)
+
+**26 II 1923** — Statut spółdzielni, która ma zbudować sieć elektryczną. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7MZAZUYBSW45DWSH2BLI35TTXIHBRORD?issuepage=38)
+
+**pocz. 1927** — Nauczyciel Kremin dostaje medal za ratowanie życia. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E5UBREUUNHZS2W5YRYP7T45FN6RHOJTG?issuepage=1)
+
 **1927** — Szkoła ma 147 dzieci. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n79/mode/1up)
 
 **V 1934** — Strażacy z Jęcznik gaszą pożar w Polsce. [51](https://archive.org/details/kpbc.umk.pl.publikacja34111_189454)
+
+**12 XI 1943** — Willi Rahmel zostaje wprowadzony na urząd prokuratora generalnego w Kolonii. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BFD6IF3Y63QBDGNHTVO2R6KPAKK7V4DR?issuepage=2)
 
 **24 II 1945** — Wieś zajmuje radziecka 19. Armia. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -1055,6 +1099,51 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) · PL  
    S. 18: inwestycje gminy w 2007 roku, boisko w Jęcznikach Wielkich, 60 tys. zł. — Tekst rozpoznany maszynowo · XII 2026
+
+123. [Allgemeine preußische Staats-Zeitung, 17 VIII 1830](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NVJ2KAVNZ6JQIG3KKUWA456X45BG5JXE?issuepage=1) · DE  
+   S. 1 dodatku z ogłoszeniami, tabela licytacji: dobra Jakobsdorf z folwarkami, wśród nich Jenznick. — Tekst rozpoznany maszynowo · XII 2026
+
+124. [National-Zeitung, 10 I 1889](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EIRFKV2EIMPV7OORPFNG6I7BGJGM5G5W?issuepage=5) · DE  
+   S. 5, wiadomość z Torunia z 8 I: cena majątku Piekarskiego. Za „Gazetą Toruńską”. — Odczyt ze skanu · XII 2026
+
+125. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 4 II 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QCSVVPG7BOD2WOA4HBS4HHEKZA3VTFOZ?issuepage=25) · DE  
+   S. 25: Hermann Bordt w zarządzie mleczarni „Jacobsdorf”. — Tekst rozpoznany maszynowo · XII 2026
+
+126. [Deutsche Tageszeitung, 16 VII 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJSD6L37ZKR5KCWHLICN5IDCHZM6SFZM?issuepage=4) · DE  
+   S. 4, nekrolog Hermanna Bordta z Wielkich Jęcznik, z 14 VII. — Tekst rozpoznany maszynowo · XII 2026
+
+127. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 IX 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QAURXLE2UPSHP5CVWLL4BKYORUMKR2Z2?issuepage=19) · DE  
+   S. 19: Louis Bordt w zarządzie mleczarni zamiast zmarłego Hermanna Bordta. — Odczyt ze skanu · XII 2026
+
+128. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 17 XII 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FUPJHH7WUQCBVUYXEMCIOKLET3CEGI23?issuepage=32) · DE  
+   S. 32: mleczarnia „Bahnhof Firchau (vormals Jakobsdorf)” w Wielkich Jęcznikach. — Odczyt ze skanu · XII 2026
+
+129. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 II 1943](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UPUPLUWAWT2RF6MWGT4A7CMBIHCIG4SA?issuepage=8) · DE  
+   S. 8: spółdzielnię mleczarską rozwiązano uchwałą z 19 IV 1941. — Tekst rozpoznany maszynowo · XII 2026
+
+130. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 III 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7MZAZUYBSW45DWSH2BLI35TTXIHBRORD?issuepage=38) · DE  
+   S. 38: spółdzielnia do budowy sieci elektrycznej w Wielkich Jęcznikach, statut z 26 II 1923. — Tekst rozpoznany maszynowo · XII 2026
+
+131. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 15 XII 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DGGE4MKPHKP5X62XC42VPYDO5K6GDGCI?issuepage=19) · DE  
+   S. 19: spółdzielnia elektryczna w Wielkich Jęcznikach uznana za nieważną. — Odczyt ze skanu · XII 2026
+
+132. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 4 III 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E5UBREUUNHZS2W5YRYP7T45FN6RHOJTG?issuepage=1) · DE  
+   S. 1: lista osób z medalem za ratowanie życia, wśród nich nauczyciel Otto Kremin. — Odczyt ze skanu · XII 2026
+
+133. [General-Anzeiger, 13 XI 1943](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BFD6IF3Y63QBDGNHTVO2R6KPAKK7V4DR?issuepage=2) · DE  
+   S. 2: nowy prokurator generalny w Kolonii, jego życiorys i mowa Rothenbergera. Prasa sterowana przez nazistów. — Tekst rozpoznany maszynowo · XII 2026
+
+134. [Der neue Tag, 14 XI 1943](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GOGE5WQZPJZDO3PHW4GHLN7L2MQT2Q2N?issuepage=5) · DE  
+   S. 5: życiorys Williego Rahmela. Gazeta partii nazistowskiej. — Tekst rozpoznany maszynowo · XII 2026
+
+135. [Das Volk, 28 VI 1949](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D2W6YDIQ4K3K2ED23XYMBY3MEE5SF43F?issuepage=2) · DE  
+   S. 2: wyroki w procesie niemieckich sędziów i prokuratorów w Luksemburgu. — Tekst rozpoznany maszynowo · XII 2026
+
+136. [Sondergericht, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Sondergericht) · DE  
+   Sądy specjalne III Rzeszy: masowe wyroki śmierci i ciężkie kary, najczęściej za drobne czyny, bez odwołania. — Opracowanie wtórne · odczyt XII 2026
+
+137. [Willy Rahmel, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Willy_Rahmel) · DE  
+   Życie prokuratora z Wielkich Jęcznik. — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
