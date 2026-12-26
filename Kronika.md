@@ -368,6 +368,12 @@ Był też komisarzem do spraw prokuratury w Luksemburgu, który Niemcy okupowal
 
 We wrześniu 1947 roku w Jęcznikach Wielkich mieszkały 44 rodziny polskie i sześć ukraińskich, wysiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [53](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Uszkodzony kościół rozebrano w 1955 roku. Do najbliższego trzeba było chodzić na Wierzchowo Dworzec. [2](http://archiwum.ugczluchow.pl/rys-historyczny-jeczniki.html) W 2009 roku proboszcz przyznał, że trzy i pół kilometra z Jęcznik Małych „to niemały kawałek drogi”. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
 
+### Kraina mlekiem i miodem płynąca
+
+W 1947 roku przyjechało w okolice Człuchowa małżeństwo z Puszna koło Opola Lubelskiego. Cały dobytek przywiozło w wagonach kolejowych. „Tutaj miała być kraina mlekiem i miodem płynąca”, mówił w 2003 roku ich syn. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74558)
+
+Ojciec był przez wiele lat sołtysem. Syn wspominał, że rodzice pomagali ludziom pisać podania, a ojciec radził nawet w sprawach weterynaryjnych. Matka prowadziła koło gospodyń, a przez trzydzieści lat działała w spółdzielni kółek rolniczych. W 2003 roku świętowali w Jęcznikach Wielkich sześćdziesiąt lat małżeństwa. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74558) Gdzie zamieszkali w 1947 roku, gazeta nie podała.
+
 ### Siedziba gromady
 
 Jesienią 1954 roku Jęczniki Wielkie zostały siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada). Należały do niej też [Wierzchowo](https://adamzorib.github.io/wierzchowo/) i [Ględowo](https://adamzorib.github.io/gledowo/). [112](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) We wrześniu 1971 roku uchwalono, że gromada zostanie przyłączona do gromady [Człuchów](https://adamzorib.github.io/czluchow/). [113](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
@@ -430,7 +436,13 @@ W latach siedemdziesiątych i osiemdziesiątych w sosnowym lasku w Jęcznika
 
 Od 1 do 12 października ludzie w białych kombinezonach i maskach gazowych wszystko wykopali. Trucizna pojechała do spalarni, a ponad 720 ton skażonej ziemi i gruzu na składowisko. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
 
-Rok później na placu zabaw wyrósł barszcz Sosnowskiego i poparzył dziecko. Tę roślinę sprowadzono w latach siedemdziesiątych jako paszę. Bydłu nie smakowała, a wytępić się jej nie udało. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642)
+Rok później na placu zabaw wyrósł barszcz Sosnowskiego i poparzył dziecko. Tę roślinę sprowadzono w latach siedemdziesiątych jako paszę. Bydłu nie smakowała, a wytępić się jej nie udało. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) Próbowano już wcześniej. W maju 2005 roku gmina opryskała brzegi jeziora i pobocze drogi, a następne opryski zapowiadała na czerwiec i wrzesień. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81786)
+
+### „Czy my jesteśmy gorsi?”
+
+W sierpniu 2010 roku w Jęcznikach Małych remontowano drogi na osiedlu. Obok leżała już nowa kostka, a pod dwoma blokami miało zostać błoto. „Czy my jesteśmy gorsi?”, pytali mieszkańcy. Dopiero wtedy dowiedzieli się, że ta droga należy do nich. Dostali ją kiedyś razem z budynkami. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
+
+Gmina miała na remont pieniądze, ale nie mogła ich wydać na cudzą własność. Zaproponowała, że przejmie drogę. Najpierw trzeba było jednak załatwić sprawy spadkowe i zebrać wszystkich właścicieli mieszkań. Gazeta pisała, że nie pójdzie to szybko. Gmina obiecywała remont, gdy tylko przejmie drogę. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641) Jak się skończyło, nie wiemy.
 
 ### Dwa brzegi dziś
 
@@ -544,6 +556,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 1947** — 44 rodziny polskie i sześć ukraińskich. [53](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
+**1947** — Małżeństwo z Puszna, później z Jęcznik Wielkich, przywozi w te strony dobytek w wagonach. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74558)
+
 **5 X 1954** — Uchwała o gromadzie z siedzibą w Jęcznikach Wielkich. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 **1955** — Rozbiórka kościoła. [2](http://archiwum.ugczluchow.pl/rys-historyczny-jeczniki.html)
@@ -569,6 +583,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 2009** — Trzy martwe łabędzie na jeziorze. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322)
 
 **1–12 X 2009** — Wykopano trujące odpady spod sosen. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
+
+**VIII 2010** — Gazeta o drodze, która okazała się własnością mieszkańców. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
 **2021** — Spis: 304 osoby w Wielkich i 291 w Małych. [68](https://www.polskawliczbach.pl/wies_Jeczniki_Wielkie)
 
@@ -1171,6 +1187,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 142. [Deutscher Reichsanzeiger, 16 IV 1924](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUUYSRD5KZ3OGACINUCXOXZ4T6S3U7K6?issuepage=20) · DE  
    S. 20: spółka przy dworcu Firchau rozwiązana 22 IX 1923, kto ją zamyka. — Tekst rozpoznany maszynowo · XII 2026
+
+143. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 VI 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74558) · PL  
+   S. 5: „Diamentowe gody”, małżeństwo z Jęcznik Wielkich wspomina rok 1947. — Tekst rozpoznany maszynowo · XII 2026
+
+144. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 VI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81786) · PL  
+   S. 10: „Walczący z barszczem”, opryski nad jeziorem w Jęcznikach. — Tekst rozpoznany maszynowo · XII 2026
+
+145. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 VIII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641) · PL  
+   S. 2: „Jedna wieś, różne drogi...”, spór o drogę w Jęcznikach Małych. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
