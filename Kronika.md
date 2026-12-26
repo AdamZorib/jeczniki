@@ -118,7 +118,7 @@ Gustav Bonin z Wielkich Jęcznik był w drugiej klasie gimnazjum w Chojnicach
 
 ### Sołectwo pod młotkiem
 
-Dawny majątek sołtysów, tak zwane wolne sołectwo, trafił na sprzedaż dwa razy w dwa lata. W 1867 roku sąd wystawił na licytację majątek Ottona i Idy Hansenów. Wyceniono go na 28 588 talarów. [15](https://www.digitale-sammlungen.de/de/view/bsb10486499?page=1212) W 1869 roku licytowano go znowu, tym razem u kupca Baera Jacobiego i jego żony Berthy. Wycena spadła do 15 544 talarów. [16](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=445)
+Dawny majątek sołtysów, tak zwane wolne sołectwo, trafił na sprzedaż dwa razy w dwa lata. W 1867 roku sąd wystawił na licytację majątek Ottona i Idy Hansenów. Wyceniono go na 28 588 talarów. [15](https://www.digitale-sammlungen.de/de/view/bsb10486499?page=1212) W 1869 roku licytowano go znowu, tym razem u kupca Baera Jacobiego i jego żony Berthy. Wycena spadła do 15 544 talarów. [16](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=445)
 
 ### Rachunek za odejście
 
@@ -206,7 +206,7 @@ Powiększony fragment pocztówki. Kto to jest, nie wiemy. Photo-Kunst, Zoppot, d
 
 Dwór w Małych Jęcznikach należał do Boninów. Otto Bonin urodził się 5 września 1879 roku. W 1896 roku zdał egzamin końcowy w progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/). [78](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) Umarł w 1909 roku, miał trzydzieści lat. W 1992 roku jego nagrobek stał jeszcze na małym cmentarzu z ceglanym murem i lipami. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) W 1910 roku w dworskiej wsi mieszkały 53 osoby. Dziewięć mówiło po polsku. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) W Wielkich na 664 osoby po polsku mówiło 49. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
-W Wielkich Jęcznikach też był większy właściciel ziemski, pan Roggenbach. W 1906 roku sprzedał swoją posiadłość za 68 000 marek. Kupił ją pan Stanke z okolic Malborka. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592365/page/n4)
+W Wielkich Jęcznikach też był większy właściciel ziemski, pan Roggenbach. W 1906 roku sprzedał swoją posiadłość za 68 000 marek. Kupił ją pan Stanke z okolic Malborka. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592365/page/n4)
 
 ### Odznaka dla listonosza
 
@@ -221,6 +221,10 @@ Po drodze zauważyli go dróżnicy. W Chojnicach kolejarze już na niego „cze
 ### Siedmioro dzieci w trzy lata
 
 W kwietniu 1912 roku gazeta napisała o gospodarzu Semrau z Wielkich Jęcznik. Był żonaty od trzech lat. Jego żona urodziła najpierw trojaczki, potem bliźnięta, a teraz znowu bliźnięta. Z siedmiorga dzieci żyło pięcioro. [102](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5) Czy gospodarz był krewnym poety Augusta Semraua, nie wiemy.
+
+![„Drillinge, dann Zwillinge”](assets/u_semrau1912.webp)
+
+Po polsku: trojaczki, potem bliźnięta. Gr. Jenznick to Wielkie Jęczniki. [102](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569/page/n5)
 
 ### Ksiądz, rolnik, lekarz
 
@@ -639,10 +643,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Ogłoszenie o kradzieży trzykonnych sań sprzed karczmy w Gr. Jenznick. — Tekst rozpoznany maszynowo · XII 2026
 
 15. [Königlich Preußischer Staats-Anzeiger, 1867](https://www.digitale-sammlungen.de/de/view/bsb10486499?page=1212) · DE  
-   Wolne sołectwo nr 2 Ottona i Idy Hansenów, wartość 28 588 talarów 10 srebrnych groszy, licytacja 18 XI 1867. — Tekst rozpoznany maszynowo · XII 2026
+   Wolne sołectwo nr 2 Ottona i Idy Hansenów, wartość 28 588 talarów 10 srebrnych groszy, licytacja 18 XI 1867. — Tekst rozpoznany maszynowo · XII 2026
 
 16. [Königlich Preußischer Staats-Anzeiger, 1869](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=445) · DE  
-   Ten sam majątek nr 2, około 575 mórg, własność kupca Baera i Berthy Jacobich, licytacja 6 IX 1869 za 15 544 talary. — Tekst rozpoznany maszynowo · XII 2026
+   Ten sam majątek nr 2, około 575 mórg, własność kupca Baera i Berthy Jacobich, licytacja 6 IX 1869 za 15 544 talary. — Tekst rozpoznany maszynowo · XII 2026
 
 17. [Umpfarrungs-Urkunde, Amtsblatt der Regierung zu Marienwerder, 1869](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=195) · DE  
    S. 167. Ewangelicy z obu Jęcznik przechodzą z parafii w Chojnicach do parafii w Człuchowie. — Odczyt ze skanu · XII 2026
@@ -696,13 +700,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Z powodu jaglicy odwołano całe szczepienie w Groß Jenznick. — Tekst rozpoznany maszynowo · XII 2026
 
 34. [Gazeta Rolnicza, 17 I 1889, nr 3](https://polona.pl/preview/2098efd9-dd0f-4762-afec-50de5bf08bec) · PL  
-   „Ostatni gospodarz polski Piekarski we wsi Jęczonki” sprzedał gospodarstwo komisji za 80 000 marek. — Tekst rozpoznany maszynowo · XII 2026
+   „Ostatni gospodarz polski Piekarski we wsi Jęczonki” sprzedał gospodarstwo komisji za 80 000 marek. — Tekst rozpoznany maszynowo · XII 2026
 
 35. [Haus der Abgeordneten, 39. posiedzenie, 20 III 1889](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308) · DE  
    S. 1183–1184. Poseł Florian Stablewski o jedynym Polaku w Groß-Jentznick i wykupie jego ziemi. — Odczyt ze skanu · XII 2026
 
 36. [Haus der Abgeordneten, Aktenstück nr 50, 1899: rachunek majątku kolonizacyjnego Groß-Jenznik](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451) · DE  
-   S. 1949–1951 (obrazy 451–453). Kupno 9 XI 1888, 193,1207 ha, koszt 82 244,68 marki, cztery miejsca osadników, nadwyżka 12 467,56 marki. — Odczyt ze skanu · XII 2026
+   S. 1949–1951 (obrazy 451–453). Kupno 9 XI 1888, 193,1207 ha, koszt 82 244,68 marki, cztery miejsca osadników, nadwyżka 12 467,56 marki. — Odczyt ze skanu · XII 2026
 
 37. [Schematyzm szkolny prowincji Prusy Zachodnie, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
    S. 125, nr 27: jednoklasowa katolicka szkoła półdniowa, 142 uczniów, nauczyciel Martin Hannemann, urodzony w 1849 roku. — Odczyt ze skanu · XII 2026
@@ -882,7 +886,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. XXIX: „Die Dorfschule zu Jenznick”. — Odczyt ze skanu · XII 2026
 
 96. [Thorner Zeitung, 6 IX 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592365/page/n4) · DE  
-   Roggenbach z Wielkich Jęcznik sprzedaje ziemię za 68 000 marek. — Odczyt ze skanu · XII 2026
+   Roggenbach z Wielkich Jęcznik sprzedaje ziemię za 68 000 marek. — Odczyt ze skanu · XII 2026
 
 97. [Thorner Zeitung, 15 XII 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1) · DE  
    Wiadomość z Chojnic z 12 grudnia o stolarzu, który pojechał na zderzakach. — Odczyt ze skanu · XII 2026
