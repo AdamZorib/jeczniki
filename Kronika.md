@@ -210,6 +210,10 @@ W Wielkich Jęcznikach też był większy właściciel ziemski, pan Roggenbach.
 
 W 1912 roku toruńska gazeta pisała o rodzinie z Jęcznik, w której w trzy lata urodziły się trojaczki i dwa razy bliźnięta. Z siedmiorga dzieci żyło pięcioro. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_084_166569)
 
+### Odznaka dla listonosza
+
+Jesienią 1899 roku mieszkał w Jęcznikach Wielkich listonosz na emeryturze, Nowitzki. Dawniej roznosił listy po wsiach koło [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Za tę pracę dostał państwową odznakę. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_231_259475/page/n4)
+
 ### Z biletem na zderzakach
 
 W grudniu 1906 roku stolarz z Wielkich Jęcznik chciał pojechać do Chojnic. Na stację Firchau, dziś Wierzchowo, przyszedł trochę spóźniony. Bilet jeszcze kupił, ale gdy wszedł na peron, pociąg już ruszał. Stolarz wskoczył więc na zderzaki i tak pojechał. [98](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1)
@@ -890,6 +894,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 101. [„Der Gesellige”, Grudziądz, nr 165, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221/page/n4) · DE  
    Wiadomość z powiatu człuchowskiego z 14 lipca: konferencja nauczycieli w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+102. [„Der Gesellige”, Grudziądz, nr 231, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_231_259475/page/n4) · DE  
+   Odznaczenie listonosza Nowitzkiego, wrzesień 1899 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
