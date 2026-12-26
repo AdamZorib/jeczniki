@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Jezioro zamiast pola
 
-Jęczniki Wielkie i Jęczniki Małe leżą na wschód od [Człuchowa](https://adamzorib.github.io/czluchow/), po dwóch stronach jednego jeziora. Na południowym brzegu była wieś, po niemiecku Groß Jenznick. Na północnym dwór szlachecki, Klein Jenznick. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [10](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=270)
+Jęczniki Wielkie i Jęczniki Małe leżą na wschód od Człuchowa, po dwóch stronach jednego jeziora. Na południowym brzegu była wieś, po niemiecku Groß Jenznick. Na północnym dwór szlachecki, Klein Jenznick. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [10](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=270)
 
 ### Przed sołtysem
 
@@ -328,6 +328,10 @@ W maju 1934 roku paliła się Moszczenica pod Chojnicami, już w Polsce. Wiat
 
 We wrześniu 1947 roku w Jęcznikach Wielkich mieszkały 44 rodziny polskie i sześć ukraińskich, wysiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [53](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Uszkodzony kościół rozebrano w 1955 roku. Do najbliższego trzeba było chodzić na Wierzchowo Dworzec. [2](http://archiwum.ugczluchow.pl/rys-historyczny-jeczniki.html) W 2009 roku proboszcz przyznał, że trzy i pół kilometra z Jęcznik Małych „to niemały kawałek drogi”. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
 
+### Siedziba gromady
+
+Jesienią 1954 roku Jęczniki Wielkie zostały siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada). Należały do niej też [Wierzchowo](https://adamzorib.github.io/wierzchowo/) i [Ględowo](https://adamzorib.github.io/gledowo/). [112](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) We wrześniu 1971 roku uchwalono, że gromada zostanie przyłączona do gromady [Człuchów](https://adamzorib.github.io/czluchow/). [113](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+
 ### Sto dwadzieścia drzewek
 
 W kwietniu 1967 roku gazeta opisała kłopoty rolnika z Jęcznik Wielkich. Miał nowy sad: 120 drzew i 100 krzewów ze spółdzielni ogrodniczej. Ekipa tej samej spółdzielni przyjechała zrobić oprysk i spaliła wszystko. Dostał 107 nowych drzewek. Razem z rachunkiem. Spółdzielnia ustąpiła, kiedy zajęła się tym gazeta. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66421)
@@ -339,6 +343,8 @@ W maju 1967 roku gazeta policzyła wino. Sklep w Jęcznikach sprzedawał od 5
 ### Osiemnaste urodziny
 
 1 czerwca 1969 roku były wybory. Pewna mieszkanka Jęcznik stała się pełnoletnia akurat tego dnia. Dostała kwiaty i album o Ziemi Koszalińskiej. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69875)
+
+Na 19 października 1969 roku zapowiadano w Jęcznikach powiatowe zawody i zlot młodzieży, która uczyła się rolnictwa. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70086) We wsi były trzy takie zespoły. To, co wyrosło na ich poletkach, miało trafić na wystawę. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70036) Jak wypadły zawody, nie wiemy.
 
 ### Dyrektor Bielawski
 
@@ -355,6 +361,24 @@ Ludzie wypominali też ogrzewanie. W mieszkaniach chcieli je zrobić sami, a d
 ### Interrol i Zryw
 
 W 2002 roku mała wieś miała dwie drużyny piłkarskie w jednej lidze: Interrol i Zryw. W tabeli sąsiadowały ze sobą. Dzielił je jeden punkt. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
+
+### Dwanaście złotych za metr
+
+W maju 2005 roku do gminy przyszło pismo z Jęcznik. Mieszkańcy chcieli kanalizacji i tańszego wywozu ścieków. Podpisów było ponad sześćdziesiąt. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81784)
+
+W grudniu kanalizację miały już Jęczniki Małe. Gmina miała ją w planach już w maju. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81784) Budowa trwała niecałe dwa miesiące. Zapłaciła za nią państwowa Agencja Nieruchomości Rolnych. Za metr sześcienny ścieków płacono przedtem około 12 złotych, a teraz 3,20. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81969)
+
+### Dzwonnica z kłosów
+
+W 2002 roku mieszkańcy Jęcznik zrobili partnera dla [dożynkowej baby z Dębnicy](https://adamzorib.github.io/debnica/#jubileusz). [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Rok później w Jęcznikach było Święto Pieczonego Ziemniaka. Przyjechały gospodynie prawie ze wszystkich wsi gminy. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74587)
+
+We wrześniu 2006 roku na dożynkach gminy w Ględowie oceniano wieńce. Pierwsze miejsce dostały Jęczniki za dzwonnicę z kłosów. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
+
+### Komin
+
+W kwietniu 2007 roku w nocy przechylił się w Jęcznikach stary komin. Była to metalowa rura, długa na trzydzieści metrów. Od lat nie dymiła. Pięć osób, które mieszkały obok, noc spędziło u krewnych. Strażacy odcięli linię elektryczną i rano zdjęli komin. Musieli tylko pożyczyć liny. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049)
+
+W tym samym roku Jęczniki Wielkie dostały boisko. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
 
 ### Trzy łabędzie
 
@@ -464,6 +488,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 1947** — 44 rodziny polskie i sześć ukraińskich. [53](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
+**5 X 1954** — Uchwała o gromadzie z siedzibą w Jęcznikach Wielkich. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
 **1955** — Rozbiórka kościoła. [2](http://archiwum.ugczluchow.pl/rys-historyczny-jeczniki.html)
 
 **IV 1967** — Gazeta pisze o sadzie spalonym opryskiem. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66421)
@@ -477,6 +503,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 II 1989** — Strajk w Zakładzie Rolnym. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
 **2002** — Dwie drużyny w jednej lidze. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
+
+**XII 2005** — Jęczniki Małe mają kanalizację. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81969)
+
+**IX 2006** — Dzwonnica z kłosów wygrywa konkurs wieńców. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
+
+**IV 2007** — Strażacy zdejmują przechylony komin. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049)
 
 **I 2009** — Trzy martwe łabędzie na jeziorze. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82322)
 
@@ -990,6 +1022,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [Bruno Giersche, Die Jahreswende im Volksleben der Grenzmark Posen-Westpreußen, „Ostland-Kultur”, dodatek do „Ostland” nr 2, 8 I 1932](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6) · DE  
    Zwyczaje sylwestrowe z Nieżywięcia, Jęcznik, Rychnów i Kiełpina: ziarno dla myszy i chleb dla bydła. „Ostland” wydawał Deutscher Ostbund, związek, który chciał odzyskać ziemie oddane Polsce. — Odczyt ze skanu · XII 2026
+
+112. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1954, nr 17, 27 XI 1954](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) · PL  
+   Uchwała z 5 X 1954. Gromada Jęczniki Wielkie z siedzibą rady w Jęcznikach Wielkich: Jęczniki Wielkie, Wierzchowo i Ględowo. — Tekst rozpoznany maszynowo · XII 2026
+
+113. [S. Żurawski, Podziały administracyjne Ziemi Człuchowskiej w latach 1945–1976, Słupskie Studia Historyczne 2, 1993](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) · PL  
+   S. 159–160: gromada Jęczniki Wielkie w 1954 roku i jej przyłączenie do gromady Człuchów uchwałą z 29 IX 1971. — Tekst rozpoznany maszynowo · XII 2026
+
+114. [Głos Koszaliński / Głos Słupski, 25 IX 1969, nr 254](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70036) · PL  
+   S. 5: zapowiedź eliminacji powiatowych i zlotu młodych rolników w Jęcznikach, trzy zespoły we wsi. — Tekst rozpoznany maszynowo · XII 2026
+
+115. [Głos Koszaliński / Głos Słupski, 10 X 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70086) · PL  
+   S. 3: eliminacje powiatowe w Jęcznikach wyznaczone na 19 października. — Tekst rozpoznany maszynowo · XII 2026
+
+116. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 IX 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) · PL  
+   S. 2 i 11: dożynkowa baba z Dębnicy i jej partner, którego zrobili mieszkańcy Jęcznik. — Tekst rozpoznany maszynowo · XII 2026
+
+117. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 17 X 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74587) · PL  
+   S. 6: Święto Pieczonego Ziemniaka przy świetlicy w Jęcznikach. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 V 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81784) · PL  
+   S. 3: pismo mieszkańców Jęcznik o kanalizację, ponad 60 podpisów. S. 7: plan kanalizacji Jęcznik Małych na 2005 rok. — Tekst rozpoznany maszynowo · XII 2026
+
+119. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 XII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81969) · PL  
+   S. 3: „Mają kanalizację”, Jęczniki Małe, blisko 300 osób, ceny przed zmianą i po niej. — Tekst rozpoznany maszynowo · XII 2026
+
+120. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633) · PL  
+   S. 4: dożynki gminne w Ględowie, konkurs na najpiękniejszy wieniec. — Tekst rozpoznany maszynowo · XII 2026
+
+121. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 IV 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) · PL  
+   S. 3: przechylony komin w Jęcznikach. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) · PL  
+   S. 18: inwestycje gminy w 2007 roku, boisko w Jęcznikach Wielkich, 60 tys. zł. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
