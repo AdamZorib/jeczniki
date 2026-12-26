@@ -136,7 +136,7 @@ Po polsku: codzienna poczta z czterema miejscami. Jenznik to dawna nazwa Jęczn
 
 ### Sołectwo pod młotkiem
 
-Dawny majątek sołtysów, tak zwane wolne sołectwo, trafił na sprzedaż dwa razy w dwa lata. W 1867 roku sąd wystawił na licytację majątek Ottona i Idy Hansenów. Wyceniono go na 28 588 talarów. [15](https://www.digitale-sammlungen.de/de/view/bsb10486499?page=1212) W 1869 roku licytowano go znowu, tym razem u kupca Baera Jacobiego i jego żony Berthy. Wycena spadła do 15 544 talarów. [16](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=445)
+Dawny majątek sołtysów, tak zwane wolne sołectwo, trafił na sprzedaż dwa razy w dwa lata. W 1867 roku sąd wystawił na licytację majątek Ottona i Idy Hansenów. Wyceniono go na 28 588 talarów. [15](https://www.digitale-sammlungen.de/de/view/bsb10486499?page=1212) W 1869 roku licytowano go znowu, tym razem u kupca Baera Jacobiego i jego żony Berthy. Wycena spadła do 15 544 talarów. [16](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=445) Licytację wyznaczono na 6 września. Trzy dni później miał pójść pod młotek także młyn w [Wierzchowie](https://adamzorib.github.io/wierzchowo/#mlyn1853). Należał do kupca Baera Jacoby’ego i jego żony Berthy, najpewniej tych samych ludzi. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWAMBNFPQ4CWLOXL4BS4J3UVVGJ6ZOTF?issuepage=13)
 
 ### Rachunek za odejście
 
@@ -208,6 +208,10 @@ W 1888 roku we wsi szerzyła się jaglica, zakaźna choroba oczu. W całej ws
 
 17 kwietnia 1894 roku Hannemann pokazał innym nauczycielom, jak uczyć o sadzie. Zebrali się najpewniej w szkole w [Ględowie](https://adamzorib.github.io/gledowo/). Uczył tamtejszych chłopców czterech sposobów szczepienia drzew owocowych. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4) W lipcu 1898 roku podobną lekcję dał w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/), na konferencji nauczycieli z powiatu. Mówił o tym, jak z pestki wyhodować drzewko, jak o nie dbać i jak je zaszczepić. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221/page/n4) W 1887 roku uczył sam, a szkoła była katolicka. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) W wykazie z listopada 1900 roku wieś ma już dwie posady, a przy nazwie stoją oba wyznania. [103](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
+### Nawóz na spółkę
+
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. Wielkie Jęczniki połączono z [Ględowem](https://adamzorib.github.io/gledowo/), [Dębnicą](https://adamzorib.github.io/debnica/) i [Wierzchowem](https://adamzorib.github.io/wierzchowo/#zwiazki1889). Przewodniczył H. Semrau, a zastępował go H. Riemer z Dębnicy. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 ### Jedyny Polak
 
 Piekarski był ostatnim polskim gospodarzem we wsi. [34](https://polona.pl/preview/2098efd9-dd0f-4762-afec-50de5bf08bec) 9 listopada 1888 roku jego 193 hektary kupiła Komisja Kolonizacyjna. Był to urząd, który wykupywał polską ziemię dla niemieckich osadników. [36](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451)
@@ -236,6 +240,20 @@ Pod koniec czerwca 1896 roku gospodarz R. z Wielkich Jęcznik kazał obsadzić
 
 Po polsku: nie zastał ani jednej rośliny. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_170_257733/page/n4)
 
+### Kartka na Nowy Rok
+
+W sierpniu 1899 roku gazeta podała, że posadę w Jęcznikach dostanie nauczyciel Draeger. Wcześniej uczył w Papowie Toruńskim i został zwolniony. Powodem była gorsząca kartka, którą wysłał na Nowy Rok. Gazeta dodała, że czytelnicy pewnie jeszcze to pamiętają. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_194_259439/page/n4)
+
+![„Anstößige Neujahrskarte”](assets/u_kartka1899.webp)
+
+Po polsku: gorsząca kartka noworoczna. Wiadomość o nowej posadzie nauczyciela. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_194_259439/page/n4)
+
+Co było na kartce i kto ją dostał, nie wiemy. W styczniu 1896 roku nowym chórem w Papowie kierował nauczyciel Draeger, najpewniej ten sam. [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_014_257389/page/n2)
+
+### Odznaka dla listonosza
+
+Jesienią 1899 roku mieszkał w Jęcznikach Wielkich listonosz na emeryturze, Nowitzki. Dawniej roznosił listy po wsiach koło [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Za tę pracę dostał państwową odznakę. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_231_259475/page/n4)
+
 ### Zima u Rudnicka
 
 Na początku XX wieku zakład fotograficzny z Sopotu wydał pocztówkę z Jęcznik. Śnieg na dachu, drzewa w szronie. Na schodach gospody Alberta Rudnicka stanęła kobieta, przy niej troje dzieci, a z tyłu mężczyzna w czapce. [46](https://commons.wikimedia.org/wiki/File:Gro%C3%9F_Jenznick,_Westpreu%C3%9Fen_-_Gasthof_(Zeno_Ansichtskarten).jpg) To jedyne stare zdjęcie wsi, które znaleźliśmy.
@@ -251,20 +269,6 @@ Dwór w Małych Jęcznikach należał do Boninów. Otto Bonin urodził się 5 w
 W Wielkich Jęcznikach też był większy właściciel ziemski, pan Roggenbach. W 1906 roku sprzedał swoją posiadłość za 68 000 marek. Kupił ją pan Stanke z okolic Malborka. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592365/page/n4)
 
 W 1914 roku każda część wsi miała telefon z innej centrali. Heymanna i Musloffa z Wielkich Jęcznik łączyło Wierzchowo. O. Bonina z Małych Jęcznik łączył Człuchów. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n109) Otto Bonin nie żył już od pięciu lat. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) To więc inny Bonin albo stary wpis.
-
-### Kartka na Nowy Rok
-
-W sierpniu 1899 roku gazeta podała, że posadę w Jęcznikach dostanie nauczyciel Draeger. Wcześniej uczył w Papowie Toruńskim i został zwolniony. Powodem była gorsząca kartka, którą wysłał na Nowy Rok. Gazeta dodała, że czytelnicy pewnie jeszcze to pamiętają. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_194_259439/page/n4)
-
-![„Anstößige Neujahrskarte”](assets/u_kartka1899.webp)
-
-Po polsku: gorsząca kartka noworoczna. Wiadomość o nowej posadzie nauczyciela. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_194_259439/page/n4)
-
-Co było na kartce i kto ją dostał, nie wiemy. W styczniu 1896 roku nowym chórem w Papowie kierował nauczyciel Draeger, najpewniej ten sam. [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_014_257389/page/n2)
-
-### Odznaka dla listonosza
-
-Jesienią 1899 roku mieszkał w Jęcznikach Wielkich listonosz na emeryturze, Nowitzki. Dawniej roznosił listy po wsiach koło [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Za tę pracę dostał państwową odznakę. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_231_259475/page/n4)
 
 ### Z biletem na zderzakach
 
@@ -311,6 +315,8 @@ Monachijska gazeta z 26 czerwca 1919 roku. W ostatnim wierszu: granica przeci
 Gospodarze z Wielkich Jęcznik należeli do spółdzielni mleczarskiej „Jacobsdorf”. Tak nazywało się po niemiecku Zamarte. W styczniu 1905 roku wpisano do zarządu Hermanna Bordta. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QCSVVPG7BOD2WOA4HBS4HHEKZA3VTFOZ?issuepage=25) Zmarł w lipcu następnego roku. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJSD6L37ZKR5KCWHLICN5IDCHZM6SFZM?issuepage=4) Zastąpił go Louis Bordt, [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QAURXLE2UPSHP5CVWLL4BKYORUMKR2Z2?issuepage=19) najpewniej ten sam, który po szkole chciał gospodarować.
 
 Po 1920 roku Zamarte było w Polsce, a Jęczniki w Niemczech. W grudniu 1921 roku sąd w Człuchowie wpisał do rejestru mleczarnię „Dworzec Firchau (dawniej Jakobsdorf)” z siedzibą w Wielkich Jęcznikach. Firchau to [Wierzchowo](https://adamzorib.github.io/wierzchowo/). W zarządzie był Marcell Musolf ze wsi. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FUPJHH7WUQCBVUYXEMCIOKLET3CEGI23?issuepage=32) Najpewniej spółdzielnia przeniosła się tu przez nową granicę. Rozwiązano ją w kwietniu 1941 roku. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UPUPLUWAWT2RF6MWGT4A7CMBIHCIG4SA?issuepage=8)
+
+Kierownik mleczarni nazywał się Viktor Gorny. Razem z gospodarzem Johannem Konitzerem z Wielkich Jęcznik i właścicielem młyna koło [Wierzchowa](https://adamzorib.github.io/wierzchowo/#bruchmuhle1913) zamykał w 1924 roku inną spółkę, przy dworcu Firchau. Rozwiązano ją 22 września 1923 roku. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUUYSRD5KZ3OGACINUCXOXZ4T6S3U7K6?issuepage=20) Czym się zajmowała, nie wiemy.
 
 ### Spółdzielnia na prąd
 
@@ -473,6 +479,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 III 1861** — Ma ruszyć codzienna poczta z Człuchowa do Kamienia, z przystankiem w Jęcznikach. [105](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=95)
 
 **18 XI 1867** — Termin pierwszej licytacji wolnego sołectwa. [15](https://www.digitale-sammlungen.de/de/view/bsb10486499?page=1212)
+
+**6 IX 1869** — Termin drugiej licytacji sołectwa, teraz u Jacobich. [16](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=445)
 
 **1869** — Ewangelicy przechodzą do parafii w Człuchowie. [17](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=195)
 
@@ -1154,6 +1162,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 139. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2003, nr 37 (254)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
    S. 6: konkurs na wieniec na dożynkach gminy Człuchów, koń ze słomy z Jęcznik. — Tekst rozpoznany maszynowo · XII 2026
+
+140. [Königlich Preußischer Staats-Anzeiger, 3 IV 1869](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWAMBNFPQ4CWLOXL4BS4J3UVVGJ6ZOTF?issuepage=13) · DE  
+   S. 13: licytacja młyna w Wierzchowie, własności małżeństwa Jacoby. — Tekst rozpoznany maszynowo · XII 2026
+
+141. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników, w pierwszym Wielkie Jęczniki. — Odczyt ze skanu · XII 2026
+
+142. [Deutscher Reichsanzeiger, 16 IV 1924](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUUYSRD5KZ3OGACINUCXOXZ4T6S3U7K6?issuepage=20) · DE  
+   S. 20: spółka przy dworcu Firchau rozwiązana 22 IX 1923, kto ją zamyka. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
