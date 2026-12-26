@@ -404,7 +404,7 @@ W grudniu kanalizację miały już Jęczniki Małe. Gmina miała ją w planach
 
 ### Dzwonnica z kłosów
 
-W 2002 roku mieszkańcy Jęcznik zrobili partnera dla [dożynkowej baby z Dębnicy](https://adamzorib.github.io/debnica/#jubileusz). [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Rok później w Jęcznikach było Święto Pieczonego Ziemniaka. Przyjechały gospodynie prawie ze wszystkich wsi gminy. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74587)
+W 2002 roku mieszkańcy Jęcznik zrobili partnera dla [dożynkowej baby z Dębnicy](https://adamzorib.github.io/debnica/#jubileusz). [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Rok później w Jęcznikach było Święto Pieczonego Ziemniaka. Przyjechały gospodynie prawie ze wszystkich wsi gminy. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74587) Na dożynki gminy w 2003 roku mieszkańcy zrobili konia ze słomy i kłosów. Można było na nim usiąść. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
 
 We wrześniu 2006 roku na dożynkach gminy w Ględowie oceniano wieńce. Pierwsze miejsce dostały Jęczniki za dzwonnicę z kłosów. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
 
@@ -1151,6 +1151,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 138. [„Der Gesellige”, Grudziądz, nr 247, 22 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) · DE  
    Posiedzenie powiatowego towarzystwa rolniczego: maszyny do czyszczenia zboża, wagi do bydła, stacje knurów. Dnia posiedzenia gazeta nie podaje — Odczyt ze skanu · XII 2026
+
+139. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2003, nr 37 (254)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
+   S. 6: konkurs na wieniec na dożynkach gminy Człuchów, koń ze słomy z Jęcznik. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
