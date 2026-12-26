@@ -224,6 +224,8 @@ Ile zapłacono Piekarskiemu? W styczniu 1889 roku „Gazeta Toruńska” poda�
 
 ### Dokąd płynie gnojówka
 
+Powiatowe towarzystwo rolnicze kupowało dla gospodarzy maszyny i zwierzęta hodowlane. Jesienią 1890 roku postanowiło urządzić w Wielkich Jęcznikach stację knurów. [138](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) Do takiej stacji gospodarze mogli przyprowadzać maciory.
+
 Latem 1895 roku komisja oceniała gospodarstwa w powiecie. Zgłosił się także Joh. Theiß z Wielkich Jęcznik. Nagrody nie zdobył, ale miał dostać od dwudziestu do trzydziestu marek na porządną gnojownię, z brukiem i dołem. Taką miał wtedy tylko jeden z ocenianych gospodarzy. U innych gnojówka płynęła, „gdzie akurat znalazła ujście”. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 ### Ani jednej sadzonki
@@ -493,6 +495,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1889** — „Gazeta Toruńska” podaje cenę: 80 000 marek. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EIRFKV2EIMPV7OORPFNG6I7BGJGM5G5W?issuepage=5)
 
 **20 III 1889** — Poseł Stablewski mówi o nim w Berlinie. [35](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
+
+**jesień 1890** — Towarzystwo rolnicze planuje w Wielkich Jęcznikach stację knurów. [138](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4)
 
 **12 IX 1893** — Umiera August Semrau. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
 
@@ -1144,6 +1148,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 137. [Willy Rahmel, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Willy_Rahmel) · DE  
    Życie prokuratora z Wielkich Jęcznik. — Opracowanie wtórne · odczyt XII 2026
+
+138. [„Der Gesellige”, Grudziądz, nr 247, 22 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) · DE  
+   Posiedzenie powiatowego towarzystwa rolniczego: maszyny do czyszczenia zboża, wagi do bydła, stacje knurów. Dnia posiedzenia gazeta nie podaje — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
