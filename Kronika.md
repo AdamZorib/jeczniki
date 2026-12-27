@@ -32,7 +32,7 @@ Komtur poprosił też następców, żeby nowej nadwyżki nie kazali wsi kupować
 
 ### Kościół, karczma i dwaj panowie
 
-W 1570 roku Jęczniki Wielkie miały kościół i 67 łanów. Dwanaście z nich dopiero co ktoś zajął, siedem stało pustych. Była karczma, jeden rzemieślnik i młyn z jednym kołem. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) Po drugiej stronie jeziora siedzieli dwaj szlachcice, Matthaeus Warleman i Petrus Kolaw. Podzielili Małe Jęczniki dokładnie na pół, po trzy i pół łanu. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up)
+W 1570 roku Jęczniki Wielkie miały kościół i 67 łanów. Dwanaście z nich dopiero co ktoś zajął, siedem stało pustych. Była karczma, jeden rzemieślnik i młyn z jednym kołem. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) W tym samym roku starosta oddał tutejszy kościół luterańskiemu kaznodziei z Człuchowa. Później kazania głosił tu Joachim Manzeke. Pisze o tym [kronika Brzeźna](https://adamzorib.github.io/brzezno/#reformacja). Po drugiej stronie jeziora siedzieli dwaj szlachcice, Matthaeus Warleman i Petrus Kolaw. Podzielili Małe Jęczniki dokładnie na pół, po trzy i pół łanu. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up)
 
 ![Wieś, w której jest kościół](assets/rejestr1570.webp)
 
@@ -42,7 +42,7 @@ Zboża nie wolno było mleć, gdzie się chciało. W 1598 roku starosta wyznac
 
 ### Zły duch Margaretha i proces Lewego
 
-W 1623 roku parobek Lorenz Lewe rozpowiadał w Chojnicach, że żona miejskiego sługi rzuciła czar na dzierżawcę folwarku. Wzięto go na tortury. Od razu wszystko odwołał: nagadał na nią „z nienawiści i zazdrości”. Tortury trwały dalej. [5](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=126)
+W 1623 roku parobek Lorenz Lewe rozpowiadał w Chojnicach, że Barbara Blingkrähe, żona miejskiego sługi, rzuciła czar na dzierżawcę folwarku. Wzięto go na tortury. Od razu wszystko odwołał: nagadał na nią „z nienawiści i zazdrości”. Tortury trwały dalej. [5](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=126)
 
 Wtedy opowiedział, że około dwudziestu lat wcześniej mieszkał w Jęcznikach i padało mu bydło. Przyszła polska żebraczka i nocowała u niego około ośmiu dni. Sprzedała mu złego ducha imieniem Margaretha. Za polski grosz. Duch miał mieszkać na strychu i hałasować, i nie wolno było go drażnić. [5](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=126)
 
@@ -360,7 +360,7 @@ W maju 1934 roku paliła się Moszczenica pod Chojnicami, już w Polsce. Wiat
 
 Willi Rahmel urodził się w Wielkich Jęcznikach 28 grudnia 1882 roku. Przy maturze zapisał, że chce studiować medycynę. [80](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19) Został jednak prawnikiem. Po pierwszej wojnie pracował w prokuraturze w Pile, potem w Kwidzynie, Głogowie, Görlitz i Magdeburgu. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GOGE5WQZPJZDO3PHW4GHLN7L2MQT2Q2N?issuepage=5) W maju 1933 roku wstąpił do partii nazistowskiej. [137](https://de.wikipedia.org/wiki/Willy_Rahmel)
 
-W 1942 roku został prokuratorem generalnym w Brunszwiku, a w listopadzie 1943 roku w Kolonii. Był tam szefem prokuratorów całego okręgu. Na urząd wprowadzał go sekretarz stanu Rothenberger. Żądał od prokuratorów „bezwzględnej surowości” wobec ludzi, których władza nazywała aspołecznymi. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BFD6IF3Y63QBDGNHTVO2R6KPAKK7V4DR?issuepage=2) Sądy specjalne III Rzeszy służyły terrorowi. Skazywały na śmierć, długie więzienie albo obóz, najczęściej za drobne czyny. Od wyroku nie było odwołania. [136](https://de.wikipedia.org/wiki/Sondergericht) Rahmel przy nich działał. Siedmiu francuskim oficerom sam oznajmił wyrok śmierci. [137](https://de.wikipedia.org/wiki/Willy_Rahmel)
+W 1942 roku został prokuratorem generalnym w Brunszwiku, a w listopadzie 1943 roku w Kolonii. Był tam szefem prokuratorów całego okręgu. Na urząd wprowadzał go sekretarz stanu Rothenberger. Najpewniej to on żądał od prokuratorów „bezwzględnej surowości” wobec ludzi, których władza nazywała aspołecznymi. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BFD6IF3Y63QBDGNHTVO2R6KPAKK7V4DR?issuepage=2) Sądy specjalne III Rzeszy służyły terrorowi. Skazywały na śmierć, długie więzienie albo obóz, najczęściej za drobne czyny. Od wyroku nie było odwołania. [136](https://de.wikipedia.org/wiki/Sondergericht) Rahmel przy nich działał. Siedmiu francuskim oficerom sam oznajmił wyrok śmierci. [137](https://de.wikipedia.org/wiki/Willy_Rahmel)
 
 Był też komisarzem do spraw prokuratury w Luksemburgu, który Niemcy okupowali. Po wojnie alianci go aresztowali. [137](https://de.wikipedia.org/wiki/Willy_Rahmel) W Luksemburgu stanął przed sądem z innymi niemieckimi sędziami i prokuratorami. W czerwcu 1949 roku siedmiu skazano, a sześciu uniewinniono. Rahmel był wśród uniewinnionych. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D2W6YDIQ4K3K2ED23XYMBY3MEE5SF43F?issuepage=2) Zmarł w 1971 roku. [137](https://de.wikipedia.org/wiki/Willy_Rahmel)
 
@@ -416,7 +416,7 @@ W Jęcznikach Małych działało [PGR](https://adamzorib.github.io/czarne/slown
 
 9 lutego 1989 roku o siódmej rano obok bramy Zakładu Rolnego zawisł napis „strajk” i biało-czerwone flagi. Część załogi założyła czerwone opaski. Siedmioosobowy komitet chciał 60 tysięcy złotych miesięcznie i samodzielności zakładu. Jeden z jego członków powiedział gazecie, że niewielu zarabia około 30 tysięcy, a część ludzi pracujących przy zwierzętach nie może dostać więcej niż 20 tysięcy. Zwierzęta karmiono normalnie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
-Ludzie wypominali też ogrzewanie. W mieszkaniach chcieli je zrobić sami, a dostał je tylko biurowiec. Pogotowie strajkowe ogłosiły zakłady w Kiełpinie, Nieżywięciu, Wierzchowie i Człuchowie. Porozumienie podpisano jeszcze tego samego dnia. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
+Ludzie wypominali też ogrzewanie. W mieszkaniach chcieli je zrobić sami, a dostał je tylko biurowiec. Pogotowie strajkowe ogłosiły zakłady w Kiełpinie, [Nieżywięciu](https://adamzorib.github.io/niezywiec/#strajk1989), Wierzchowie i Człuchowie. Porozumienie podpisano jeszcze tego samego dnia. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
 ### Interrol i Zryw
 
@@ -660,7 +660,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Gdzie szukać śladów rodziny?
 
-Nazwę zapisywano na wiele sposobów: Gynczknik, Jącznick, Gentznick, Jonczonka, Jentznick, Jensnik, Jenznick, a po polsku Jączniki i Jęczonki. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) [4](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [9](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [25](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c) Szukaj zestawu *Groß Jenznick, Kreis Schlochau*, ale dla dworu *Klein Jenznick, Kreis Konitz*.
+Nazwę zapisywano na wiele sposobów: Gynczknik, Jącznick, Gentznick, Jonczonka, Jentznick, Jensnik, Jenznick, a po polsku Jączniki i Jęczonki. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) [4](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [9](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [25](https://polona.pl/preview/12e99825-a88a-4a3a-b9b8-1a1a9f47462c) Szukaj zestawu *Groß Jenznick, Kreis Schlochau*, ale dla dworu do 1919 roku *Klein Jenznick, Kreis Konitz*.
 
 Od 1874 roku urząd stanu cywilnego był w Jęcznikach Wielkich, także dla Dębnicy. [23](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403) W 1910 roku ewangelicy należeli do Człuchowa, a katolicy do Debrzna. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) Ewangelików sprzed 1869 roku szukaj w Chojnicach. [17](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=195) Dwór w Małych Jęcznikach miał urząd stanu cywilnego w Jakobsdorf, a katolicy stamtąd należeli do Człuchowa. [30](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=170) [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n46/mode/1up)
 
