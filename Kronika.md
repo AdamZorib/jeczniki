@@ -414,7 +414,7 @@ W Jęcznikach Małych działało [PGR](https://adamzorib.github.io/czarne/slown
 
 ### Strajk w Zakładzie Rolnym
 
-9 lutego 1989 roku o siódmej rano obok bramy Zakładu Rolnego zawisł napis „strajk” i biało-czerwone flagi. Część załogi założyła czerwone opaski. Siedmioosobowy komitet chciał 60 tysięcy złotych miesięcznie i samodzielności zakładu. Zwierzęta karmiono normalnie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
+9 lutego 1989 roku o siódmej rano obok bramy Zakładu Rolnego zawisł napis „strajk” i biało-czerwone flagi. Część załogi założyła czerwone opaski. Siedmioosobowy komitet chciał 60 tysięcy złotych miesięcznie i samodzielności zakładu. Jeden z jego członków powiedział gazecie, że niewielu zarabia około 30 tysięcy, a część ludzi pracujących przy zwierzętach nie może dostać więcej niż 20 tysięcy. Zwierzęta karmiono normalnie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
 Ludzie wypominali też ogrzewanie. W mieszkaniach chcieli je zrobić sami, a dostał je tylko biurowiec. Pogotowie strajkowe ogłosiły zakłady w Kiełpinie, Nieżywięciu, Wierzchowie i Człuchowie. Porozumienie podpisano jeszcze tego samego dnia. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
