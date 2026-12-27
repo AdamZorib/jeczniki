@@ -138,7 +138,7 @@ Po polsku: codzienna poczta z czterema miejscami. Jenznik to dawna nazwa Jęczn
 
 ### Sołectwo pod młotkiem
 
-Dawny majątek sołtysów, tak zwane wolne sołectwo, trafił na sprzedaż dwa razy w dwa lata. W 1867 roku sąd wystawił na licytację majątek Ottona i Idy Hansenów. Wyceniono go na 28 588 talarów. [15](https://www.digitale-sammlungen.de/de/view/bsb10486499?page=1212) W 1869 roku licytowano go znowu, tym razem u kupca Baera Jacobiego i jego żony Berthy. Wycena spadła do 15 544 talarów. [16](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=445) Licytację wyznaczono na 6 września. Trzy dni później miał pójść pod młotek także młyn w [Wierzchowie](https://adamzorib.github.io/wierzchowo/#mlyn1853). Należał do kupca Baera Jacoby’ego i jego żony Berthy, najpewniej tych samych ludzi. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWAMBNFPQ4CWLOXL4BS4J3UVVGJ6ZOTF?issuepage=13)
+Dawny majątek sołtysów, tak zwane wolne sołectwo, trafił na sprzedaż dwa razy w dwa lata. W 1867 roku sąd wystawił na licytację majątek Ottona i Idy Hansenów. Wyceniono go na 28 588 talarów. [15](https://www.digitale-sammlungen.de/de/view/bsb10486499?page=1212) W 1869 roku licytowano go znowu, tym razem u kupca Baera Jacobiego i jego żony Berthy. Wycena spadła do 15 544 talarów. [16](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=445) Licytację wyznaczono na 6 września. Trzy dni później miał pójść pod młotek także młyn w [Wierzchowie](https://adamzorib.github.io/wierzchowo/#mlyn1853). Należał do kupca Baera Jacoby’ego i jego żony Berthy, najpewniej tych samych ludzi. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWAMBNFPQ4CWLOXL4BS4J3UVVGJ6ZOTF?issuepage=13) Dziewięć miesięcy przed tymi licytacjami sąd w Człuchowie ogłosił upadłość kupca Baera Jacobiego. Pisze o tym [kronika Człuchowa](https://adamzorib.github.io/czluchow/#bankruci1869).
 
 ### Ewangelicy zmieniają parafię
 
@@ -219,6 +219,8 @@ Piekarski był ostatnim polskim gospodarzem we wsi. [34](https://polona.pl/previ
 ![„Jak pustelnik”](assets/sejm1889.webp)
 
 Słowa posła Stablewskiego w protokole pruskiej izby poselskiej. [35](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
+
+Przez rok Komisja sama prowadziła to gospodarstwo. Potem podzieliła ziemię na siedem działek. Gazeta z Torunia pisała na początku grudnia 1889 roku, że sześć z nich kupili sąsiedzi. Siódma miała 200 mórg, czyli około 50 hektarów. Nikt jej jeszcze nie kupił, więc ją wydzierżawiono. [146](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_285_154606/page/n1)
 
 Osadników przyszło niewielu. Utworzono dla nich cztery gospodarstwa, a resztę ziemi kupili miejscowi, wśród nich Heinrich Rahmel i Johann Semrau. Dziesięć lat później wyliczono nadwyżkę, ale większość pieniędzy osadnicy mieli dopiero spłacić. W rubrykach „szkoła” i „kościół” wpisano: „nic”. Franz Ruhnke też kupił kawałek, ale nie płacił. Państwo odebrało mu ziemię. [36](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451)
 
@@ -529,6 +531,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 XI 1888** — Komisja Kolonizacyjna kupuje ziemię Piekarskiego. [36](https://www.digitale-sammlungen.de/de/view/bsb12023022?page=451)
 
 **20 III 1889** — Poseł Stablewski mówi o nim w Berlinie. [35](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
+
+**XII 1889** — Sześć działek kupili sąsiedzi, siódma czeka na chętnego. [146](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_285_154606/page/n1)
 
 **12 IX 1893** — Umiera August Semrau. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
 
@@ -1200,6 +1204,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 145. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 VIII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641) · PL  
    S. 2: „Jedna wieś, różne drogi...”, spór o drogę w Jęcznikach Małych. — Tekst rozpoznany maszynowo · XII 2026
+
+146. [„Thorner Presse”, Toruń, nr 285, grudzień 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_285_154606/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 2 grudnia: „Zur Ansiedelung”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
