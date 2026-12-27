@@ -12,7 +12,9 @@ Nad jeziorem mieszkali ludzie, zanim powstały obie wsie. W Jęcznikach Wielkic
 
 ### Sołtys Wynand
 
-17 marca 1350 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Ludolf Hake spisał od nowa stary dokument wsi. Pierwszy wystawił jego poprzednik Günther, „niech jego dusza będzie z Bogiem”. Sołtys Wynand dostał wtedy 60 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan), żeby osadzić na nich ludzi. Co dziesiąty łan był jego. Cztery dalsze należały do księdza, który mieszkał na miejscu. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+17 marca 1350 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Ludolf Hake spisał od nowa stary dokument wsi. Pierwszy wystawił dawny komtur Günther, „niech jego dusza będzie z Bogiem”. Sołtys Wynand dostał wtedy 60 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan), żeby osadzić na nich ludzi. Co dziesiąty łan był jego. Cztery dalsze należały do księdza, który mieszkał na miejscu. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-28)
 
 ![„Sześćdziesiąt łanów w Gynczknik”](assets/przywilej1350.webp)
 
@@ -24,9 +26,11 @@ Zgodę na pierwszy dokument dał wielki mistrz Luther z Brunszwiku. [1](https:/
 
 Przed 1350 rokiem wieś zmierzono. Wyszło, że ma o dziewięć łanów i dziesięć mórg więcej, niż płaci. Nadwyżkę sprzedano spadkobiercom Wynanda i mieszkańcom. Sołtys nie mógł jednak wziąć z niej co dziesiątego łanu. Dostał w zamian jezioro „koło Małych Jęcznik” i prawo łowienia dużymi i małymi sieciami. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Był jeden warunek. Nie wolno było naruszyć praw, które na jezioro miał na piśmie Henryk z Jęcznik. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentów sądził, że to pan Małych Jęcznik, sąsiad z drugiego brzegu. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Był jeden warunek. Nie wolno było naruszyć praw do jeziora, które Henryk z Jęcznik zdoła wykazać swoimi pismami. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca dokumentów sądził, że to pan Małych Jęcznik, sąsiad z drugiego brzegu. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Komtur poprosił też następców, żeby nowej nadwyżki nie kazali wsi kupować, tylko brali od niej zwykły czynsz. A gdyby ziemi okazało się za mało, mieli wsi dołożyć. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Zniknęły też trzy dni pracy przy sianie. Zamiast nich chłopi płacili z każdego łanu pół wiardunku, czyli ósmą część grzywny. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ## 1454–1772 · Zły duch i spalony kościół
 
@@ -70,7 +74,7 @@ Kościół spalony w czasie wojny ze Szwedami odbudowano później, ale daty ni
 
 ### Mała wieś, mały dwór
 
-W 1773 roku w Jęcznikach Wielkich mieszkało 138 osób, mniej więcej po połowie luteranów i katolików. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-wielkie-cmentarz.html) W 1821 roku było ich 159, a w dworze po drugiej stronie 24. Małe Jęczniki leżały już w innym powiecie, chojnickim. [10](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=270) Tamtejszy dwór miał własny sąd nad swoimi ludźmi. W 1837 roku prowadził go już sąd królewski w Człuchowie. [93](https://www.digitale-sammlungen.de/de/view/bsb10552756?page=159)
+W 1773 roku w Jęcznikach Wielkich mieszkało 138 osób, mniej więcej po połowie luteranów i katolików. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-wielkie-cmentarz.html) W 1821 roku było ich 159, a w Małych Jęcznikach, wsi szlacheckiej, 24. Małe Jęczniki leżały już w innym powiecie, chojnickim. [10](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=270) Tamtejszy dwór miał własny sąd nad swoimi ludźmi. W 1837 roku prowadził go już sąd królewski w Człuchowie. [93](https://www.digitale-sammlungen.de/de/view/bsb10552756?page=159)
 
 ![Jedno jezioro, dwa podpisy](assets/mapa1800.webp)
 
@@ -150,6 +154,10 @@ Urzędowa zgoda na zmianę parafii. [17](https://www.digitale-sammlungen.de/de/v
 
 ## 1871–1918 · Zakład o żabę
 
+### Stodoła w kawałkach
+
+12 lipca 1870 roku nad Człuchowem i okolicą przeszła burza z gradem i wichurą silną jak huragan. W Małych Jęcznikach wiatr całkiem rozbił stodołę z oborą gospodarza Bonina. Ucierpiało też wiele drzew. W [Dębnicy](https://adamzorib.github.io/debnica/#burza) wicher przesunął całą stodołę. [147](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604587/page/n1)
+
 ### Wyspa na lądzie
 
 W 1871 roku Jęczniki Wielkie miały 464 mieszkańców, a Małe 49. [18](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=494) Mały dwór wciąż należał do powiatu chojnickiego. W 1878 roku sejm w Berlinie sprawdzał wybory i wydrukował pismo landrata. Małe Jęczniki, Mąkowo i Platendienst nazwał on eksklawą, czyli wyspą powiatu chojnickiego wśród ziem człuchowskiego. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981)
@@ -201,6 +209,10 @@ Sejm nie zgodził się na zbieranie danych i oddalił petycję. Na następny ro
 Notatka w gazecie toruńskiej. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_144_139472)
 
 Przyszli widzowie i zabrali się za wódkę. Zwycięzcy zrobiło się niedobrze i poszedł do łóżka. Wtedy wszyscy się przestraszyli i z niepokojem czekali do rana. Rano B. wstał zdrów i poszedł do pracy. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_144_139472)
+
+### Sto owiec w ogniu
+
+W nocy z 21 na 22 marca 1887 roku na wybudowaniu, czyli w gospodarstwie poza wsią, spaliła się owczarnia gospodarza Bonina. Zginęło w niej około stu owiec matek. Spłonęły też zapasy paszy. [148](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81677975/page/n1) Skąd wziął się ogień, gazeta nie napisała. Nie podała też, czy było to koło Wielkich, czy koło Małych Jęcznik. O Boninach z Małych Jęcznik piszemy dalej.
 
 ### 142 dzieci, jeden nauczyciel
 
@@ -514,6 +526,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1869** — Ewangelicy przechodzą do parafii w Człuchowie. [17](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=195)
 
+**12 VII 1870** — Wichura rozbija stodołę z oborą w Małych Jęcznikach. [147](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604587/page/n1)
+
 **1 XII 1871** — Spis: 464 osoby w Wielkich, 49 w Małych. [18](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=494)
 
 **IX 1877** — Trzecia nagroda za felieton Semraua. [88](https://www.digitale-sammlungen.de/de/view/bsb11353194?page=290)
@@ -525,6 +539,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **18 XII 1885** — Sejm prowincji oddala petycję o składce od koni i bydła. [106](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=73)
 
 **20 VI 1886** — Zakład o żywą żabę. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_144_139472)
+
+**21/22 III 1887** — W nocy pali się owczarnia Bonina. Ginie około stu owiec. [148](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81677975/page/n1)
 
 **1887** — Jeden nauczyciel uczy 142 dzieci. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
 
@@ -1208,6 +1224,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 146. [„Thorner Presse”, Toruń, nr 285, grudzień 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_285_154606/page/n1) · DE  
    Wiadomość z powiatu człuchowskiego z 2 grudnia: „Zur Ansiedelung”. — Odczyt ze skanu · XII 2026
 
+147. [„Danziger Zeitung”, nr 6165, 14 VII 1870, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604587/page/n1) · DE  
+   S. 2, list z Człuchowa z 13 lipca: burza w Dębnicy i w Małych Jęcznikach (Kl. Jencznick) — Odczyt ze skanu · XII 2026
+
+148. [„Danziger Zeitung”, nr 16375, 25 III 1887, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81677975/page/n1) · DE  
+   S. 2, wiadomość z Człuchowa z 23 marca: pożar owczarni Bonina „in Abbau Jenznick” — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokument z 1350 roku i spis z 1664 roku znamy z wydań drukowanych, nie z oryginałów. Zeznania z 1623 roku wymuszono torturami. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokument z 1350 roku i spis z 1664 roku znamy z wydań drukowanych, nie z oryginałów. Zeznania z 1623 roku wymuszono torturami. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Jęcznik, w: Ziemia Czarne, https://adamzorib.github.io/jeczniki/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
