@@ -240,6 +240,18 @@ Osadników przyszło niewielu. Utworzono dla nich cztery gospodarstwa, a reszt�
 
 24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. Wielkie Jęczniki połączono z [Ględowem](https://adamzorib.github.io/gledowo/), [Dębnicą](https://adamzorib.github.io/debnica/) i [Wierzchowem](https://adamzorib.github.io/wierzchowo/#zwiazki1889). Przewodniczył H. Semrau, a zastępował go H. Riemer z Dębnicy. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
+### Więzienie przez znaczek za dziesięć fenigów
+
+Martin Goede miał gospodarstwo poza wsią, na polach Wielkich Jęcznik. Zimą, najpewniej na przełomie lat 1888 i 1889, napisał do Fenglera w [Bukowie](https://adamzorib.github.io/bukowo/). Fengler był naczelnikiem okręgu. Goede poprosił go o załatwienie karty łowieckiej, czyli pozwolenia na polowanie. Do listu włożył znaczek za dziesięć fenigów, na odpowiedź. [149](https://archive.org/details/kpbc.umk.pl.KM_01427_1890_244_155248/page/n2)
+
+Przez pół roku odpowiedź nie przyszła. Goede oskarżył Fenglera w prokuraturze w Chojnicach o przywłaszczenie znaczka. Prokuratura sprawdziła to i odpisała mu, że znaczek leży w aktach u landrata w Człuchowie i przyda się jeszcze na list do niego. Goede napisał wtedy wyżej, do nadprokuratury w Kwidzynie. Znów chciał kary dla Fenglera. [149](https://archive.org/details/kpbc.umk.pl.KM_01427_1890_244_155248/page/n2)
+
+Teraz to on stanął przed sądem. W październiku 1890 roku gazeta podała wyrok: dwa miesiące więzienia za zarzut, o którym wiedział, że jest nieprawdziwy. Fengler dostał prawo, żeby po zakończeniu sprawy wydrukować wyrok w gazecie powiatowej na koszt skazanego. [149](https://archive.org/details/kpbc.umk.pl.KM_01427_1890_244_155248/page/n2) Czy Goede poszedł do więzienia, nie wiemy. Może to ten sam gospodarz Göde, który pięć lat wcześniej kupił owce z Fryzji.
+
+![„Einer Postmarke wegen”, czyli przez jeden znaczek](assets/u_marka1890.webp)
+
+Wiadomość z Chojnic z 14 października 1890 roku. „Jagdschein” to karta łowiecka. [149](https://archive.org/details/kpbc.umk.pl.KM_01427_1890_244_155248/page/n2)
+
 ### Stacja knurów i konkurs gospodarstw
 
 Powiatowe towarzystwo rolnicze kupowało dla gospodarzy maszyny i zwierzęta hodowlane. Jesienią 1890 roku postanowiło urządzić w Wielkich Jęcznikach stację knurów. [138](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) Do takiej stacji gospodarze mogli przyprowadzać maciory.
@@ -551,6 +563,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **20 III 1889** — Poseł Stablewski mówi o nim w Berlinie. [35](https://www.digitale-sammlungen.de/de/view/bsb11502392?page=308)
 
 **XII 1889** — Sześć działek kupili sąsiedzi, siódma czeka na chętnego. [146](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_285_154606/page/n1)
+
+**X 1890** — Gazeta podaje wyrok: dwa miesiące więzienia za nieprawdziwy zarzut o znaczek. [149](https://archive.org/details/kpbc.umk.pl.KM_01427_1890_244_155248/page/n2)
 
 **12 IX 1893** — Umiera August Semrau. [11](https://www.digitale-sammlungen.de/de/view/bsb11814216?page=122)
 
@@ -1231,6 +1245,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 148. [„Danziger Zeitung”, nr 16375, 25 III 1887, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81677975/page/n1) · DE  
    S. 2, wiadomość z Człuchowa z 23 marca: pożar owczarni Bonina „in Abbau Jenznick” — Odczyt ze skanu · XII 2026
+
+149. [„Thorner Presse”, nr 244, 1890](https://archive.org/details/kpbc.umk.pl.KM_01427_1890_244_155248/page/n2) · DE  
+   S. 3, wiadomość z Chojnic z 14 października: proces gospodarza Martina Goedego o znaczek za dziesięć fenigów. — Odczyt ze skanu · I 2027
 
 ## O opracowaniu
 
