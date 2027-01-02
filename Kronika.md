@@ -288,7 +288,7 @@ Po drodze zauważyli go dróżnicy. W Chojnicach kolejarze już na niego „cze
 
 ### Dwór Boninów
 
-Dwór w Małych Jęcznikach należał do Boninów. Otto Bonin urodził się 5 września 1879 roku. W 1896 roku zdał egzamin końcowy w progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/). [78](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) Umarł w 1909 roku, miał trzydzieści lat. W 1992 roku jego nagrobek stał jeszcze na małym cmentarzu z ceglanym murem i lipami. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) W 1910 roku w dworskiej wsi mieszkały 53 osoby. Dziewięć mówiło po polsku. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) W Wielkich na 664 osoby po polsku mówiło 49. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
+Dwór w Małych Jęcznikach należał do Boninów. Otto Bonin urodził się we wrześniu 1879 roku. Według szkoły piątego, a według atlasu na nagrobku stoi data 3 września. [78](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) W 1896 roku zdał egzamin końcowy w progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/). [78](https://archive.org/details/kpbc.umk.pl.1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001_243521/page/n10) Umarł w 1909 roku, miał trzydzieści lat. W 1992 roku jego nagrobek stał jeszcze na małym cmentarzu z ceglanym murem i lipami. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) W 1910 roku w dworskiej wsi mieszkały 53 osoby. Dziewięć mówiło po polsku. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) W Wielkich na 664 osoby po polsku mówiło 49. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
 W 1914 roku każda część wsi miała telefon z innej centrali. Heymanna i Musloffa z Wielkich Jęcznik łączyło Wierzchowo. O. Bonina z Małych Jęcznik łączył Człuchów. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n109) Otto Bonin nie żył już od pięciu lat. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-male-cmentarz.html) To więc inny Bonin albo stary wpis.
 
@@ -479,6 +479,8 @@ Gmina miała na remont pieniądze, ale nie mogła ich wydać na cudzą własnoś
 W 2021 roku w Jęcznikach Wielkich mieszkały 304 osoby, w Małych 291. [68](https://www.polskawliczbach.pl/wies_Jeczniki_Wielkie) Kiedyś po północnej stronie był tylko dwór i kilka rodzin. Dziś oba brzegi są prawie równe. W 2010 roku przy srebrnym świerku leżał w kawałkach pomnik z nazwiskami poległych z pierwszej wojny. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82639)
 
 Wykaz zabytków gminy wymienia w Małych Jęcznikach budynki dawnego folwarku i magazyn na zboże. W Wielkich jest dom z końca XIX wieku i cztery cmentarze. [73](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
+Dwa z nich są według atlasu ewangelickie. Na jednym w 1992 roku nie było już nagrobków. Zostały fundamenty kamiennego muru. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/jeczniki-wielkie-cmentarz.html)
 
 ## Kalendarium
 
