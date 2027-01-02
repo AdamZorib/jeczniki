@@ -20,7 +20,7 @@ Nad jeziorem mieszkali ludzie, zanim powstały obie wsie. W Jęcznikach Wielkic
 
 Odnowiony dokument sołtysa Wynanda. Druk z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Zgodę na pierwszy dokument dał wielki mistrz Luther z Brunszwiku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Rządził tylko od 1331 do 1335 roku. [70](https://pl.wikipedia.org/wiki/Luther_z_Brunszwiku) Wieś powstała więc najpewniej w tych latach.
+Zgodę na pierwszy dokument dał wielki mistrz Luther z Brunszwiku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Rządził tylko od 1331 do 1335 roku. [70](https://pl.wikipedia.org/wiki/Luther_von_Braunschweig) Wieś powstała więc najpewniej w tych latach.
 
 ### Nadwyżka ziemi i jezioro
 
@@ -484,7 +484,7 @@ Wykaz zabytków gminy wymienia w Małych Jęcznikach budynki dawnego folwarku i
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
-**1331–1335** — Najpewniej wtedy powstaje wieś sołtysa Wynanda. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [70](https://pl.wikipedia.org/wiki/Luther_z_Brunszwiku)
+**1331–1335** — Najpewniej wtedy powstaje wieś sołtysa Wynanda. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [70](https://pl.wikipedia.org/wiki/Luther_von_Braunschweig)
 
 **17 III 1350** — Nowy dokument: jezioro zamiast dziesiątego łanu. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -622,7 +622,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1821 | 183 | Wielkie 159, Małe 24. [10](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=270) |
 | 1867 | 476 | Wielkie 433, Małe 43. [18](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=494) |
-| 1871 | 513 | Wielkie 464, Małe 49. W Wielkich 136 ewangelików, 323 katolików i 5 Żydów. [18](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=494) |
+| 1871 | 513 | 54 domy: 52 w Wielkich i 2 w Małych. Wielkie 464, Małe 49. W Wielkich 136 ewangelików, 323 katolików i 5 Żydów. [18](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [19](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=494) |
 | 1885 | 635 | Wielkie 578, Małe 57. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [30](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=170) |
 | 1895 | 657 | Wielkie 602, Małe 55. [38](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) |
 | 1905 | 649 | Wielkie 589, Małe 60. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n46/mode/1up) |
@@ -993,7 +993,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 69. [Dziennik Bałtycki, 27 VIII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) · PL  
    Barszcz Sosnowskiego na placu zabaw w Jęcznikach; sprowadzony w latach siedemdziesiątych jako pasza. — Tekst rozpoznany maszynowo · XII 2026
 
-70. [Luther z Brunszwiku, Wikipedia](https://pl.wikipedia.org/wiki/Luther_z_Brunszwiku) · PL  
+70. [Luther z Brunszwiku, Wikipedia](https://pl.wikipedia.org/wiki/Luther_von_Braunschweig) · PL  
    Wielki mistrz zakonu krzyżackiego w latach 1331–1335. — Opracowanie wtórne · odczyt XII 2026
 
 71. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
